@@ -8289,15 +8289,15 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 40,
-  "inicio": 1.8,
-  "fin": 7.31,
-  "duracion": 5.51,
+  "inicio": 0.8,
+  "fin": 6.97,
+  "duracion": 6.17,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
   "titulo": "SEP:",
   "sinTexto": false,
-  "audio": "marryto/audio/m209-ext.mp3",
+  "audio": "marryto/audio/m209-210.mp3",
   "audioDesde": 0,
   "imagen": "marryto/material/meses.png",
   "caja": [
@@ -8327,14 +8327,14 @@
   "desplazar": true,
   "separacion": 40,
   "inicio": 18.6,
-  "fin": 26.51,
-  "duracion": 7.91,
+  "fin": 24.77,
+  "duracion": 6.17,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
   "titulo": "MAYO:",
   "sinTexto": false,
-  "audio": "marryto/audio/m210-ext.mp3",
+  "audio": "marryto/audio/m209-210.mp3",
   "audioDesde": 0,
   "imagen": "marryto/material/meses.png",
   "caja": [
@@ -8447,19 +8447,20 @@
   "sinTexto": false,
   "audio": "marryto/audio/m213-214.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/uniformes.jpg",
+  "imagen": "marryto/material/uniformes-hd.png",
   "caja": [
-   0,
-   0,
-   1080
+   100,
+   60,
+   880
   ],
-  "imgAspecto": 0.625,
-  "textoY": 689,
+  "imgAspecto": 0.66,
+  "textoY": 670,
   "textoTam": 80,
   "coco": true,
   "ojosY": 821,
   "frenteY": 732,
-  "ojosX": 499
+  "ojosX": 499,
+  "fondoArriba": "#fff"
  },
  "214": {
   "estilo": "superpuesto",
@@ -8484,19 +8485,20 @@
   "sinTexto": false,
   "audio": "marryto/audio/m213-214.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/uniformes.jpg",
+  "imagen": "marryto/material/uniformes-hd.png",
   "caja": [
-   0,
-   0,
-   1080
+   100,
+   60,
+   880
   ],
-  "imgAspecto": 0.625,
-  "textoY": 689,
+  "imgAspecto": 0.66,
+  "textoY": 670,
   "textoTam": 80,
   "coco": true,
   "ojosY": 873,
   "frenteY": 759,
-  "ojosX": 510
+  "ojosX": 510,
+  "fondoArriba": "#fff"
  },
  "215": {
   "estilo": "superpuesto",
@@ -8523,9 +8525,9 @@
   "audioDesde": 0,
   "imagen": "marryto/material/cabeza-texto.png",
   "caja": [
+   110,
    0,
-   0,
-   1080
+   860
   ],
   "imgAspecto": 1.0065,
   "textoY": 1101,
@@ -8533,7 +8535,8 @@
   "coco": true,
   "ojosY": 863,
   "frenteY": 794,
-  "ojosX": 474
+  "ojosX": 474,
+  "fondoArriba": "#fff"
  },
  "216": {
   "estilo": "superpuesto",
@@ -8560,9 +8563,9 @@
   "audioDesde": 0,
   "imagen": "marryto/material/cabeza-texto.png",
   "caja": [
+   110,
    0,
-   0,
-   1080
+   860
   ],
   "imgAspecto": 1.0065,
   "textoY": 1101,
@@ -8570,7 +8573,8 @@
   "coco": true,
   "ojosY": 846,
   "frenteY": 773,
-  "ojosX": 536
+  "ojosX": 536,
+  "fondoArriba": "#fff"
  },
  "207": {
   "estilo": "superpuesto",
@@ -8669,19 +8673,20 @@
   "sinTexto": false,
   "audio": "marryto/audio/m217-218.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/generaciones.jpg",
+  "imagen": "marryto/material/generaciones-ia.png",
   "caja": [
-   0,
-   0,
-   1080
+   250,
+   20,
+   580
   ],
-  "imgAspecto": 0.6852,
-  "textoY": 754,
+  "imgAspecto": 1.4287,
+  "textoY": 870,
   "textoTam": 72,
   "coco": true,
   "ojosY": 845,
   "frenteY": 748,
-  "ojosX": 514
+  "ojosX": 514,
+  "fondoArriba": "#fff"
  },
  "218": {
   "estilo": "superpuesto",
@@ -8706,19 +8711,20 @@
   "sinTexto": false,
   "audio": "marryto/audio/m217-218.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/generaciones.jpg",
+  "imagen": "marryto/material/generaciones-ia.png",
   "caja": [
-   0,
-   0,
-   1080
+   250,
+   20,
+   580
   ],
-  "imgAspecto": 0.6852,
-  "textoY": 754,
+  "imgAspecto": 1.4287,
+  "textoY": 870,
   "textoTam": 72,
   "coco": true,
   "ojosY": 905,
   "frenteY": 806,
-  "ojosX": 493
+  "ojosX": 493,
+  "fondoArriba": "#fff"
  },
  "219": {
   "estilo": "superpuesto",
@@ -8808,14 +8814,14 @@
   "desplazar": true,
   "separacion": 40,
   "inicio": 0.85,
-  "fin": 7.79,
-  "duracion": 6.94,
+  "fin": 7.41,
+  "duracion": 6.56,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
   "titulo": "Dale 2 veces en\nel tuyo",
   "sinTexto": false,
-  "audio": "marryto/audio/m221-ext.mp3",
+  "audio": "marryto/audio/m221-222.mp3",
   "audioDesde": 0,
   "imagen": "marryto/material/duermes.jpg",
   "caja": [
@@ -8845,14 +8851,14 @@
   "desplazar": true,
   "separacion": 40,
   "inicio": 12.4,
-  "fin": 20.15,
-  "duracion": 7.75,
+  "fin": 20.39,
+  "duracion": 7.99,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
   "titulo": "Dale 2 veces en\nel tuyo",
   "sinTexto": false,
-  "audio": "marryto/audio/m222-ext.mp3",
+  "audio": "marryto/audio/m221-222.mp3",
   "audioDesde": 0,
   "imagen": "marryto/material/duermes.jpg",
   "caja": [
@@ -8903,7 +8909,8 @@
   "coco": true,
   "ojosY": 876,
   "frenteY": 809,
-  "ojosX": 523
+  "ojosX": 523,
+  "bajarVideo": 260
  },
  "224": {
   "estilo": "superpuesto",
@@ -8940,7 +8947,8 @@
   "coco": true,
   "ojosY": 912,
   "frenteY": 835,
-  "ojosX": 528
+  "ojosX": 528,
+  "bajarVideo": 240
  },
  "225": {
   "estilo": "superpuesto",
@@ -9029,29 +9037,31 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 40,
-  "inicio": 6.5,
-  "fin": 11.34,
-  "duracion": 4.84,
+  "inicio": 2.0,
+  "fin": 12.97,
+  "duracion": 7.31,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
   "titulo": "Toca 2 veces para\nencontrar el 4° objeto",
   "sinTexto": false,
-  "audio": "marryto/audio/m227-228.mp3",
+  "audio": "marryto/audio/m227-agua.mp3",
   "audioDesde": 0,
   "imagen": "marryto/material/abuelos.jpg",
   "caja": [
-   0,
-   0,
-   1080
+   160,
+   20,
+   760
   ],
   "imgAspecto": 0.8213,
-  "textoY": 901,
+  "textoY": 665,
   "textoTam": 72,
   "coco": true,
   "ojosY": 972,
   "frenteY": 842,
-  "ojosX": 422
+  "ojosX": 422,
+  "velocidad": 1.5,
+  "fondoArriba": "#fff"
  },
  "228": {
   "estilo": "superpuesto",

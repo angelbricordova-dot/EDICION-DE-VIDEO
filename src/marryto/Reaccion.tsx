@@ -35,6 +35,9 @@ export type Video = {
   // 13-nov (referencia del 43): SIN zoom, el video se DESPLAZA hacia abajo y la imagen va grande a todo
   // el ancho arriba (tapa la parte de arriba del video); su frente queda debajo del texto con separación
   desplazar?: boolean; escalaVideo?: number;
+  velocidad?: number; // con duracion: cámara rápida (p. ej. 1.5)
+  bajarVideo?: number; // 30-nov: baja solo su video (sin hueco: nunca por debajo del final de la imagen) para que quede más centrado
+  fondoArriba?: string; // 30-nov: color de la banda de arriba cuando la imagen no llega a los bordes (blanco como en los ejemplos)
   bajar?: number; // baja imagen y texto juntos (8-nov: "no tan arriba", hacia media altura de las placas de YouTube)
   textos?: { t: number; hasta?: number; x: number; y: number; texto: string; tam?: number; fondo?: string; color?: string; estilo?: "titulo" | "plano"; colores?: Record<string, string> }[]; // textos libres que aparecen en su segundo (centro x, y), p. ej. los años del 115–117
   rsvp?: { texto: string; ppm?: number; y?: number; desde?: number; rotulo?: string }; // rotulo: lo que pone debajo (el Short dice "300PPM" aunque va a ~355) // lectura rápida (168–169): una palabra cada 60/ppm s, letra central en naranja
@@ -64,7 +67,8 @@ export const OBJETIVO_NORMAL = 7;
 export const MAX_VEL = 1.5;
 export const tiempo = (v: Video) => {
   if (v.tomas) return { vel: 1, usado: 0, dur: v.duracion ?? v.tomas.reduce((a, b) => a + b.dur, 0) };
-  if (v.duracion) return { vel: 1, usado: v.duracion, dur: v.duracion };
+  // 30-nov: duración fija + cámara rápida (227: la reacción entera a 1,5x para que no se corte)
+  if (v.duracion) return { vel: v.velocidad ?? 1, usado: v.duracion * (v.velocidad ?? 1), dur: v.duracion };
   const bruto = v.fin - v.inicio;
   const vel = v.rapido ? Math.min(MAX_VEL, Math.max(1, bruto / OBJETIVO)) : 1;
   const usado = Math.min(bruto, (v.rapido ? OBJETIVO : OBJETIVO_NORMAL) * vel);
@@ -266,7 +270,7 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
     const finTodo = finEncimaBruto(v);
     const SEP = v.separacion ?? 40;
     // bajar lo justo para que la frente quede bajo el texto, sin dejar hueco negro entre imagen y video
-    y = Math.min(finImg, Math.max(0, finTodo + SEP - v.frenteY * s));
+    y = Math.min(finImg, Math.max(0, finTodo + SEP - v.frenteY * s) + (v.bajarVideo ?? 0));
     if (s < 1) y = Math.max(y, 1920 - 1920 * s); // pegado abajo: nunca queda hueco debajo
     x = (1080 - 1080 * s) / 2;
   } else if (v.frenteY) {
@@ -325,7 +329,7 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
       {v.audio ? <Audio src={staticFile(v.audio)} trimBefore={Math.round((v.audioDesde ?? 0) * fps)} volume={1} /* 18-nov: sin fundido al final; el Short se repite en bucle y la música sigue hasta el último cuadro */ /> : null}
       {v.coco && v.imagen && ((v.caja?.[1] ?? 40) > 0 || (v.caja?.[2] ?? 900) < 1080) ? (
         // banda negra de arriba hasta el final de la imagen: no se ve el video cortado por encima ni a los lados
-        <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: bajar + k * ((v.caja?.[1] ?? 40) + (v.cajaAlto ?? (v.caja?.[2] ?? 900) * (v.imgAspecto ?? 0))), background: "#000" }} />
+        <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: bajar + k * ((v.caja?.[1] ?? 40) + (v.cajaAlto ?? (v.caja?.[2] ?? 900) * (v.imgAspecto ?? 0))), background: v.fondoArriba ?? "#000" }} />
       ) : null}
       <AbsoluteFill style={{ translate: `0 ${bajar}px`, scale: String(k), transformOrigin: "50% 0" }}>
       {v.imagen ? (

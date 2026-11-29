@@ -358,3 +358,17 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
     seguida: 223–230 usan "AGUA" (Maluma, Shakira) desde 30,124 s (`public/marryto/audio/canciones/agua.mp3`), cada
     video acaba en una pausa (5,99 s o 7,31 s). El empalme consigo misma solo como último recurso, y avisando.
   - 223 empieza ya apuntando arriba (3,25 s), sin que se vea cómo se acomoda el pelo.
+
+## Correcciones 30-nov (209–227) — reglas nuevas
+- **Música: NUNCA empalmar, repetir ni cortar a mitad.** La canción del Short (o la original) seguida desde su inicio y
+  el video acaba en una pausa (`huecos.py`). "Si hay un error en un video, no recrees el mismo error": aplicar la
+  corrección a todos los parecidos. 209–210 y 221–222 rehechos así (6,17 / 6,56 / 7,99 s).
+- **Imagen que se ve mal → recrearla con IA** (Canva generate-image con la del ejemplo como referencia; exportar con
+  un diseño de Canva a PNG para tenerla a 1080). 217–218: `generaciones-ia.png` (las 8 generaciones, nítida).
+  Excepción: fotos de colegialas/menores (213–214 uniformes) NO se generan con IA: mediana de los cuadros del ejemplo
+  + escalado limpio (`uniformes-hd.png`) y más pequeña.
+- **Imagen de baja calidad o que tapa el pelo → no a todo el ancho** (`caja` más estrecha) con la banda de arriba
+  blanca (`fondoArriba: "#fff"`), como en los ejemplos (213–218, 227).
+- **Si su cara queda muy arriba → bajarle** (`bajarVideo`, px; nunca deja hueco bajo la imagen): 223–224.
+- **Reacción que se corta → entera a cámara rápida 1,5x** (`velocidad` con `duracion`): 227 = 2,0–13,0 s del bruto
+  en 7,31 s con AGUA seguida.
