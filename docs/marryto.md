@@ -351,3 +351,7 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
     (9,1–18,3 s del bruto): el video empieza después, ya actuando, y el título pasa a "MAYO:".
   - Cortar **antes de que deje de actuar** y vaya a apagar la cámara (209, 221); empezar ya apuntando arriba
     (222, 224) o tocándose la barbilla (221).
+  - **29-nov: nada de repetir la canción** (Alejandro lo notó en 228–230). Pedir la canción original y tomarla
+    seguida: 223–230 usan "AGUA" (Maluma, Shakira) desde 30,124 s (`public/marryto/audio/canciones/agua.mp3`), cada
+    video acaba en una pausa (5,99 s o 7,31 s). El empalme consigo misma solo como último recurso, y avisando.
+  - 223 empieza ya apuntando arriba (3,25 s), sin que se vea cómo se acomoda el pelo.

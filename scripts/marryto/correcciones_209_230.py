@@ -28,12 +28,16 @@ CORTES = {
     "210": ("m209-210", 18.6, 26.5, {"titulo": "MAYO:"}),
     "221": ("m221-222", 0.85, 7.9, {}),
     "222": ("m221-222", 12.4, 20.33, {}),
-    "223": ("m223-224", 1.2, 8.9, {}),
-    "224": ("m223-224", 12.95, 19.4, {}),
-    "228": ("m227-228", 19.5, 26.4, {}),
-    "229": ("m229-230", 3.0, 10.0, {}),
-    "230": ("m229-230", 16.0, 23.0, {}),
+    "223": ("agua", 3.25, 3.25 + 5.99, {}),
+    "224": ("agua", 12.95, 12.95 + 5.99, {}),
+    "228": ("agua", 19.5, 19.5 + 7.31, {}),
+    "229": ("agua", 3.0, 3.0 + 7.31, {}),
+    "230": ("agua", 16.0, 16.0 + 7.31, {}),
 }
+# 29-nov: Alejandro nota la repetición en 228–230 y manda la canción original (Maluma, Shakira – "AGUA"). Los Shorts
+# 223–230 usan AGUA desde 30,124 s (correlación 0,98–0,99): se toma seguida desde ahí, sin empalmes, y cada video
+# acaba en una pausa de la canción (huecos.py: 5,99 s y 7,31 s desde ese punto).
+CANCION = {"agua": ("canciones/agua.mp3", 30.124)}
 
 
 def leer(ruta):
@@ -88,11 +92,19 @@ def empalmar(x, dur):
 
 
 def main():
+    solo = set(__import__("sys").argv[1:])
     d = json.loads((RAIZ / "src/marryto/videos.json").read_text())
     for n, (pista, ini, fin, extra) in CORTES.items():
+        if solo and n not in solo:
+            continue
         dur = round(fin - ini, 2)
-        x = leer(P / f"audio/{pista}.mp3")
-        y, info = empalmar(x, dur)
+        if pista in CANCION:
+            ruta, desde = CANCION[pista]
+            x = leer(P / f"audio/{ruta}")
+            y, info = x[int(desde * SR):int((desde + dur) * SR)], f"canción seguida desde {desde} s"
+        else:
+            x = leer(P / f"audio/{pista}.mp3")
+            y, info = empalmar(x, dur)
         dur = round(len(y) / SR, 3)
         fin = round(ini + dur, 3)
         sal = P / f"audio/m{n}-ext.mp3"
