@@ -259,9 +259,9 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Inter Medium,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC8000000,0,0,0,0,100,100,0.3,0,1,0,1,2,240,240,72,1
-Style: Hora,Inter Medium,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC8000000,0,0,0,0,100,100,0.5,0,1,0,1,5,100,100,0,1
-Style: Clave,Inter Medium,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC8000000,0,0,0,0,100,100,0.5,0,1,0,1,8,200,200,110,1
+Style: Sub,Inter Medium,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&H98000000,0,0,0,0,100,100,0.3,0,1,0,1.3,2,240,240,72,1
+Style: Hora,Inter Medium,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,0,2.2,5,100,100,0,1
+Style: Clave,Inter Medium,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.5,0,1,0,1.8,8,200,200,110,1
 Style: Fin,Inter Medium,36,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0.3,0,1,0,0,5,100,100,0,1
 
 [Events]
@@ -482,7 +482,7 @@ def mezcla(voz_wav, cortes, dur, ruta):
     for t0, t1, pistas, esc in bloques:
         pos, fin = int(t0 * SR), min(n, int(t1 * SR) + F)
         cola = list(pistas) + [p.stem for p in sorted((J / "musica").glob("*.mp3")) if p.stem not in pistas and p.stem != "vlog1"]
-        while pos < fin:
+        while pos < fin - F:
             nom = next((p for p in cola if len(cancion(p)) - cursor[p] > 4 * SR), None)
             if nom is None:
                 break
