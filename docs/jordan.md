@@ -75,3 +75,21 @@ Entrega: **1080p 60 fps** (horizontal), **12–15 min**, en **español** (Jay ha
   desde los 4K del transfer). Copia móvil `out/jordan/enviar/jay-vlog1-final-movil.mp4` (480p, 28 MB) y copia de
   calidad completa < 500 MB para enviar (`jay-vlog1-final-1080p60.mp4`, 2 pasadas a 5,15 Mbps): el envío de archivos
   no acepta más de 500 MiB.
+
+### Correcciones de Alejandro (29-nov) → montaje v3
+- **Empieza con él a las 5:28 en el pabellón** (como la primera versión): su frase hasta "…de la mañana", luego la
+  preview al pulso y el resto del día.
+- **Subtítulos como la referencia**: pequeños (Inter Medium 38), blancos, sin caja ni borde, abajo. **Lo que whisper
+  no entiende bien no se subtitula** (`scripts/jordan/transcribir_prob.py`: confianza por palabra; frase con media
+  < 0,6 o alguna palabra < 0,2 → sin subtítulo).
+- **Títulos de cada parte como la referencia ("6.12am")**: la hora real de grabación (metadatos de los MOV, hora de
+  España) en texto fino blanco a media pantalla, entra desenfocado → nítido: 5.28am entreno, 5.58am 1v1, 7.03am después,
+  10.06am curro, 5.47pm fin del turno, 6.40pm bus, 7.43pm La Roca, 8.21pm Adidas, 8.41pm piedra-papel-tijera,
+  8.53pm vuelta, 10.35pm cena.
+- **Final como la referencia**: pantalla negra con texto pequeño "suscríbete para más" → "me ayuda mucho a seguir
+  subiendo contenido para ustedes :)".
+- **Música**: 10 canciones de ElevenLabs (`scripts/jordan/musica.py`, ~750 créditos/min, 12.400 créditos en total;
+  permiso de Alejandro): mañana, preview, 1v1 (trap), curro, bus, compras, outlet, adidas, piedra, noche. Ninguna se
+  repite: cada canción sigue donde se quedó y al acabarse entra otra. Nivel relativo a su voz: −20 dB cuando habla.
+- **1v1 centrado en los jugadores** (centro del movimiento al principio y al final de cada jugada, paneo suave).
+- Zoom muy sutil de vez en cuando mientras habla; planos de recurso con el tramo más nítido (±1,5 s).
