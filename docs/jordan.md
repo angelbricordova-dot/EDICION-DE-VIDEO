@@ -93,3 +93,8 @@ Entrega: **1080p 60 fps** (horizontal), **12–15 min**, en **español** (Jay ha
   repite: cada canción sigue donde se quedó y al acabarse entra otra. Nivel relativo a su voz: −20 dB cuando habla.
 - **1v1 centrado en los jugadores** (centro del movimiento al principio y al final de cada jugada, paneo suave).
 - Zoom muy sutil de vez en cuando mientras habla; planos de recurso con el tramo más nítido (±1,5 s).
+- **Voz nivelada clip a clip** (los MOV se grabaron entre −35 y −16 dB): todos al nivel medio antes de mezclar; sin
+  esto la música quedaba por encima de su voz en los clips bajos (la apertura de las 5:28). Normalización final con
+  ganancia fija + limitador (loudnorm cambiaba a modo dinámico y subía la música). Medido: música sola 10 dB bajo su
+  voz, preview 6,5 dB, −15,1 LUFS, pico −0,8 dB. `montaje.py audio` rehace solo el sonido sobre el vídeo final (4 min).
+- Entregado v3 (29-nov): 13:15, móvil 28 MB + 1080p60 en 3 partes (el envío no acepta archivos de más de ~450 MB).

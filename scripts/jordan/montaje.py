@@ -9,8 +9,8 @@ texto pequeño ("suscríbete para más…"), como la referencia.
 - Subtítulos como la referencia: pequeños, blancos, sin caja ni borde, abajo. Solo frases que whisper entiende bien
   (probabilidad media de las palabras ≥ 0,6): lo que no se entiende no se subtitula.
 - Música: una canción distinta por parte del día (ElevenLabs, scripts/jordan/musica.py), sin bucles: cada canción
-  sigue donde se quedó y, si se acaba, entra otra con fundido. Nivel relativo a SU voz: 20 dB por debajo cuando
-  habla, 14 en sus pausas, 7 en planos sin voz, 4 en la preview, 12 en el 1v1.
+  sigue donde se quedó y, si se acaba, entra otra con fundido. Su voz se nivela clip a clip y la música va relativa
+  a ella: 24 dB por debajo cuando habla, 18 en sus pausas, 12 en planos sin voz, 8 en la preview, 15 en el 1v1.
 - Zoom muy sutil y suave de vez en cuando mientras habla (1,00↔1,04 con curva suave), planos de recurso con el
   tramo más nítido (±1,5 s), 1v1 centrado en los jugadores (el encuadre sigue su movimiento con un paneo suave).
 
@@ -350,6 +350,9 @@ def main():
           f"{n_claves} textos clave", flush=True)
     if modo == "edl":
         return
+    if modo == "audio":
+        solo_audio(cortes, dur)
+        return
     final = modo == "final"
     W, H = (1920, 1080) if final else (960, 540)
     seg_dir = J / f"seg_{modo}"
@@ -439,6 +442,45 @@ def main():
     print("listo", destino, round(dur, 2))
 
 
+def solo_audio(cortes, dur):
+    """Rehace solo el sonido (voz de los proxies, mismos cortes y fundidos) y lo monta sobre el vídeo final."""
+    import wave
+    voz = J / "_voz.wav"
+    with wave.open(str(voz), "wb") as o:
+        o.setnchannels(2); o.setsampwidth(2); o.setframerate(SR)
+        for i, c in enumerate(cortes):
+            sig_xf = i + 1 < len(cortes) and cortes[i + 1]["xf"]
+            b = c["b"] - (XF * c["vel"] if sig_xf else 0.0)
+            L = round(c["dur"] - (XF if sig_xf else 0.0), 5)
+            nmuestras = int(round(L * SR))
+            if c["clip"] == NEGRO or not c["voz"]:
+                o.writeframes(np.zeros((nmuestras, 2), np.int16).tobytes())
+                continue
+            ent = ["-ss", f"{c['a']:.3f}", "-t", f"{b - c['a']:.3f}", "-i", str(J / "proxies" / f"{c['clip']}.mp4")]
+            if c["xf"] and cortes[i - 1]["clip"] != NEGRO and cortes[i - 1]["voz"]:
+                p = cortes[i - 1]
+                cola = XF * p["vel"]
+                ent = ["-ss", f"{p['b'] - cola:.3f}", "-t", f"{cola:.3f}", "-i", str(J / "proxies" / f"{p['clip']}.mp4")] + ent
+                fc = (f"[0:a]{','.join(af_plano(p))}[pa];[1:a]{','.join(af_plano(c))}[na];"
+                      f"[pa][na]acrossfade=d={XF - 0.01}:c1=qsin:c2=qsin,apad=whole_dur={L},atrim=duration={L},"
+                      f"afade=t=out:st={L - 0.03:.4f}:d=0.03[a]")
+            else:
+                fc = (f"[0:a]{','.join(af_plano(c))},afade=t=in:d=0.015,apad=whole_dur={L},atrim=duration={L},"
+                      f"afade=t=out:st={L - 0.03:.4f}:d=0.03[a]")
+            raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", *ent, "-filter_complex", fc, "-map", "[a]", "-ac", "2",
+                                  "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout
+            x = np.frombuffer(raw, np.int16).reshape(-1, 2)
+            x = np.pad(x[:nmuestras], ((0, max(0, nmuestras - len(x))), (0, 0)))
+            o.writeframes(x.tobytes())
+    mezcla(voz, cortes, dur, J / "mezcla.wav")
+    destino = RAIZ / "out/jordan/vlog1-final.mp4"
+    tmp = destino.with_name("_vlog1-final-tmp.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(destino), "-i", str(J / "mezcla.wav"), "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", str(tmp)], check=True)
+    tmp.replace(destino)
+    print("listo (solo audio)", destino)
+
+
 def leer(r, canales=2):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(r), "-ac", str(canales), "-ar", str(SR), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
@@ -456,13 +498,24 @@ def mezcla(voz_wav, cortes, dur, ruta):
     voz = leer(voz_wav)
     Path(voz_wav).unlink()
     voz = np.pad(voz[:n], ((0, max(0, n - len(voz))), (0, 0)))
-    # referencia: nivel de su voz cuando habla
-    trozos = []
+    # nivelar la voz clip a clip: cada clip de iPhone se grabó a un volumen distinto (−28 a −12 dB); todos al nivel
+    # medio (máx. +14 dB / −8 dB) para que la música quede siempre por debajo de su voz
+    por_clip = {}
     for c in cortes:
         for w, a, b, p in c["pal"]:
             i0, i1 = int((c["t"] + a - c["a"]) * SR), int((c["t"] + b - c["a"]) * SR)
-            trozos.append(voz[max(0, i0):i1])
-    ref = db(np.concatenate(trozos)) if trozos else -26.0
+            por_clip.setdefault(c["clip"], []).append(voz[max(0, i0):i1])
+    nivel = {k: db(np.concatenate(v)) for k, v in por_clip.items()}
+    ref = float(np.median(list(nivel.values()))) if nivel else -26.0
+    g = np.ones(n, np.float32)
+    for c in cortes:
+        if c["clip"] in nivel:
+            i0, i1 = int(c["t"] * SR), int((c["t"] + c["dur"]) * SR)
+            g[i0:i1] = 10 ** (np.clip(ref - nivel[c["clip"]], -8, 14) / 20)
+    k = int(0.03 * SR)
+    g = np.convolve(g, np.ones(k) / k, "same").astype(np.float32)
+    voz = voz * g[:, None]
+    print("voz por clip (dB):", {k: round(v, 1) for k, v in sorted(nivel.items())}, "→ todos a", round(ref, 1), flush=True)
     canciones, cursor = {}, {}
     def cancion(nombre):
         if nombre not in canciones:
@@ -497,20 +550,20 @@ def mezcla(voz_wav, cortes, dur, ruta):
             usadas.append((esc, nom, round(pos / SR, 1), round(k / SR, 1)))
             pos += max(SR, k - F)
     # ganancia de la música (dB relativos a la voz)
-    gdb = np.full(n, ref - 14.0, np.float32)
+    gdb = np.full(n, ref - 18.0, np.float32)
     for c in cortes:
         i0, i1 = int(c["t"] * SR), int((c["t"] + c["dur"]) * SR)
         if c["escena"] == "preview":
-            gdb[i0:i1] = ref - 4
+            gdb[i0:i1] = ref - 8
         elif c["clip"] == NEGRO:
-            gdb[i0:i1] = ref - 10
+            gdb[i0:i1] = ref - 14
         elif c["escena"] == "1v1":
-            gdb[i0:i1] = ref - 12
+            gdb[i0:i1] = ref - 15
         elif not c["voz"] or not c["pal"]:
-            gdb[i0:i1] = ref - 7
+            gdb[i0:i1] = ref - 12
         for w, a, b, p in c["pal"]:
             j0, j1 = int((c["t"] + (a - c["a"]) - 0.2) * SR), int((c["t"] + (b - c["a"]) + 0.3) * SR)
-            gdb[max(0, j0):j1] = np.minimum(gdb[max(0, j0):j1], ref - 20)
+            gdb[max(0, j0):j1] = np.minimum(gdb[max(0, j0):j1], ref - 24)
     k = int(0.4 * SR)
     gdb = np.convolve(gdb, np.ones(k) / k, "same").astype(np.float32)
     x = voz + mus * (10 ** (gdb / 20))[:, None]
@@ -526,12 +579,12 @@ def mezcla(voz_wav, cortes, dur, ruta):
         print("música", *u)
     tmp = J / "_mezcla_tmp.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", str(tmp)], input=x.astype(np.float32).tobytes(), check=True)
-    # −14 LUFS en dos pasadas (lineal: no cambia el equilibrio voz/música)
+    # −14 LUFS: medir y aplicar
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
                        capture_output=True, text=True).stderr
     m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
-    af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:"
-          f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
+    # ganancia fija + limitador de picos (loudnorm, si no le cabe la ganancia, pasa a modo dinámico y sube la música)
+    af = f"volume={-14 - float(m['input_i']):.2f}dB,alimiter=limit=0.74:attack=5:release=60:level=false"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp), "-af", af, "-ar", str(SR), str(ruta)], check=True)
     tmp.unlink()
 
