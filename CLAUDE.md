@@ -98,6 +98,7 @@ copiar este archivo y la carpeta `.claude/skills/` allá.
 | FX Diego (clipping, campaña): clips de mindset/día a día de un trader | `src/diego/` (por crear) | `docs/diego.md` | Montserrat 500/600, subtítulos en minúsculas sin animación, cortes secos, sin efectos ni emojis, castellano de España |
 | Laura Castillo (UGC, España): marca personal de moda + cafetería (propuesta) | `src/laura/` (por crear) | `docs/laura.md` | a cámara con stickers de prendas recortadas, logos de marcas, títulos blanco/amarillo; cafetería tipo vlog @fincarimal |
 | Monólogo "el miedo a no ser suficiente" (copia de un reel) | `scripts/monologo/` | `docs/monologo.md` | vertical con franja central, una palabra amarilla Montserrat al lado, música "Present" ~4 dB bajo la voz |
+| Mac4nthony (cliente nuevo): sketch "el peor amigo" (prueba) | `src/mac4nthony/` (por crear) | `docs/mac4nthony.md` | copia exacta de un Short: un actor hace 3 personajes, fondos generados con Gemini (cuarto, pasillo, aula), textos entre comillas arriba, música "Dancin" |
 
 ### Separación por cliente (obligatoria)
 
