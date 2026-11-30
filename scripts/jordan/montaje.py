@@ -51,7 +51,7 @@ ESCENAS = [
     # 30-nov (Jay): en el bus, canción graciosa + zoom + "vine boom" cuando pone la cara de "¿por qué haces esto?";
     # luego "llegamos en 20 minutos" y la entrada al outlet para que la llegada tenga contexto
     ("bus", "6.40pm", ["bus"], [("IMG_1088", 28, {}), ("IMG_1088", 8, {"desde": 139.0, "hasta": 150.0}),
-                                ("IMG_1090", 22, {"golpe": (8.45, 300, 250), "pistas": ["piedra"]})]),
+                                ("IMG_1090", 22, {"golpe": (8.45, 530, 320), "pistas": ["piedra"]})]),
     ("roca", "7.43pm", ["compras", "outlet"], [
         ("IMG_1093", (0.0, 3.3), {}), ("IMG_1092", 40, {"hasta": 60.0}),
         # piedra-papel-tijera entero hasta que se ve quién gana
@@ -311,7 +311,7 @@ def edl():
             for a, b, pal, g in trozos:
                 extra = {}
                 if g is not None:
-                    extra = dict(zoom={"c0": (gx, gy), "c1": (gx, gy), "z0": 1.38, "z1": 1.45}, sfx="vineboom")
+                    extra = dict(zoom={"c0": (gx, gy), "c1": (gx, gy), "z0": 1.3, "z1": 1.36}, sfx="vineboom")
                 add(clip=clip, a=round(a, 3), b=round(b, 3), pal=pal, rotulo=hora if primero else None, **extra, **cm)
                 primero = False
     # zoom muy sutil de vez en cuando mientras habla; recursos casi quietos; fundido cruzado al cambiar de escena
