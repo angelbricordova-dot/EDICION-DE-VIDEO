@@ -375,3 +375,5 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
 - 30-nov (2ª ronda): Alejandro mandó las imágenes en alta (`uniformes-alta.jpg`, `generaciones-alta.jpg`,
   `abuelos-alta.jpg`): usarlas. Uniformes con **poco** blanco alrededor (caja 1020 px). **Pelo de Marryto: frenteY mide
   la frente, el pelo sube 100–150 px más** → en 215–216 imagen a 740 px y `bajarVideo` 170 para que nunca le tape el pelo.
+- 30-nov (3ª): 215 con la reacción entera (3,0–10,7 s del bruto) a 1,38x dentro de su canción (5,57 s); 221–222 con
+  la imagen de "¿Cómo duermes?" en alta que mandó Alejandro (`duermes-alta.jpg`, se ven las 15 posturas).

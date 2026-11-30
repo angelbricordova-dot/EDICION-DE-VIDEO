@@ -8514,7 +8514,7 @@
   "desplazar": true,
   "separacion": 40,
   "inicio": 3.0,
-  "fin": 8.57,
+  "fin": 10.7,
   "duracion": 5.57,
   "caraX": 540,
   "caraY": 900,
@@ -8537,7 +8537,8 @@
   "frenteY": 794,
   "ojosX": 474,
   "fondoArriba": "#fff",
-  "bajarVideo": 170
+  "bajarVideo": 170,
+  "velocidad": 1.382
  },
  "216": {
   "estilo": "superpuesto",
@@ -8825,14 +8826,14 @@
   "sinTexto": false,
   "audio": "marryto/audio/m221-222.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/duermes.jpg",
+  "imagen": "marryto/material/duermes-alta.jpg",
   "caja": [
    0,
    0,
    1080
   ],
-  "imgAspecto": 0.7833,
-  "textoY": 860,
+  "imgAspecto": 0.7467,
+  "textoY": 830,
   "textoTam": 72,
   "coco": true,
   "ojosY": 863,
@@ -8862,14 +8863,14 @@
   "sinTexto": false,
   "audio": "marryto/audio/m221-222.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/duermes.jpg",
+  "imagen": "marryto/material/duermes-alta.jpg",
   "caja": [
    0,
    0,
    1080
   ],
-  "imgAspecto": 0.7833,
-  "textoY": 860,
+  "imgAspecto": 0.7467,
+  "textoY": 830,
   "textoTam": 72,
   "coco": true,
   "ojosY": 940,
