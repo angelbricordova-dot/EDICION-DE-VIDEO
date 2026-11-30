@@ -372,3 +372,6 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
 - **Si su cara queda muy arriba → bajarle** (`bajarVideo`, px; nunca deja hueco bajo la imagen): 223–224.
 - **Reacción que se corta → entera a cámara rápida 1,5x** (`velocidad` con `duracion`): 227 = 2,0–13,0 s del bruto
   en 7,31 s con AGUA seguida.
+- 30-nov (2ª ronda): Alejandro mandó las imágenes en alta (`uniformes-alta.jpg`, `generaciones-alta.jpg`,
+  `abuelos-alta.jpg`): usarlas. Uniformes con **poco** blanco alrededor (caja 1020 px). **Pelo de Marryto: frenteY mide
+  la frente, el pelo sube 100–150 px más** → en 215–216 imagen a 740 px y `bajarVideo` 170 para que nunca le tape el pelo.

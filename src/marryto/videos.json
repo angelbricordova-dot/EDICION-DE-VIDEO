@@ -8447,14 +8447,14 @@
   "sinTexto": false,
   "audio": "marryto/audio/m213-214.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/uniformes-hd.png",
+  "imagen": "marryto/material/uniformes-alta.jpg",
   "caja": [
-   100,
-   60,
-   880
+   30,
+   30,
+   1020
   ],
-  "imgAspecto": 0.66,
-  "textoY": 670,
+  "imgAspecto": 0.6455,
+  "textoY": 715,
   "textoTam": 80,
   "coco": true,
   "ojosY": 821,
@@ -8485,14 +8485,14 @@
   "sinTexto": false,
   "audio": "marryto/audio/m213-214.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/uniformes-hd.png",
+  "imagen": "marryto/material/uniformes-alta.jpg",
   "caja": [
-   100,
-   60,
-   880
+   30,
+   30,
+   1020
   ],
-  "imgAspecto": 0.66,
-  "textoY": 670,
+  "imgAspecto": 0.6455,
+  "textoY": 715,
   "textoTam": 80,
   "coco": true,
   "ojosY": 873,
@@ -8525,9 +8525,9 @@
   "audioDesde": 0,
   "imagen": "marryto/material/cabeza-texto.png",
   "caja": [
-   110,
+   170,
    0,
-   860
+   740
   ],
   "imgAspecto": 1.0065,
   "textoY": 1101,
@@ -8536,7 +8536,8 @@
   "ojosY": 863,
   "frenteY": 794,
   "ojosX": 474,
-  "fondoArriba": "#fff"
+  "fondoArriba": "#fff",
+  "bajarVideo": 170
  },
  "216": {
   "estilo": "superpuesto",
@@ -8563,9 +8564,9 @@
   "audioDesde": 0,
   "imagen": "marryto/material/cabeza-texto.png",
   "caja": [
-   110,
+   170,
    0,
-   860
+   740
   ],
   "imgAspecto": 1.0065,
   "textoY": 1101,
@@ -8574,7 +8575,8 @@
   "ojosY": 846,
   "frenteY": 773,
   "ojosX": 536,
-  "fondoArriba": "#fff"
+  "fondoArriba": "#fff",
+  "bajarVideo": 170
  },
  "207": {
   "estilo": "superpuesto",
@@ -8673,14 +8675,14 @@
   "sinTexto": false,
   "audio": "marryto/audio/m217-218.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/generaciones-ia.png",
+  "imagen": "marryto/material/generaciones-alta.jpg",
   "caja": [
    250,
    20,
    580
   ],
-  "imgAspecto": 1.4287,
-  "textoY": 870,
+  "imgAspecto": 1.5457,
+  "textoY": 930,
   "textoTam": 72,
   "coco": true,
   "ojosY": 845,
@@ -8711,14 +8713,14 @@
   "sinTexto": false,
   "audio": "marryto/audio/m217-218.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/generaciones-ia.png",
+  "imagen": "marryto/material/generaciones-alta.jpg",
   "caja": [
    250,
    20,
    580
   ],
-  "imgAspecto": 1.4287,
-  "textoY": 870,
+  "imgAspecto": 1.5457,
+  "textoY": 930,
   "textoTam": 72,
   "coco": true,
   "ojosY": 905,
@@ -9047,13 +9049,13 @@
   "sinTexto": false,
   "audio": "marryto/audio/m227-agua.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/abuelos.jpg",
+  "imagen": "marryto/material/abuelos-alta.jpg",
   "caja": [
    160,
    20,
    760
   ],
-  "imgAspecto": 0.8213,
+  "imgAspecto": 0.8248,
   "textoY": 665,
   "textoTam": 72,
   "coco": true,
