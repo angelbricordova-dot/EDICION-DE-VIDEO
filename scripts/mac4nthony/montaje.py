@@ -159,7 +159,9 @@ def main():
                 z = 1.55 + 0.25 * (1 - (1 - k / max(1, n - 1)) ** 3)  # entra cerca y sigue acercándose al 0/10
                 cw, ch = im.width / z, im.width / z * H / W
                 cx, cy = 0.73 * im.width, 0.665 * im.height
-                box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
+                x0 = min(max(cx - cw / 2, 0), im.width - cw)
+                y0 = min(max(cy - ch / 2, 0), im.height - ch)
+                box = (x0, y0, x0 + cw, y0 + ch)
                 enc.stdin.write(np.asarray(im.resize((W, H), Image.LANCZOS, box=box)).tobytes())
         else:
             if fnd not in fondos:
