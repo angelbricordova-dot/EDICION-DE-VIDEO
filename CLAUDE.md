@@ -97,6 +97,7 @@ copiar este archivo y la carpeta `.claude/skills/` allá.
 | Pollichris (FC27, cliente nuevo): video de prueba de playstyles | `src/pollichris/` | `docs/pollichris.md` | juego arriba y él abajo, subtítulos amarillos Anton en la unión, insignias de playstyle, medallas, cartas, flechas naranjas, cierre con sus redes |
 | FX Diego (clipping, campaña): clips de mindset/día a día de un trader | `src/diego/` (por crear) | `docs/diego.md` | Montserrat 500/600, subtítulos en minúsculas sin animación, cortes secos, sin efectos ni emojis, castellano de España |
 | Laura Castillo (UGC, España): marca personal de moda + cafetería (propuesta) | `src/laura/` (por crear) | `docs/laura.md` | a cámara con stickers de prendas recortadas, logos de marcas, títulos blanco/amarillo; cafetería tipo vlog @fincarimal |
+| Monólogo "el miedo a no ser suficiente" (copia de un reel) | `scripts/monologo/` | `docs/monologo.md` | vertical con franja central, una palabra amarilla Montserrat al lado, música "Present" ~4 dB bajo la voz |
 
 ### Separación por cliente (obligatoria)
 
