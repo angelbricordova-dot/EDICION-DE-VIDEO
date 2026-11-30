@@ -18,10 +18,14 @@ from faster_whisper import WhisperModel
 RAIZ = Path(__file__).resolve().parents[2]
 J = RAIZ / "public/jordan"
 MODELO = "/home/user/tts/modelos/whisper-turbo"
+# 30-nov: vocabulario del vlog ("un maldito uber, no google", "carhartt", "north face"); salida en transcripcion_p2
+PISTA = ("Vlog en español de Jay, dominicano en Barcelona, con su amiga Landis y su colega Ongu. Baloncesto, "
+         "el curro, el bus a La Roca Village, Uber, taxi, Carhartt, North Face, Adidas, Superstar, Dr. Martens, "
+         "botas, zapas, piedra, papel o tijera, chavales, Villa Mella.")
 
 
 def main():
-    sal = J / "transcripcion_p"
+    sal = J / "transcripcion_p2"
     sal.mkdir(exist_ok=True)
     modelo = WhisperModel(MODELO, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
     for clip in sys.argv[1:]:
@@ -32,7 +36,7 @@ def main():
                               "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
         audio = np.frombuffer(raw, np.float32)
         segs, info = modelo.transcribe(audio, language="es", word_timestamps=True, vad_filter=True,
-                                       condition_on_previous_text=False, beam_size=5)
+                                       condition_on_previous_text=False, beam_size=8, initial_prompt=PISTA)
         out = []
         for s in segs:
             out.append({"ini": s.start, "fin": s.end, "t": s.text, "lp": s.avg_logprob, "ns": s.no_speech_prob,

@@ -27,7 +27,7 @@ import numpy as np
 
 RAIZ = Path(__file__).resolve().parents[2]
 J = RAIZ / "public/jordan"
-TR, TRP = J / "transcripcion", J / "transcripcion_p"
+TR, TRP, TRP2 = J / "transcripcion", J / "transcripcion_p", J / "transcripcion_p2"
 SR = 48000
 GAP = 0.45
 PRE, POST = 0.10, 0.20
@@ -43,18 +43,25 @@ ESCENAS = [
     ("entreno", None, ["manana"], [("IMG_0938", 22, {"despues_palabra": "mañana"}), ("IMG_0939", (0.5, 3.0), {})]),
     ("1v1", "5.58am", ["unouno"], "1V1"),
     ("despues", "7.03am", ["manana", "curro"], [
-        ("IMG_1070", 22, {}), ("IMG_1071", (20, 24), {}), ("IMG_1072", (40, 44), {}), ("IMG_1073", (10, 13.5), {}),
-        ("IMG_1074", (20, 23.5), {})]),
+        ("IMG_1070", 22, {}), ("IMG_1071", (20, 24), {}), ("IMG_1072", (40, 44), {}),
+        ("IMG_1074", (20, 23.5), {})]),  # 30-nov (Jay): fuera IMG_1073 ("esto no debería estar aquí")
+    ("negro1", None, ["curro"], "NEGRO"),  # 30-nov (Jay): pantalla negra antes del curro = cambio de lugar
     ("curro", "10.06am", ["curro", "outlet"], [("IMG_1078", 24, {}), ("IMG_1079", 26, {})]),
     ("fin", "5.47pm", ["curro", "outlet"], [("IMG_1086", 5, {})]),
-    ("bus", "6.40pm", ["bus"], [("IMG_1088", 28, {}), ("IMG_1090", 8, {})]),
+    # 30-nov (Jay): en el bus, canción graciosa + zoom + "vine boom" cuando pone la cara de "¿por qué haces esto?";
+    # luego "llegamos en 20 minutos" y la entrada al outlet para que la llegada tenga contexto
+    ("bus", "6.40pm", ["bus"], [("IMG_1088", 28, {}), ("IMG_1088", 8, {"desde": 139.0, "hasta": 150.0}),
+                                ("IMG_1090", 22, {"golpe": (8.45, 300, 250), "pistas": ["piedra"]})]),
     ("roca", "7.43pm", ["compras", "outlet"], [
-        ("IMG_1092", 24, {}), ("IMG_1095", 10, {}), ("IMG_1096", 7, {}), ("IMG_1097", 12, {}),
+        ("IMG_1093", (0.0, 3.3), {}), ("IMG_1092", 40, {"hasta": 60.0}),
+        # piedra-papel-tijera entero hasta que se ve quién gana
+        ("IMG_1095", 6, {"hasta": 7.0}), ("IMG_1095", (19.6, 39.8), {"voz": True}), ("IMG_1096", 7, {}), ("IMG_1097", 12, {}),
         ("IMG_1100", 3, {}), ("IMG_1101", 4, {}), ("IMG_1102", 4, {}),
-        ("IMG_1103", 10, {}), ("IMG_1104", 14, {}), ("IMG_1105", 12, {}), ("IMG_1107", 12, {}), ("IMG_1110", 15, {})]),
+        ("IMG_1103", 10, {}), ("IMG_1104", 14, {"quitar": [(3.0, 9.0)]}), ("IMG_1105", 12, {}), ("IMG_1107", 12, {}), ("IMG_1110", 15, {})]),
     ("adidas", "8.21pm", ["adidas", "outlet"], [
         ("IMG_1111", 12, {}), ("IMG_1112", 11, {}), ("IMG_1113", 12, {}), ("IMG_1115", 4, {}),
-        ("IMG_1116", 13, {}), ("IMG_1117", 10, {}), ("IMG_1119", 7, {}), ("IMG_1120", 15, {}), ("IMG_1121", 20, {})]),
+        ("IMG_1116", 30, {}),  # 30-nov (Jay): termina de explicar las zapas
+         ("IMG_1117", 10, {}), ("IMG_1119", 7, {}), ("IMG_1120", 15, {}), ("IMG_1121", 20, {})]),
     ("piedra", "8.41pm", ["piedra", "compras"], [("IMG_1122", 20, {}), ("IMG_1123", 5, {}), ("IMG_1124", 14, {}), ("IMG_1125", 3, {})]),
     ("vuelta", "8.53pm", ["noche", "bus"], [("IMG_1126", 8, {}), ("IMG_1127", 9, {}), ("IMG_1129", 13, {})]),
     ("cena", "10.35pm", ["noche", "manana"], [
@@ -67,24 +74,75 @@ PREVIEW = [("IMG_0939", 1.0), ("IMG_1072", 41.0), ("IMG_0103", 735.0), ("IMG_010
            ("IMG_1092", 30.0), ("IMG_1104", 30.0), ("IMG_1110", 60.0), ("IMG_1120", 50.0), ("IMG_1122", 3.0),
            ("IMG_1126", 2.0), ("IMG_1133", 6.0)]
 # 1v1: tiros al aro (movimiento de la red) · 3,5 s antes y 1,2 después; zoom que avanza; repeticiones lentas
-TIROS = [166.65, 296.95, 383.8, 504.15, 567.15, 739.55, 837.05, 1038.0, 1091.65, 1297.7, 1568.0, 1609.15]
-REPETIR = {739.55, 837.05}
+# 30-nov (Jay): 3 fallos guapos + todas las canastas buenas de Jay (sudadera negra) y Ongu (gris, trenzas), sin
+# repeticiones ni golpe. Canastas comprobadas siguiendo el balón: entra desde arriba y cae por el centro de la red.
+TIROS = [138.3, 166.65, 268.65, 296.95, 384.05, 837.05, 1091.55, 1297.65, 1568.0]
+FALLOS = {166.65, 296.95, 837.05}
+REPETIR = set()
 ARO_Y = 190  # altura del aro en el proxy: el encuadre lo mantiene dentro
 FINAL = [(0.0, 1.6, "suscríbete para más"), (1.6, 5.4, "me ayuda mucho a seguir subiendo contenido para ustedes :)")]
 # textos clave: (clip, palabra que lo dispara, texto)
 CLAVES = [("IMG_1079", r"baloncesto|baguncesto", "todo por el baloncesto"),
-          ("IMG_1104", r"marten", "dr. martens · 90 €"), ("IMG_1111", r"adidas", "mi tienda favorita"),
+          ("IMG_1105", r"martens", "dr. martens · 90 €"), ("IMG_1111", r"adidas", "mi tienda favorita"),
           ("IMG_1112", r"80", "mochila · 80 €"), ("IMG_1113", r"superstar", "superstar · 84 €"),
           ("IMG_1121", r"79", "79 €"), ("IMG_1122", r"gané", "yo gané"),
           ("IMG_1133", r"salami", "salami · queso frito · huevo · plátano"), ("IMG_1133", r"villamella|villa", "villa mella")]
-P_MIN = 0.6  # confianza media mínima para subtitular una frase
+P_MIN = 0.5  # confianza media mínima para subtitular una frase (30-nov: faltaban subtítulos)
+
+
+# 30-nov (Jay): lo que se oyó mal. (clip, patrón sobre el texto en minúsculas, texto correcto); None = sin subtítulo
+CORRECCIONES = [
+    ("IMG_1092", r"maldito google", "maldito uber"),
+    ("IMG_1092", r"no quiero (ni )?preguntar( lo que me sabe?r?)?", "no quiero ni saber"),
+    ("IMG_1092", r"50 horas", "50 euros"),
+    ("IMG_1092", r"¿tú te acuerdas cuánto es esa mañana, verdad\?", None),
+    ("IMG_1097", r"\bcarhap\w*", "Carhartt"),
+    ("IMG_1107", r"\bnorfolk\b|\bnorface\b|\bnorth face\b", "North Face"),
+    ("IMG_1104", r"doctor mart[ií]n", "Dr. Martens"),
+    ("IMG_1105", r"pueta", "bota"),
+    ("IMG_1090", r"horias de terror", "historias de terror"),
+    ("IMG_1105", r"es que te dije que tengo truco.*", None),
+]
+
+
+def corregir(clip, ws):
+    for c, patron, nuevo in CORRECCIONES:
+        if c != clip:
+            continue
+        txt, pos = "", []
+        for i, w in enumerate(ws):
+            ini = len(txt)
+            txt += w[0].lower() + " "
+            pos.append((ini, len(txt) - 1))
+        for m in reversed(list(re.finditer(patron, txt))):
+            idx = [i for i, (a, b) in enumerate(pos) if a < m.end() and b > m.start()]
+            if not idx:
+                continue
+            i0, i1 = idx[0], idx[-1]
+            if nuevo is None:
+                ws = ws[:i0] + [(w[0], w[1], w[2], 0.0) for w in ws[i0:i1 + 1]] + ws[i1 + 1:]
+                continue
+            nw = nuevo.split()
+            # lo que había antes de la coincidencia dentro de la primera palabra y después en la última se conserva
+            pre = txt[pos[i0][0]:m.start()].strip()
+            post = txt[m.end():pos[i1][1]].strip()
+            if post and not re.search(r"\w", post):  # solo puntuación: va pegada a la última palabra
+                nw[-1] += post
+                post = ""
+            nw = ([pre] if pre else []) + nw + ([post] if post else [])
+            a, b = ws[i0][1], ws[i1][2]
+            paso = (b - a) / len(nw)
+            ws = ws[:i0] + [(x, a + k * paso, a + (k + 1) * paso, 1.0) for k, x in enumerate(nw)] + ws[i1 + 1:]
+    return ws
 
 
 def palabras(clip):
-    """(palabra, inicio, fin, probabilidad) — de la transcripción con confianza si existe."""
-    if (TRP / f"{clip}.json").exists():
-        d = json.loads((TRP / f"{clip}.json").read_text())
-        return [(w.strip(), a, b, p if s["ns"] < 0.6 else 0.0) for s in d["segs"] for w, a, b, p in s["w"] if w.strip()]
+    """(palabra, inicio, fin, probabilidad) — de la transcripción con confianza (la de vocabulario si existe)."""
+    for carpeta in (TRP2, TRP):
+        if (carpeta / f"{clip}.json").exists():
+            d = json.loads((carpeta / f"{clip}.json").read_text())
+            ws = [(w.strip(), a, b, p if s["ns"] < 0.6 else 0.0) for s in d["segs"] for w, a, b, p in s["w"] if w.strip()]
+            return corregir(clip, ws)
     d = json.loads((TR / f"{clip}.json").read_text())
     return [(w.strip(), a, b, 1.0) for s in d["segs"] for w, a, b in s["w"] if w.strip()]
 
@@ -101,6 +159,12 @@ def frases(clip, presupuesto, op):
     if op.get("despues_palabra"):
         k = next(i for i, w in enumerate(ws) if limpio(w[0]) == op["despues_palabra"])
         ws = ws[k + 1:]
+    if op.get("desde") is not None:
+        ws = [w for w in ws if w[1] >= op["desde"]]
+    if op.get("hasta") is not None:
+        ws = [w for w in ws if w[2] <= op["hasta"]]
+    for q0, q1 in op.get("quitar", []):
+        ws = [w for w in ws if w[2] <= q0 or w[1] >= q1]
     if not ws:
         return []
     tramos = [[ws[0][1], ws[0][2], [ws[0]]]]
@@ -207,24 +271,48 @@ def edl():
             continue
         if planos == "1V1":
             for k, t in enumerate(TIROS):
-                add(clip="IMG_0103", a=t - 3.5, b=t + 1.2, voz=True, zoom=zoom_1v1(t - 3.5, 4.7, 1.5, 1.75),
+                add(clip="IMG_0103", a=t - 3.5, b=t + (1.2 if t in FALLOS else 1.6), voz=True, zoom=zoom_1v1(t - 3.5, 4.7, 1.5, 1.75),
                     rotulo=hora if k == 0 else None, **comun)
                 if t in REPETIR:
                     add(clip="IMG_0103", a=t - 1.2, b=t + 0.6, vel=0.5, voz=False, zoom=zoom_1v1(t - 1.2, 1.8, 1.9, 2.05),
                         sfx="boom", **comun)
             continue
+        if planos == "NEGRO":
+            add(clip=NEGRO, a=0.0, b=0.7, voz=False, **comun)
+            continue
         if planos == "FINAL":
             add(clip=NEGRO, a=0.0, b=FINAL[-1][1], voz=False, textos=FINAL, **comun)
             continue
         for clip, p, op in planos:
+            cm = dict(comun, pistas=op.get("pistas", pistas))
             if isinstance(p, tuple):
                 L = p[1] - p[0]
-                a = ventana(f"{clip}@{p[0]}+{L:.2f}", clip, p[0], L)
-                add(clip=clip, a=a, b=a + L, voz=False, rotulo=hora if primero else None, **comun)
+                if op.get("voz"):  # tramo seguido con su sonido (p. ej. el juego entero)
+                    pal = [w for w in palabras(clip) if p[0] <= w[1] and w[2] <= p[1]]
+                    add(clip=clip, a=p[0], b=p[1], pal=pal, rotulo=hora if primero else None, **cm)
+                else:
+                    a = ventana(f"{clip}@{p[0]}+{L:.2f}", clip, p[0], L)
+                    add(clip=clip, a=a, b=a + L, voz=False, rotulo=hora if primero else None, **cm)
                 primero = False
                 continue
-            for a, b, pal in frases(clip, p, op):
-                add(clip=clip, a=round(a, 3), b=round(b, 3), pal=pal, rotulo=hora if primero else None, **comun)
+            trozos = frases(clip, p, op)
+            if op.get("golpe"):  # corte con zoom de golpe a la cara + "vine boom"
+                tg, gx, gy = op["golpe"]
+                nuevos = []
+                for a, b, pal in trozos:
+                    if a < tg <= b + 1.5:
+                        nuevos.append((a, tg, [w for w in pal if w[2] <= tg], None))
+                        nuevos.append((tg, max(b, tg + 1.2), [w for w in pal if w[2] > tg], tg))
+                    else:
+                        nuevos.append((a, b, pal, None))
+                trozos = nuevos
+            else:
+                trozos = [(a, b, pal, None) for a, b, pal in trozos]
+            for a, b, pal, g in trozos:
+                extra = {}
+                if g is not None:
+                    extra = dict(zoom={"c0": (gx, gy), "c1": (gx, gy), "z0": 1.38, "z1": 1.45}, sfx="vineboom")
+                add(clip=clip, a=round(a, 3), b=round(b, 3), pal=pal, rotulo=hora if primero else None, **extra, **cm)
                 primero = False
     # zoom muy sutil de vez en cuando mientras habla; recursos casi quietos; fundido cruzado al cambiar de escena
     t, k = 0.0, 0
@@ -237,6 +325,7 @@ def edl():
                 z = (1.0, 1.025)
             c["zoom"] = {"c0": (480, 270), "c1": (480, 270), "z0": z[0], "z1": z[1]}
         c["xf"] = i > 0 and c["escena"] != cortes[i - 1]["escena"] and c["escena"] != "preview" and cortes[i - 1]["clip"] != NEGRO
+        c["desde_negro"] = i > 0 and cortes[i - 1]["clip"] == NEGRO and c["clip"] != NEGRO
         if c["xf"]:
             t -= XF  # 18 fotogramas
         nf = max(30, round((c["b"] - c["a"]) / c["vel"] * 60))  # duración exacta en fotogramas de 60 fps
@@ -259,7 +348,7 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Inter Medium,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&H98000000,0,0,0,0,100,100,0.3,0,1,0,1.3,2,240,240,72,1
+Style: Sub,Inter Medium,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H98000000,0,0,0,0,100,100,0.3,0,1,0,1.3,2,240,240,72,1
 Style: Hora,Inter Medium,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,0,2.2,5,100,100,0,1
 Style: Clave,Inter Medium,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0.5,0,1,0,1.8,8,200,200,110,1
 Style: Fin,Inter Medium,36,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0.3,0,1,0,0,5,100,100,0,1
@@ -280,7 +369,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         def cerrar():
             nonlocal omitidas
             if bloque:
-                if np.mean([x[3] for x in bloque]) >= P_MIN and min(x[3] for x in bloque) >= 0.2:
+                if np.mean([x[3] for x in bloque]) >= P_MIN and min(x[3] for x in bloque) >= 0.1:
                     subs.append((bloque[0][1], bloque[-1][2], " ".join(x[0] for x in bloque)))
                 else:
                     omitidas += 1
@@ -328,6 +417,8 @@ def vf_plano(c, W, H, off=0.0):
     if c["vel"] != 1.0:
         f.append(f"setpts=PTS/{c['vel']},minterpolate=fps=60:mi_mode=blend")
     f += ["fps=60", "setsar=1", "format=yuv420p"]
+    if c.get("desde_negro") and off == 0.0:
+        f.append("fade=t=in:st=0:d=0.45")
     return f
 
 
@@ -529,7 +620,7 @@ def mezcla(voz_wav, cortes, dur, ruta):
     usadas = []
     bloques, ini = [], 0
     for i, c in enumerate(cortes):
-        if i + 1 == len(cortes) or cortes[i + 1]["escena"] != c["escena"]:
+        if i + 1 == len(cortes) or (cortes[i + 1]["escena"], cortes[i + 1]["pistas"]) != (c["escena"], c["pistas"]):
             bloques.append((cortes[ini]["t"], c["t"] + c["dur"], c["pistas"], c["escena"]))
             ini = i + 1
     for t0, t1, pistas, esc in bloques:
@@ -574,7 +665,7 @@ def mezcla(voz_wav, cortes, dur, ruta):
         if c.get("sfx"):
             s = leer(J / "sfx" / f"SFX_{c['sfx']}.wav")
             i0 = int(c["t"] * SR)
-            x[i0:i0 + len(s)] += s[: n - i0] * 0.3
+            x[i0:i0 + len(s)] += s[: n - i0] * {"vineboom": 0.5}.get(c["sfx"], 0.3)
     for u in usadas:
         print("música", *u)
     tmp = J / "_mezcla_tmp.wav"

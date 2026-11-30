@@ -98,3 +98,16 @@ Entrega: **1080p 60 fps** (horizontal), **12–15 min**, en **español** (Jay ha
   ganancia fija + limitador (loudnorm cambiaba a modo dinámico y subía la música). Medido: música sola 10 dB bajo su
   voz, preview 6,5 dB, −15,1 LUFS, pico −0,8 dB. `montaje.py audio` rehace solo el sonido sobre el vídeo final (4 min).
 - Entregado v3 (29-nov): 13:15, móvil 28 MB + 1080p60 en 3 partes (el envío no acepta archivos de más de ~450 MB).
+
+### Notas de Jay (Jeremiah) sobre la v3 → v4 (30-nov)
+- 1v1: 3 fallos guapos (166,65 · 296,95 · 837,05) + 6 canastas: Ongu (gris con trenzas) 138,3 y 384,05; Jay
+  (sudadera negra Dellacroce) 268,65 y las 3 secuencias que le gustaron (1091,55 · 1297,65 · 1568,0). Sin
+  repeticiones ni golpe. Canastas comprobadas siguiendo el balón (entra desde arriba y cae por el centro de la red).
+- Fuera IMG_1073 (sentado en el pabellón) tras el entreno; pantalla negra antes del curro (cambio de lugar).
+- Bus: canción graciosa (pista "piedra") + zoom de golpe a su cara + "vine boom" sintetizado (sin créditos) cuando pone
+  la cara de "¿cómo vas a decir eso?" (IMG_1090 8,45 s). Llegada con contexto: "llegamos en 20 minutos" (IMG_1088
+  139–150 s) + plano de entrada al outlet (IMG_1093).
+- Piedra-papel-tijera entero hasta que se ve quién gana (IMG_1095 19,6–39,8 s).
+- Fuera el trozo de IMG_1104 3–9 s; IMG_1116 entero hasta que termina de explicar las zapas.
+- Subtítulos un poco más grandes (Inter Medium 44). Transcripción nueva con vocabulario (`transcripcion_p2`) y
+  correcciones (`CORRECCIONES` en montaje.py: Uber, "no quiero ni saber", Carhartt, North Face, bota…).
