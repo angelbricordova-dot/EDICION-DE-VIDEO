@@ -111,3 +111,4 @@ Entrega: **1080p 60 fps** (horizontal), **12–15 min**, en **español** (Jay ha
 - Fuera el trozo de IMG_1104 3–9 s; IMG_1116 entero hasta que termina de explicar las zapas.
 - Subtítulos un poco más grandes (Inter Medium 44). Transcripción nueva con vocabulario (`transcripcion_p2`) y
   correcciones (`CORRECCIONES` en montaje.py: Uber, "no quiero ni saber", Carhartt, North Face, bota…).
+- Entregado v4 (30-nov): 13:09, −15,5 LUFS, pico −1,7 dB; móvil 28 MB + 1080p60 en 3 partes.

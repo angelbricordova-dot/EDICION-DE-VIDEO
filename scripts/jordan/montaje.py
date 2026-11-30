@@ -665,7 +665,7 @@ def mezcla(voz_wav, cortes, dur, ruta):
         if c.get("sfx"):
             s = leer(J / "sfx" / f"SFX_{c['sfx']}.wav")
             i0 = int(c["t"] * SR)
-            x[i0:i0 + len(s)] += s[: n - i0] * {"vineboom": 0.5}.get(c["sfx"], 0.3)
+            x[i0:i0 + len(s)] += s[: n - i0] * {"vineboom": 0.4}.get(c["sfx"], 0.3)
     for u in usadas:
         print("música", *u)
     tmp = J / "_mezcla_tmp.wav"
@@ -675,7 +675,7 @@ def mezcla(voz_wav, cortes, dur, ruta):
                        capture_output=True, text=True).stderr
     m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
     # ganancia fija + limitador de picos (loudnorm, si no le cabe la ganancia, pasa a modo dinámico y sube la música)
-    af = f"volume={-14 - float(m['input_i']):.2f}dB,alimiter=limit=0.74:attack=5:release=60:level=false"
+    af = f"volume={-14 - float(m['input_i']):.2f}dB,alimiter=limit=0.66:attack=3:release=60:level=false"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp), "-af", af, "-ar", str(SR), str(ruta)], check=True)
     tmp.unlink()
 
