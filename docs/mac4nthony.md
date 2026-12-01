@@ -20,3 +20,14 @@ Música: "Dancin (Krono Remix)" – Aaron Smith ft. Luvli (`material/dancin.mp3`
 ## Fondos: los genera Alejandro con Gemini (mismo tipo de sitio, distinto del de la referencia)
 1. cuarto · 2. pasillo con taquillas · 3. aula (zona de alumnos) · 4. aula hacia la pizarra (profesor) ·
 5. examen con "0/10". Prompts en el chat del 30-nov. Carteles negros los hago yo.
+
+## Montaje (1-dic) — `scripts/mac4nthony/montaje.py`
+- Su grabación no tiene sonido (lo actúa en silencio, los diálogos van en texto): 19 tomas pegadas (cortes medidos
+  con el detector de escena). Cada frase de la referencia se emparejó con su toma por vestuario y gesto (jugar con
+  los puños, mano en la barbilla = "Mmm", la funda del portátil = mochila, el folio = el examen).
+- Recorte con Robust Video Matting (`public/mac4nthony/modelos/rvm_mobilenetv3_fp32.onnx`, colores de primer plano de
+  RVM para que no quede borde amarillo de su pared) sobre los fondos de Gemini (ligero desenfoque 1,2 px).
+- Tiempos, textos (con su ortografía: "Si bro", "¿que has sacado?") y cortes iguales a la referencia; carteles negros,
+  examen con zoom al 0/10 y zoom de golpe a su cara al final. Montserrat SemiBold 92 blanca con borde negro; el
+  primero en caja blanca; "Amigo:" y "Profesor:" en caja negra encima.
+- Música: "Dancin (Krono Remix)" desde 76,30 s, seguida, −14 LUFS. 53,4 s.
