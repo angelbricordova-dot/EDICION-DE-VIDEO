@@ -59,3 +59,11 @@ Música: "Dancin (Krono Remix)" – Aaron Smith ft. Luvli (`material/dancin.mp3`
 - Comprobado con boca.py: todos los textos salen a ±0,2 s de que empiece a mover la boca. Fuera los arranques en los
   que todavía vuelve de la cámara (cara que encoge: toma 2 hasta 15,6 s, toma 5 hasta 39,9 s).
 - Profesor: segunda toma ("Vale clase, sentaros" 192,9 s, "Este es el tuyo" 195,1 s al entregar el folio).
+
+## v4 (2-dic): la primera parte (el cuarto) con cada frase en su toma
+- Toma 2 (14,6–22,4): pelea de broma y a los 16,8 s se queda **callado con cara rara** → plano 3 (el amigo le
+  pregunta "¿Qué pasa?"). Antes se usaba para "Bro, me acabo de acordar…" y no movía la boca.
+- Toma 3: 24,4–26,4 cara de dolor con ojos cerrados ("Bro, me acabo de acordar…") y 26,5–29,7 habla ("tenemos un
+  examen la semana que viene").
+- Toma 4: 36,0 ojos muy abiertos = "¿En serio?". Toma 5: mano en la barbilla ("Mmm") y habla a 41,7 = "¿No
+  deberíamos empezar a estudiar?". Toma 6: mano en la barbilla, sonríe y habla a 47,6 = "Entonces yo tampoco…".

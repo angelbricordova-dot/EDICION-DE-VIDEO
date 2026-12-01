@@ -35,13 +35,13 @@ DUR = 53.4  # lo mismo que el reel de referencia
 PLANOS = [
     (0.00, 1.47, "toma", "cuarto", 8.00, 1.0, (1.0, 1.0)),         # él "peleando" de broma
     (1.47, 2.80, "toma", "cuarto", 115.60, 1.0, (1.0, 1.0)),       # el amigo
-    (2.80, 4.70, "toma", "cuarto", 10.90, 1.0, (1.11, 1.0)),       # él sigue "peleando" (su primera toma, ya colocado)
+    (2.80, 4.70, "toma", "cuarto", 15.70, 1.0, (1.11, 1.0)),       # él deja de jugar y se queda raro, callado (toma 2)
     (4.70, 6.10, "toma", "cuarto", 123.40, 1.0, (1.0, 1.0)),       # amigo: ¿Qué pasa?
-    (6.10, 10.20, "toma", "cuarto", 16.75, 1.0, (1.0, 1.08)),      # él: me acabo de acordar / tenemos un examen
+    (6.10, 10.20, "toma", "cuarto", 24.40, 1.3, (1.0, 1.08)),      # él (toma 3): cara de dolor "me acabo de acordar" / habla "tenemos un examen"
     (10.20, 11.90, "toma", "cuarto", 127.50, 1.0, (1.0, 1.07)),    # amigo: ¿Y qué?
-    (11.90, 14.40, "toma", "cuarto", 39.90, 1.1, (1.08, 1.0)),    # él: Mmm (mano en la barbilla) / ¿No deberíamos…?
+    (11.90, 14.40, "toma", "cuarto", 40.20, 1.28, (1.08, 1.0)),   # él (toma 5): Mmm (mano en la barbilla) / ¿No deberíamos…?
     (14.40, 16.67, "toma", "cuarto", 132.80, 1.0, (1.0, 1.08)),    # amigo: Yo no voy a estudiar
-    (16.67, 17.97, "toma", "cuarto", 34.20, 1.0, (1.0, 1.0)),      # él: ¿En serio?
+    (16.67, 17.97, "toma", "cuarto", 35.95, 1.0, (1.0, 1.0)),      # él (toma 4): ¿En serio? (ojos muy abiertos)
     (17.97, 19.50, "toma", "cuarto", 139.10, 1.0, (1.0, 1.0)),     # amigo: Si bro
     (19.50, 21.73, "toma", "cuarto", 47.40, 1.0, (1.0, 1.0)),      # él: Entonces yo tampoco voy a estudiar
     (21.73, 23.60, "toma", "cuarto", 145.00, 1.0, (1.0, 1.09)),    # amigo: ¡Esa es!
@@ -69,11 +69,11 @@ TEXTOS = [
     (0.00, 3.50, TITULO, None),
     (4.70, 5.00, "", "Amigo:"),
     (5.00, 6.10, "“¿Qué pasa?”", "Amigo:"),
-    (6.10, 8.00, "“Bro, me acabo de\\Nacordar...”", None),
-    (8.00, 10.20, "“tenemos un examen\\Nla semana que viene”", None),
+    (6.10, 7.68, "“Bro, me acabo de\\Nacordar...”", None),
+    (7.68, 10.20, "“tenemos un examen\\Nla semana que viene”", None),
     (11.00, 11.90, "“¿Y qué?”", None),
-    (11.90, 12.55, "“Mmm”", None),
-    (12.55, 14.40, "“¿No deberíamos\\Nempezar a estudiar?”", None),
+    (11.90, 13.07, "“Mmm”", None),
+    (13.07, 14.40, "“¿No deberíamos\\Nempezar a estudiar?”", None),
     (15.00, 16.67, "“Yo no voy a estudiar”", None),
     (16.67, 17.97, "“¿En serio?”", None),
     (17.97, 19.50, "“Si bro”", None),
