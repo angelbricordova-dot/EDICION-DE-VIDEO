@@ -28,43 +28,46 @@ MUSICA_DESDE = 76.30
 DUR = 53.4
 
 # (desde, hasta en el video, qué, fondo u opciones, segundo de su grabación)
+# 1-dic: cada toma arranca cuando empieza a mover la boca (boca.py; el texto sale justo al hablar), sin las partes
+# en las que se acomoda o va a la cámara.
 PLANOS = [
     (0.0, 1.2, "toma", "cuarto", 7.4),       # él jugando
     (1.2, 2.3, "toma", "cuarto", 111.4),     # el amigo jugando
     (2.3, 3.5, "toma", "cuarto", 10.0),       # él jugando
     (3.5, 4.4, "toma", "cuarto", 12.6),       # él se gira
-    (4.4, 6.0, "toma", "cuarto", 114.0),     # amigo: ¿Qué pasa?
-    (6.0, 10.0, "toma", "cuarto", 17.2),     # él: me acabo de acordar… examen
-    (10.0, 12.0, "toma", "cuarto", 120.5),   # amigo: ¿Y qué?
-    (12.0, 12.5, "toma", "cuarto", 39.4),    # él: Mmm (mano en la barbilla)
-    (12.5, 14.5, "toma", "cuarto", 24.0),    # él: ¿No deberíamos empezar a estudiar?
-    (14.5, 16.5, "toma", "cuarto", 127.2),   # amigo: Yo no voy a estudiar
-    (16.5, 18.0, "toma", "cuarto", 33.5),    # él: ¿En serio?
-    (18.0, 19.5, "toma", "cuarto", 132.6),   # amigo: Si bro
-    (19.5, 21.5, "toma", "cuarto", 49.0),    # él: Entonces yo tampoco voy a estudiar
-    (21.5, 23.5, "toma", "cuarto", 146.8),   # amigo: ¡Esa es!
+    (4.4, 6.0, "toma", "cuarto", 115.3),     # amigo: ¿Qué pasa?
+    (6.0, 10.0, "toma", "cuarto", 15.1),     # él: me acabo de acordar… examen
+    (10.0, 12.0, "toma", "cuarto", 122.8),   # amigo: ¿Y qué?
+    (12.0, 12.5, "toma", "cuarto", 39.9),    # él: Mmm (mano en la barbilla)
+    (12.5, 14.5, "toma", "cuarto", 26.4),    # él: ¿No deberíamos empezar a estudiar?
+    (14.5, 16.5, "toma", "cuarto", 127.7),   # amigo: Yo no voy a estudiar
+    (16.5, 18.0, "toma", "cuarto", 33.8),    # él: ¿En serio?
+    (18.0, 19.5, "toma", "cuarto", 133.3),   # amigo: Si bro
+    (19.5, 21.5, "toma", "cuarto", 47.8),    # él: Entonces yo tampoco voy a estudiar
+    (21.5, 23.5, "toma", "cuarto", 146.6),   # amigo: ¡Esa es!
     (23.5, 24.9, "negro", "1 semana después...", None),
-    (24.9, 27.5, "toma", "pasillo", 54.0),   # él (con la mochila): no he estudiado
-    (27.5, 29.0, "toma", "pasillo", 151.0),  # amigo: Yo tampoco
-    (29.0, 31.5, "toma", "pasillo", 65.5),   # él: Vamos
-    (31.5, 33.0, "toma", "pasillo", 158.6),  # amigo: Si
+    (24.9, 27.5, "toma", "pasillo", 56.5),   # él (con la mochila): no he estudiado
+    (27.5, 29.0, "toma", "pasillo", 153.8),  # amigo: Yo tampoco
+    (29.0, 31.5, "toma", "pasillo", 65.8),   # él: Vamos
+    (31.5, 33.0, "toma", "pasillo", 159.3),  # amigo: Si
     (33.0, 34.5, "negro", "Día de resultados", None),
-    (34.5, 37.5, "toma", "aula-alumnos", 74.6),   # él: me voy a sacar un 0 tremendo
-    (37.5, 40.0, "toma", "aula-alumnos", 170.6),  # amigo: Umm… si, yo igual
-    (40.0, 42.0, "toma", "aula-pizarra", 186.0),  # profesor: Vale clase, sentaros
-    (42.0, 43.0, "toma", "aula-pizarra", 195.0),  # profesor: Este es el tuyo
+    (34.5, 37.5, "toma", "aula-alumnos", 77.6),   # él: me voy a sacar un 0 tremendo
+    (37.5, 40.0, "toma", "aula-alumnos", 168.4),  # amigo: Umm… si, yo igual
+    (40.0, 42.0, "toma", "aula-pizarra", 186.9),  # profesor: Vale clase, sentaros
+    (42.0, 43.0, "toma", "aula-pizarra", 195.6),  # profesor: Este es el tuyo
     (43.0, 44.0, "toma", "aula-alumnos", 88.2),   # él recibe el examen
     (44.0, 45.0, "examen", None, None),           # el 0/10
-    (45.0, 46.5, "toma", "aula-alumnos", 90.2),   # él: Lo sabía
-    (46.5, 48.0, "toma", "aula-alumnos", 95.0),   # él: Bro ¿que has sacado?
-    (48.0, 50.5, "toma", "aula-alumnos", 177.4),  # amigo: Umm… he sacado un 10
-    (50.5, 51.5, "toma", "aula-alumnos", 103.0),  # él reacciona
-    (51.5, DUR, "zoom", "aula-alumnos", 105.0),   # zoom de golpe a su cara
+    (45.0, 46.5, "toma", "aula-alumnos", 90.5),   # él: Lo sabía
+    (46.5, 48.0, "toma", "aula-alumnos", 96.9),   # él: Bro ¿que has sacado?
+    (48.0, 50.5, "toma", "aula-alumnos", 178.8),  # amigo: Umm… he sacado un 10
+    (50.5, 51.5, "toma", "aula-alumnos", 102.4),  # él reacciona
+    (51.5, DUR, "zoom", "aula-alumnos", 104.0),   # zoom de golpe a su cara
 ]
 # textos (iguales a la referencia, con sus comillas y su ortografía): (desde, hasta, texto, etiqueta, estilo)
 TEXTOS = [
     (0.0, 3.5, "*Yo jugando con mi\\Namigo*", None, "caja"),
-    (4.5, 6.0, "“¿Qué pasa?”", "Amigo:", "comillas"),
+    (4.5, 5.0, "", "Amigo:", "comillas"),
+    (5.0, 6.0, "“¿Qué pasa?”", "Amigo:", "comillas"),
     (6.0, 8.0, "“Bro, me acabo de\\Nacordar...”", None, "comillas"),
     (8.0, 10.0, "“tenemos un examen\\Nla semana que viene”", None, "comillas"),
     (11.0, 12.0, "“¿Y qué?”", None, "comillas"),
