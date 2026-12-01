@@ -35,14 +35,14 @@ PLANOS = [
     (1.2, 2.3, "toma", "cuarto", 111.4),     # el amigo jugando
     (2.3, 3.5, "toma", "cuarto", 10.0),       # él jugando
     (3.5, 4.4, "toma", "cuarto", 12.6),       # él se gira
-    (4.4, 6.0, "toma", "cuarto", 115.3),     # amigo: ¿Qué pasa?
+    (4.4, 6.0, "toma", "cuarto", 123.2),     # amigo: ¿Qué pasa?
     (6.0, 10.0, "toma", "cuarto", 15.1),     # él: me acabo de acordar… examen
-    (10.0, 12.0, "toma", "cuarto", 122.8),   # amigo: ¿Y qué?
+    (10.0, 12.0, "toma", "cuarto", 127.2),   # amigo: ¿Y qué?
     (12.0, 12.5, "toma", "cuarto", 39.9),    # él: Mmm (mano en la barbilla)
     (12.5, 14.5, "toma", "cuarto", 26.4),    # él: ¿No deberíamos empezar a estudiar?
-    (14.5, 16.5, "toma", "cuarto", 127.7),   # amigo: Yo no voy a estudiar
+    (14.5, 16.5, "toma", "cuarto", 132.9),   # amigo: Yo no voy a estudiar
     (16.5, 18.0, "toma", "cuarto", 34.2),    # él: ¿En serio?
-    (18.0, 19.5, "toma", "cuarto", 133.3),   # amigo: Si bro
+    (18.0, 19.5, "toma", "cuarto", 139.1),   # amigo: Si bro
     (19.5, 21.5, "toma", "cuarto", 47.8),    # él: Entonces yo tampoco voy a estudiar
     (21.5, 23.5, "toma", "cuarto", 146.6),   # amigo: ¡Esa es!
     (23.5, 24.9, "negro", "1 semana después...", None),
