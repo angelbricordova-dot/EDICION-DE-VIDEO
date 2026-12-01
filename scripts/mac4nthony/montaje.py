@@ -29,12 +29,12 @@ DUR = 53.4
 
 # (desde, hasta en el video, qué, fondo u opciones, segundo de su grabación)
 PLANOS = [
-    (0.0, 1.2, "toma", "cuarto", 3.6),       # él jugando
+    (0.0, 1.2, "toma", "cuarto", 7.4),       # él jugando
     (1.2, 2.3, "toma", "cuarto", 111.4),     # el amigo jugando
-    (2.3, 3.5, "toma", "cuarto", 5.2),       # él jugando
-    (3.5, 4.4, "toma", "cuarto", 8.2),       # él se gira
+    (2.3, 3.5, "toma", "cuarto", 10.0),       # él jugando
+    (3.5, 4.4, "toma", "cuarto", 12.6),       # él se gira
     (4.4, 6.0, "toma", "cuarto", 114.0),     # amigo: ¿Qué pasa?
-    (6.0, 10.0, "toma", "cuarto", 15.6),     # él: me acabo de acordar… examen
+    (6.0, 10.0, "toma", "cuarto", 17.2),     # él: me acabo de acordar… examen
     (10.0, 12.0, "toma", "cuarto", 120.5),   # amigo: ¿Y qué?
     (12.0, 12.5, "toma", "cuarto", 39.4),    # él: Mmm (mano en la barbilla)
     (12.5, 14.5, "toma", "cuarto", 24.0),    # él: ¿No deberíamos empezar a estudiar?
@@ -49,7 +49,7 @@ PLANOS = [
     (29.0, 31.5, "toma", "pasillo", 65.5),   # él: Vamos
     (31.5, 33.0, "toma", "pasillo", 158.6),  # amigo: Si
     (33.0, 34.5, "negro", "Día de resultados", None),
-    (34.5, 37.5, "toma", "aula-alumnos", 73.0),   # él: me voy a sacar un 0 tremendo
+    (34.5, 37.5, "toma", "aula-alumnos", 74.6),   # él: me voy a sacar un 0 tremendo
     (37.5, 40.0, "toma", "aula-alumnos", 170.6),  # amigo: Umm… si, yo igual
     (40.0, 42.0, "toma", "aula-pizarra", 186.0),  # profesor: Vale clase, sentaros
     (42.0, 43.0, "toma", "aula-pizarra", 195.0),  # profesor: Este es el tuyo
@@ -118,20 +118,20 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Comillas,Montserrat Thin SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,5,60,60,0,1
-Style: Caja,Montserrat Thin SemiBold,56,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,14,0,5,60,60,0,1
-Style: Etiqueta,Montserrat Thin SemiBold,56,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,14,0,5,60,60,0,1
-Style: Cartel,Montserrat Thin SemiBold,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
+Style: Comillas,Montserrat Thin SemiBold,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,7,0,5,60,60,0,1
+Style: Caja,Montserrat Thin SemiBold,90,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,3,20,0,5,60,60,0,1
+Style: Etiqueta,Montserrat Thin SemiBold,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,3,18,0,5,60,60,0,1
+Style: Cartel,Montserrat Thin SemiBold,90,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     ev = []
     for a, b, tx, et, est in TEXTOS:
-        y = 405 if "\\N" in tx else 420
+        y = 400 if "\\N" in tx else 420
         if et:
-            ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},Etiqueta,,0,0,0,,{{\\pos(540,290)}}{et}")
-            y = 430
+            ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},Etiqueta,,0,0,0,,{{\\pos(540,270)}}{et}")
+            y = 440
         ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},{'Caja' if est == 'caja' else 'Comillas'},,0,0,0,,{{\\pos(540,{y})}}{tx}")
     for a, b, tipo, tx, _ in PLANOS:
         if tipo == "negro":
