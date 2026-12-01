@@ -41,7 +41,7 @@ PLANOS = [
     (12.0, 12.5, "toma", "cuarto", 39.9),    # él: Mmm (mano en la barbilla)
     (12.5, 14.5, "toma", "cuarto", 26.4),    # él: ¿No deberíamos empezar a estudiar?
     (14.5, 16.5, "toma", "cuarto", 127.7),   # amigo: Yo no voy a estudiar
-    (16.5, 18.0, "toma", "cuarto", 33.8),    # él: ¿En serio?
+    (16.5, 18.0, "toma", "cuarto", 34.2),    # él: ¿En serio?
     (18.0, 19.5, "toma", "cuarto", 133.3),   # amigo: Si bro
     (19.5, 21.5, "toma", "cuarto", 47.8),    # él: Entonces yo tampoco voy a estudiar
     (21.5, 23.5, "toma", "cuarto", 146.6),   # amigo: ¡Esa es!
@@ -53,7 +53,7 @@ PLANOS = [
     (33.0, 34.5, "negro", "Día de resultados", None),
     (34.5, 37.5, "toma", "aula-alumnos", 77.6),   # él: me voy a sacar un 0 tremendo
     (37.5, 40.0, "toma", "aula-alumnos", 168.4),  # amigo: Umm… si, yo igual
-    (40.0, 42.0, "toma", "aula-pizarra", 186.9),  # profesor: Vale clase, sentaros
+    (40.0, 42.0, "toma", "aula-pizarra", 187.2),  # profesor: Vale clase, sentaros
     (42.0, 43.0, "toma", "aula-pizarra", 195.6),  # profesor: Este es el tuyo
     (43.0, 44.0, "toma", "aula-alumnos", 88.2),   # él recibe el examen
     (44.0, 45.0, "examen", None, None),           # el 0/10
@@ -135,7 +135,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if et:
             ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},Etiqueta,,0,0,0,,{{\\pos(540,270)}}{et}")
             y = 440
-        ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},{'Caja' if est == 'caja' else 'Comillas'},,0,0,0,,{{\\pos(540,{y})}}{tx}")
+        larga = max(len(x) for x in tx.split("\\N")) if tx else 1
+        fs = min(92, int(1000 / (0.56 * larga)))  # las frases largas, más pequeñas para que quepan (como la referencia)
+        ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},{'Caja' if est == 'caja' else 'Comillas'},,0,0,0,,{{\\pos(540,{y})\\fs{fs}}}{tx}")
     for a, b, tipo, tx, _ in PLANOS:
         if tipo == "negro":
             ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},Cartel,,0,0,0,,{{\\pos(540,960)}}{tx}")
