@@ -34,3 +34,21 @@ Ver el texto aprobado en el chat del 19-nov; se guarda aquí cuando Alejandro lo
 - Respuestas a las preguntas del guion (recuerdos, fecha de inicio, cómo se conocieron).
 - Fotos y videos de ellos y de ella; formato (16:9 cine o vertical).
 - Grabar la voz cuando el guion esté aprobado.
+
+## Paquete final (1-dic) → montaje completo en Remotion
+Alejandro mandó el paquete "Considera los lirios" (`public/angelica/paquete/paquete-video-mi-lirio/`): voz en off
+limpia (4:12), subtítulos, guion visual plano por plano, 72 fotos (A–J), clips, música (*Everything is romantic*,
+Alina Kay remix) y el primer audio de voz de ella. Ella cumplió 19 el 22-11-2026; la llama "mi Lirio".
+- **Formato:** vertical 1080×1920, 30 fps, 4:32 (13 s de apertura + voz + 7 s de cierre). `src/angelica/Lirios.tsx`
+  (`Lirios` con subtítulos y `LiriosSinSubtitulos`), planos en `scripts/angelica/guion.py` → `src/angelica/guion.json`.
+- **Estilo:** Ken Burns lento, fundidos de 0,35 s, cálido con grano y viñeta; mes difícil frío/desaturado; giro de
+  color a 1:40. Fotos pequeñas (chats, la niña, iglesia…) en tarjeta sobre vinotinto, sin pixelar.
+- **Textos:** versículo (Fraunces Italic amarillo pálido), "Mi Lirio" con el lirio, "19", "20 · 25 · 30", nota en
+  Caveat "miedo de no ser suficiente", trenza de tres hilos "Tú · yo · Dios" (con temblor), cierre "Feliz
+  cumpleaños, mi Lirio · 22 · 11 · 2026". Subtítulos DM Sans crema con sombra (sin repetir el versículo).
+- **Stock:** lirios, billetes, lluvia y libreta generados con IA en Canva (`public/angelica/stock/`). Tulipanes,
+  anillo y pinceladas no salieron (cuota de Canva agotada): tulipanes = foto de flores en la Plaza La Soledad; anillo
+  de oro y pinceladas de colores = gráficos animados propios.
+- **Sonido** (`scripts/angelica/mezcla.py`): su primer audio solo sobre negro; colchón de acordes sintetizado (sin
+  derechos) hasta 1:01; nota grave casi en silencio en el mes difícil; vuelve en el giro; *Everything is romantic*
+  desde 2:27 y crece al final; música −19 dB bajo la voz; −14 LUFS.

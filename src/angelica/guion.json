@@ -1,0 +1,1172 @@
+{
+ "fps": 30,
+ "duracion": 272.3,
+ "apertura": 13.0,
+ "planos": [
+  {
+   "a": 0.0,
+   "b": 13.0,
+   "tipo": "negro",
+   "texto": "16 · 10 · 2025"
+  },
+  {
+   "a": 13.0,
+   "b": 29.0,
+   "tipo": "stock",
+   "oscuro": 0.45,
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "src": "angelica/stock/lirios.jpg",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "a": 29.0,
+   "b": 32.2,
+   "tipo": "stock",
+   "color": "frio",
+   "src": "angelica/stock/billetes.jpg",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "a": 32.2,
+   "b": 35.5,
+   "tipo": "stock",
+   "color": "frio",
+   "src": "angelica/stock/lluvia.jpg",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "a": 35.5,
+   "b": 40.7,
+   "tipo": "foto",
+   "color": "frio",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/C_el-mes-dificil/01_el-calle-con-lluvia.jpg",
+   "w": 1161,
+   "h": 909
+  },
+  {
+   "a": 40.7,
+   "b": 45.36,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/01_ella-sonriendo-primer-plano.jpg",
+   "w": 1020,
+   "h": 1020
+  },
+  {
+   "a": 45.36,
+   "b": 49.92,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/02_ella-jugo-amarillo-ropa-vinotinto.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 49.92,
+   "b": 50.7,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/03_ella-sueter-vinotinto.jpg",
+   "w": 584,
+   "h": 1280
+  },
+  {
+   "a": 50.7,
+   "b": 51.5,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/05_ella-cabello-suelto.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 51.5,
+   "b": 54.0,
+   "tipo": "video",
+   "desde": 0.0,
+   "src": "angelica/paquete/paquete-video-mi-lirio/05_videos/cumpleanos-velas-1.mp4"
+  },
+  {
+   "a": 54.0,
+   "b": 55.66,
+   "tipo": "video",
+   "desde": 0.6,
+   "src": "angelica/paquete/paquete-video-mi-lirio/05_videos/cumpleanos-velas-2.mp4"
+  },
+  {
+   "a": 55.66,
+   "b": 57.5,
+   "tipo": "foto",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/09_ella-de-nina-vestido-de-flores.jpg",
+   "w": 431,
+   "h": 416,
+   "tarjeta": true
+  },
+  {
+   "a": 57.5,
+   "b": 60.02,
+   "tipo": "foto",
+   "fundido": 0.9,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/07_ella-mirando-camara.jpg",
+   "w": 1038,
+   "h": 1280
+  },
+  {
+   "a": 60.02,
+   "b": 64.12,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/01_nosotros-rojo-sonriendo.jpg",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "a": 64.12,
+   "b": 67.5,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/A_apertura-flores/02_nosotros-con-ramo.jpg",
+   "w": 878,
+   "h": 713,
+   "tarjeta": true
+  },
+  {
+   "a": 67.5,
+   "b": 70.0,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/14_primera-cita-tdk.jpg",
+   "w": 751,
+   "h": 633,
+   "tarjeta": true
+  },
+  {
+   "a": 70.0,
+   "b": 75.3,
+   "tipo": "foto",
+   "anegro": 1.0,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/04_14-febrero-1.jpg",
+   "w": 2560,
+   "h": 1920
+  },
+  {
+   "a": 75.3,
+   "b": 77.46,
+   "tipo": "negro"
+  },
+  {
+   "a": 77.46,
+   "b": 83.5,
+   "tipo": "foto",
+   "color": "frio",
+   "zoom": [
+    1.0,
+    1.1
+   ],
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/C_el-mes-dificil/01_el-calle-con-lluvia.jpg",
+   "w": 1161,
+   "h": 909
+  },
+  {
+   "a": 83.5,
+   "b": 86.38,
+   "tipo": "stock",
+   "color": "frio",
+   "src": "angelica/stock/lluvia.jpg",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "a": 86.38,
+   "b": 90.5,
+   "tipo": "stock",
+   "color": "frio",
+   "src": "angelica/stock/libreta.jpg",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "a": 90.5,
+   "b": 95.38,
+   "tipo": "foto",
+   "color": "frio",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/C_el-mes-dificil/03_el-frente-al-espejo.jpg",
+   "w": 624,
+   "h": 793,
+   "tarjeta": true
+  },
+  {
+   "a": 95.38,
+   "b": 104.0,
+   "tipo": "foto",
+   "color": "frio",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/C_el-mes-dificil/02_el-en-la-barberia.jpg",
+   "w": 716,
+   "h": 873
+  },
+  {
+   "a": 104.0,
+   "b": 112.94,
+   "tipo": "foto",
+   "color": "frio",
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/C_el-mes-dificil/05_el-en-clase-2.jpg",
+   "w": 684,
+   "h": 883
+  },
+  {
+   "a": 112.94,
+   "b": 116.7,
+   "tipo": "foto",
+   "color": "giro",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/05_ella-cabello-suelto.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 116.7,
+   "b": 117.7,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/04_ella-con-audifonos.jpg",
+   "w": 810,
+   "h": 1080
+  },
+  {
+   "a": 117.7,
+   "b": 118.7,
+   "tipo": "foto",
+   "tarjeta": true,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/D_ella-se-quedo-chats-y-llamadas/08_chat-ganas-de-verte.jpg",
+   "w": 354,
+   "h": 130
+  },
+  {
+   "a": 118.7,
+   "b": 119.68,
+   "tipo": "foto",
+   "tarjeta": true,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/D_ella-se-quedo-chats-y-llamadas/03_llamada-10-horas.jpg",
+   "w": 408,
+   "h": 123
+  },
+  {
+   "a": 119.68,
+   "b": 122.44,
+   "tipo": "foto",
+   "tarjeta": true,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/D_ella-se-quedo-chats-y-llamadas/01_chat-me-regana-por-gastar.jpg",
+   "w": 408,
+   "h": 496
+  },
+  {
+   "a": 122.44,
+   "b": 127.08,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/06_ella-cara-graciosa.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 127.08,
+   "b": 130.54,
+   "tipo": "foto",
+   "tarjeta": true,
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/D_ella-se-quedo-chats-y-llamadas/02_chat-cuando-dios-quiera.jpg",
+   "w": 354,
+   "h": 184
+  },
+  {
+   "a": 130.54,
+   "b": 133.56,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/18_nosotros-bonitos.jpg",
+   "w": 1039,
+   "h": 773,
+   "tarjeta": true
+  },
+  {
+   "a": 133.56,
+   "b": 135.5,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/E_dios-y-la-iglesia/01_iglesia.jpg",
+   "w": 702,
+   "h": 898
+  },
+  {
+   "a": 135.5,
+   "b": 136.8,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/E_dios-y-la-iglesia/06_bautizo-1.jpg",
+   "w": 308,
+   "h": 399,
+   "tarjeta": true
+  },
+  {
+   "a": 136.8,
+   "b": 139.0,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/E_dios-y-la-iglesia/03_dia-que-me-regalo-la-biblia.jpg",
+   "w": 892,
+   "h": 604,
+   "tarjeta": true
+  },
+  {
+   "a": 139.0,
+   "b": 143.48,
+   "tipo": "stock",
+   "zoom": [
+    1.08,
+    1.0
+   ],
+   "fundido": 0.8,
+   "src": "angelica/stock/lirios.jpg",
+   "w": 1080,
+   "h": 1920
+  },
+  {
+   "a": 143.48,
+   "b": 146.38,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/F_espectador-y-el-VI/01_el-de-nino.jpg",
+   "w": 928,
+   "h": 799,
+   "tarjeta": true
+  },
+  {
+   "a": 146.38,
+   "b": 147.5,
+   "tipo": "video",
+   "desde": 0.5,
+   "src": "angelica/paquete/paquete-video-mi-lirio/05_videos/entrando-al-ciber.mp4"
+  },
+  {
+   "a": 147.5,
+   "b": 151.5,
+   "tipo": "foto",
+   "vi": true,
+   "tarjeta": true,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/F_espectador-y-el-VI/02_dibujo-VI-que-ella-pinto.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 151.5,
+   "b": 153.8,
+   "tipo": "video",
+   "desde": 4.0,
+   "src": "angelica/paquete/paquete-video-mi-lirio/05_videos/jugando-pool.mp4"
+  },
+  {
+   "a": 153.8,
+   "b": 155.6,
+   "tipo": "video",
+   "desde": 3.0,
+   "src": "angelica/paquete/paquete-video-mi-lirio/05_videos/piscina.mp4"
+  },
+  {
+   "a": 155.6,
+   "b": 157.6,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/13_gimnasio-espejo.jpg",
+   "w": 1920,
+   "h": 2560
+  },
+  {
+   "a": 157.6,
+   "b": 160.18,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/08_paseo-gorros-1.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "a": 160.18,
+   "b": 163.24,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/10_abrazados-mesa.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 163.24,
+   "b": 167.5,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/02_nosotros-rojo-2.jpg",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "a": 167.5,
+   "b": 171.58,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/11_abrazados-mesa-2.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 171.58,
+   "b": 173.9,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/03_nosotros-rojo-lengua.jpg",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "a": 173.9,
+   "b": 176.0,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/06_14-febrero-lengua.jpg",
+   "w": 2560,
+   "h": 1920
+  },
+  {
+   "a": 176.0,
+   "b": 178.1,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/15_primera-salida-con-mickey.jpg",
+   "w": 631,
+   "h": 835
+  },
+  {
+   "a": 178.1,
+   "b": 181.38,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/12_selfie-juntos.jpg",
+   "w": 2560,
+   "h": 1920
+  },
+  {
+   "a": 181.38,
+   "b": 185.88,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/A_apertura-flores/01_ella-oliendo-flores.jpg",
+   "w": 1440,
+   "h": 2560
+  },
+  {
+   "a": 185.88,
+   "b": 187.92,
+   "tipo": "foto",
+   "oscuro": 0.3,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/05_ella-cabello-suelto.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 187.92,
+   "b": 190.2,
+   "tipo": "foto",
+   "oscuro": 0.3,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/03_ella-sueter-vinotinto.jpg",
+   "w": 584,
+   "h": 1280
+  },
+  {
+   "a": 190.2,
+   "b": 193.1,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/08_ella-con-carnet.jpg",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "a": 193.1,
+   "b": 199.86,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/A_apertura-flores/03_plaza-la-soledad-con-flores.jpg",
+   "w": 917,
+   "h": 875
+  },
+  {
+   "a": 199.86,
+   "b": 202.4,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/01_ella-sonriendo-primer-plano.jpg",
+   "w": 1020,
+   "h": 1020
+  },
+  {
+   "a": 202.4,
+   "b": 204.22,
+   "tipo": "grafico",
+   "que": "anillo"
+  },
+  {
+   "a": 204.22,
+   "b": 207.0,
+   "tipo": "grafico",
+   "que": "pinceladas"
+  },
+  {
+   "a": 207.0,
+   "b": 212.34,
+   "tipo": "foto",
+   "vi": true,
+   "tarjeta": true,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/F_espectador-y-el-VI/02_dibujo-VI-que-ella-pinto.jpg",
+   "w": 960,
+   "h": 1280
+  },
+  {
+   "a": 212.34,
+   "b": 220.7,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/C_el-mes-dificil/03_el-frente-al-espejo.jpg",
+   "w": 624,
+   "h": 793,
+   "tarjeta": true
+  },
+  {
+   "a": 220.7,
+   "b": 223.98,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/E_dios-y-la-iglesia/02_nosotros-en-la-iglesia.jpg",
+   "w": 294,
+   "h": 492,
+   "tarjeta": true
+  },
+  {
+   "a": 223.98,
+   "b": 232.42,
+   "tipo": "grafico",
+   "que": "trenza"
+  },
+  {
+   "a": 232.42,
+   "b": 234.2,
+   "tipo": "foto",
+   "fundido": 0.8,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/01_ella-sonriendo-primer-plano.jpg",
+   "w": 1020,
+   "h": 1020
+  },
+  {
+   "a": 234.2,
+   "b": 237.38,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/B_ella/04_ella-con-audifonos.jpg",
+   "w": 810,
+   "h": 1080
+  },
+  {
+   "a": 237.38,
+   "b": 238.8,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/I_su-familia/01_ella-y-su-hermana.jpg",
+   "w": 502,
+   "h": 608,
+   "tarjeta": true
+  },
+  {
+   "a": 238.8,
+   "b": 240.32,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/I_su-familia/02_ella-y-su-hermana-2.jpg",
+   "w": 691,
+   "h": 898
+  },
+  {
+   "a": 240.32,
+   "b": 242.56,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/H_lo-mas-intimo/01_nuestros-ojitos.jpg",
+   "w": 666,
+   "h": 940
+  },
+  {
+   "a": 242.56,
+   "b": 245.0,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/24_esperando-taxi.jpg",
+   "w": 859,
+   "h": 930
+  },
+  {
+   "a": 245.0,
+   "b": 249.14,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/H_lo-mas-intimo/02_besito-en-el-cachete.jpg",
+   "w": 724,
+   "h": 732,
+   "tarjeta": true
+  },
+  {
+   "a": 249.14,
+   "b": 251.9,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/16_los-dos-1.jpg",
+   "w": 1302,
+   "h": 865
+  },
+  {
+   "a": 251.9,
+   "b": 253.86,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/G_nosotros-felices/17_los-dos-2.jpg",
+   "w": 1381,
+   "h": 904
+  },
+  {
+   "a": 253.86,
+   "b": 258.08,
+   "tipo": "foto",
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/H_lo-mas-intimo/04_besito.jpg",
+   "w": 590,
+   "h": 822
+  },
+  {
+   "a": 258.08,
+   "b": 259.78,
+   "tipo": "video",
+   "desde": 1.0,
+   "vel": 0.5,
+   "src": "angelica/paquete/paquete-video-mi-lirio/05_videos/besito.mov"
+  },
+  {
+   "a": 259.78,
+   "b": 264.3,
+   "tipo": "foto",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "anegro": 1.2,
+   "src": "angelica/paquete/paquete-video-mi-lirio/04_fotos/A_apertura-flores/01_ella-oliendo-flores.jpg",
+   "w": 1440,
+   "h": 2560
+  },
+  {
+   "a": 264.3,
+   "b": 265.3,
+   "tipo": "negro"
+  },
+  {
+   "a": 265.3,
+   "b": 272.3,
+   "tipo": "grafico",
+   "que": "cierre"
+  }
+ ],
+ "textos": [
+  {
+   "a": 20.5,
+   "b": 28.9,
+   "t": "Considerad los lirios del campo…",
+   "estilo": "versiculo"
+  },
+  {
+   "a": 25.0,
+   "b": 28.9,
+   "t": "…ni aun Salomón con toda su gloria\nse vistió así como uno de ellos.",
+   "estilo": "versiculo2"
+  },
+  {
+   "a": 25.6,
+   "b": 28.9,
+   "t": "Mateo 6:28-29",
+   "estilo": "cita"
+  },
+  {
+   "a": 43.5,
+   "b": 45.3,
+   "t": "Mi Lirio",
+   "estilo": "lirio"
+  },
+  {
+   "a": 45.6,
+   "b": 49.8,
+   "t": "19",
+   "estilo": "numero"
+  },
+  {
+   "a": 98.7,
+   "b": 102.4,
+   "t": "miedo de no ser suficiente",
+   "estilo": "nota"
+  },
+  {
+   "a": 185.95,
+   "b": 187.9,
+   "t": "20",
+   "estilo": "numero"
+  },
+  {
+   "a": 187.92,
+   "b": 189.0,
+   "t": "25",
+   "estilo": "numero"
+  },
+  {
+   "a": 189.0,
+   "b": 190.15,
+   "t": "30",
+   "estilo": "numero"
+  }
+ ],
+ "subs": [
+  {
+   "a": 13.78,
+   "b": 17.54,
+   "t": "Hay una frase de Jesús que leí\nmuchas veces sin entenderla del todo."
+  },
+  {
+   "a": 18.2,
+   "b": 19.84,
+   "t": "Está en Mateo. Dice:"
+  },
+  {
+   "a": 20.58,
+   "b": 25.02,
+   "t": "Considerad los lirios del campo,\ncómo crecen: no trabajan ni hilan;"
+  },
+  {
+   "a": 25.04,
+   "b": 28.4,
+   "t": "pero ni aun Salomón con toda su gloria\nse vistió así como uno de ellos."
+  },
+  {
+   "a": 29.76,
+   "b": 31.677,
+   "t": "Él se lo dijo a gente preocupada."
+  },
+  {
+   "a": 31.697,
+   "b": 35.16,
+   "t": "Gente que pensaba en el dinero,\nen la comida, en el mañana."
+  },
+  {
+   "a": 35.52,
+   "b": 40.68,
+   "t": "Y les dijo: miren los lirios.\nEste mes, yo he sido esa gente."
+  },
+  {
+   "a": 40.7,
+   "b": 44.96,
+   "t": "Y cada vez que levanté la\nmirada, ahí estabas tú. Mi Lirio."
+  },
+  {
+   "a": 45.36,
+   "b": 49.48,
+   "t": "Hoy cumples 19 años. 19 años en los\nque el mundo te tuvo antes que yo."
+  },
+  {
+   "a": 49.92,
+   "b": 53.493,
+   "t": "18 cumpleaños en los que no\nestuve. No te vi soplar las velas."
+  },
+  {
+   "a": 53.513,
+   "b": 55.02,
+   "t": "No supe qué deseo pediste."
+  },
+  {
+   "a": 55.66,
+   "b": 58.84,
+   "t": "No conocí a esa niña del vestido de\nflores que hoy es la mujer que amo."
+  },
+  {
+   "a": 60.02,
+   "b": 61.211,
+   "t": "Llegué tarde a tu historia."
+  },
+  {
+   "a": 61.231,
+   "b": 63.34,
+   "t": "Pero llegué para quedarme\nen todo lo que falta."
+  },
+  {
+   "a": 64.12,
+   "b": 67.54,
+   "t": "Y quería que este cumpleaños\nfuera distinto. Lo tenía planeado."
+  },
+  {
+   "a": 67.56,
+   "b": 70.04,
+   "t": "Tenía una lista: cosas\nque quería darte,"
+  },
+  {
+   "a": 70.06,
+   "b": 72.06,
+   "t": "lugares a donde quería llevarte,"
+  },
+  {
+   "a": 72.38,
+   "b": 76.28,
+   "t": "detalles que llevaba días imaginando.\nY entonces llegó este mes."
+  },
+  {
+   "a": 77.46,
+   "b": 80.04,
+   "t": "No te voy a mentir, porque tú\nsiempre me dices las cosas de frente."
+  },
+  {
+   "a": 81.02,
+   "b": 83.0,
+   "t": "Este ha sido uno de los meses\nmás difíciles de mi vida."
+  },
+  {
+   "a": 83.5,
+   "b": 86.0,
+   "t": "Las cuentas no dan. Lo que\ntenía que salir bien, salió mal."
+  },
+  {
+   "a": 86.38,
+   "b": 88.48,
+   "t": "Hay noches en que me acuesto\nhaciendo números en la cabeza,"
+  },
+  {
+   "a": 88.5,
+   "b": 90.98,
+   "t": "y mañanas en que me despierto\nsintiendo que voy tarde."
+  },
+  {
+   "a": 91.78,
+   "b": 94.84,
+   "t": "Tarde para todo. Tarde para\nla vida que quiero darte."
+  },
+  {
+   "a": 95.38,
+   "b": 98.24,
+   "t": "Y te confieso algo que me\ncuesta decir en voz alta:"
+  },
+  {
+   "a": 98.7,
+   "b": 102.34,
+   "t": "He tenido miedo. Miedo\nde no ser suficiente."
+  },
+  {
+   "a": 102.88,
+   "b": 107.18,
+   "t": "Miedo de que un día mires a tu alrededor y te\ndes cuenta de que alguien más podría darte más."
+  },
+  {
+   "a": 107.64,
+   "b": 109.17,
+   "t": "Más cosas, más facilidades,"
+  },
+  {
+   "a": 109.19,
+   "b": 112.06,
+   "t": "más de todo lo que yo\ntodavía no tengo para darte."
+  },
+  {
+   "a": 112.94,
+   "b": 116.12,
+   "t": "¿Y sabes qué hiciste tú con todo\nese miedo? Nada espectacular."
+  },
+  {
+   "a": 116.7,
+   "b": 119.66,
+   "t": "Te quedaste. Me\nescribiste. Me llamaste."
+  },
+  {
+   "a": 119.68,
+   "b": 122.42,
+   "t": "Me regañaste cuando quise gastar\nen otros lo que necesitaba para mí."
+  },
+  {
+   "a": 122.44,
+   "b": 126.52,
+   "t": "Me dijiste las cosas como son,\nsin filtro, aunque dolieran."
+  },
+  {
+   "a": 127.08,
+   "b": 130.06,
+   "t": "Y me repetiste lo de siempre:\n«cuando Dios quiera»."
+  },
+  {
+   "a": 130.54,
+   "b": 133.06,
+   "t": "Ahí lo entendí. Tú nunca\nme pediste que fuera rico."
+  },
+  {
+   "a": 133.56,
+   "b": 137.44,
+   "t": "Me pediste que fuera yo. Que\nfuera honesto. Que fuera de Dios."
+  },
+  {
+   "a": 137.88,
+   "b": 142.36,
+   "t": "Que me esforzara. Lo demás es lo\nque los lirios no tienen que hilar."
+  },
+  {
+   "a": 143.48,
+   "b": 146.04,
+   "t": "Durante 13 años esperé un juego\nviendo cómo otros lo jugaban."
+  },
+  {
+   "a": 146.38,
+   "b": 148.74,
+   "t": "Fui espectador. Y tú me lo\nregalaste para que no lo fuera más."
+  },
+  {
+   "a": 149.24,
+   "b": 151.0,
+   "t": "Pero creo que el regalo\nde verdad era otro."
+  },
+  {
+   "a": 151.5,
+   "b": 152.702,
+   "t": "Desde que estás en mi vida,"
+  },
+  {
+   "a": 152.722,
+   "b": 154.76,
+   "t": "dejé de ser espectador\nde mi propia historia."
+  },
+  {
+   "a": 155.3,
+   "b": 157.72,
+   "t": "Ya no la veo pasar: la estoy viviendo."
+  },
+  {
+   "a": 158.08,
+   "b": 159.86,
+   "t": "Y la estoy viviendo contigo."
+  },
+  {
+   "a": 160.18,
+   "b": 162.14,
+   "t": "Así que esto es lo que quiero\ndecirte hoy, en tu cumpleaños."
+  },
+  {
+   "a": 163.24,
+   "b": 164.72,
+   "t": "Esta mala racha no\nes el final de nada."
+  },
+  {
+   "a": 165.08,
+   "b": 170.88,
+   "t": "Es el principio de una historia que algún\ndía le vamos a poder contar a alguien."
+  },
+  {
+   "a": 171.58,
+   "b": 172.86,
+   "t": "«¿Te acuerdas de aquel noviembre?»,"
+  },
+  {
+   "a": 173.4,
+   "b": 175.8,
+   "t": "te voy a preguntar.\nY nos vamos a reír,"
+  },
+  {
+   "a": 175.82,
+   "b": 178.08,
+   "t": "porque para entonces se\nva a sentir lejísimos."
+  },
+  {
+   "a": 178.1,
+   "b": 180.92,
+   "t": "Porque va a pasar. Voy a\ntrabajar hasta que pase."
+  },
+  {
+   "a": 181.38,
+   "b": 183.82,
+   "t": "Y Dios, que viste a los\nlirios mejor que a los reyes,"
+  },
+  {
+   "a": 184.08,
+   "b": 185.18,
+   "t": "no se va a olvidar de nosotros."
+  },
+  {
+   "a": 185.88,
+   "b": 187.58,
+   "t": "Te imagino en tu cumpleaños número 20."
+  },
+  {
+   "a": 187.92,
+   "b": 190.18,
+   "t": "Y en el 25. Y en el 30."
+  },
+  {
+   "a": 190.2,
+   "b": 193.08,
+   "t": "Te imagino graduada, orgullosa\nde todo lo que estudiaste."
+  },
+  {
+   "a": 193.1,
+   "b": 195.32,
+   "t": "Me imagino llegando a\ncasa, a nuestra casa,"
+  },
+  {
+   "a": 195.34,
+   "b": 198.08,
+   "t": "con tulipanes que no compré\ncon lo último que me quedaba,"
+  },
+  {
+   "a": 198.38,
+   "b": 199.32,
+   "t": "sino porque sí,"
+  },
+  {
+   "a": 199.86,
+   "b": 201.68,
+   "t": "porque se me antojó verte sonreír."
+  },
+  {
+   "a": 202.4,
+   "b": 203.68,
+   "t": "Me imagino el anillo en tu mano."
+  },
+  {
+   "a": 204.22,
+   "b": 206.2,
+   "t": "Me imagino un cuadro\ncolgado en la pared."
+  },
+  {
+   "a": 206.22,
+   "b": 207.62,
+   "t": "Uno que pintamos juntos."
+  },
+  {
+   "a": 208.04,
+   "b": 210.1,
+   "t": "Un poco torcido, lleno de colores,"
+  },
+  {
+   "a": 210.12,
+   "b": 211.74,
+   "t": "y el más bonito de\ntodos porque es nuestro."
+  },
+  {
+   "a": 212.34,
+   "b": 213.36,
+   "t": "Y me imagino a mí,"
+  },
+  {
+   "a": 213.74,
+   "b": 215.76,
+   "t": "siendo el hombre que hoy\ntodavía estoy aprendiendo a ser."
+  },
+  {
+   "a": 216.18,
+   "b": 217.76,
+   "t": "Un hombre del que te\nsientas orgullosa."
+  },
+  {
+   "a": 218.28,
+   "b": 220.26,
+   "t": "Uno del que yo también\nme sienta orgulloso."
+  },
+  {
+   "a": 220.7,
+   "b": 223.44,
+   "t": "La Biblia dice que una cuerda de\ntres hilos no se rompe fácilmente."
+  },
+  {
+   "a": 223.98,
+   "b": 225.44,
+   "t": "Tú, yo y Dios."
+  },
+  {
+   "a": 226.0,
+   "b": 229.28,
+   "t": "Este mes la vida jaló\nfuerte de esa cuerda."
+  },
+  {
+   "a": 229.98,
+   "b": 231.02,
+   "t": "Y no se rompió."
+  },
+  {
+   "a": 232.42,
+   "b": 233.4,
+   "t": "Angélica. Mi Lirio."
+  },
+  {
+   "a": 234.2,
+   "b": 234.94,
+   "t": "Gracias por tu voz."
+  },
+  {
+   "a": 234.96,
+   "b": 237.06,
+   "t": "que sigue siendo mi sonido favorito."
+  },
+  {
+   "a": 237.38,
+   "b": 239.32,
+   "t": "Gracias por ser una hija\nque honra a su mamá."
+  },
+  {
+   "a": 239.34,
+   "b": 240.3,
+   "t": "una hermana que cuida"
+  },
+  {
+   "a": 240.32,
+   "b": 242.26,
+   "t": "y una mujer que ama sin hacer cuentas."
+  },
+  {
+   "a": 242.56,
+   "b": 243.96,
+   "t": "Gracias por quedarte\nen el capítulo feo."
+  },
+  {
+   "a": 244.92,
+   "b": 248.3,
+   "t": "Te prometo que vas a estar\nen todos los bonitos."
+  },
+  {
+   "a": 249.14,
+   "b": 250.4,
+   "t": "No sé todo lo que trae el futuro."
+  },
+  {
+   "a": 250.74,
+   "b": 251.46,
+   "t": "Pero sé esto."
+  },
+  {
+   "a": 251.9,
+   "b": 253.58,
+   "t": "Va a ser mucho mejor que hoy."
+  },
+  {
+   "a": 253.86,
+   "b": 256.0,
+   "t": "Porque hoy, incluso en el peor mes,"
+  },
+  {
+   "a": 256.64,
+   "b": 257.5,
+   "t": "ya te tengo a ti."
+  },
+  {
+   "a": 258.08,
+   "b": 259.34,
+   "t": "Feliz cumpleaños, mi amor."
+  },
+  {
+   "a": 259.78,
+   "b": 261.74,
+   "t": "Considera los lirios…"
+  },
+  {
+   "a": 261.76,
+   "b": 262.76,
+   "t": "yo lo hago todos los días."
+  },
+  {
+   "a": 262.78,
+   "b": 264.3,
+   "t": "Te amo."
+  }
+ ]
+}

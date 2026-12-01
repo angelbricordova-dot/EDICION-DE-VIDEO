@@ -1,3 +1,4 @@
+import { ComposicionesAngelica } from "./angelica/Composiciones";
 import { ComposicionesCamis11 } from "./camis11/Composiciones";
 import { ComposicionesCesar } from "./cesar/Composiciones";
 import { ComposicionesSanti } from "./santi/Composiciones";
@@ -20,6 +21,7 @@ import { ComposicionesTucacas } from "./tucacas/Composiciones";
 // sale en su propia carpeta de Remotion Studio. Un cliente nuevo: carpeta nueva + una línea aquí.
 export const RemotionRoot: React.FC = () => (
   <>
+    <ComposicionesAngelica />
     <ComposicionesPollichris />
     <ComposicionesMarryto />
     <ComposicionesKatia />
