@@ -52,3 +52,4 @@ Alina Kay remix) y el primer audio de voz de ella. Ella cumplió 19 el 22-11-202
 - **Sonido** (`scripts/angelica/mezcla.py`): su primer audio solo sobre negro; colchón de acordes sintetizado (sin
   derechos) hasta 1:01; nota grave casi en silencio en el mes difícil; vuelve en el giro; *Everything is romantic*
   desde 2:27 y crece al final; música −19 dB bajo la voz; −14 LUFS.
+- Entregado (1-dic): 4:32, 1080×1920 (99 MB, para YouTube) y copia móvil 720p (29 MB). Render por tramos de 1400 cuadros (disco justo); besito.mov (HEVC 10 bits) pasado a besito.mp4 H.264 porque tumbaba el navegador.

@@ -94,7 +94,7 @@ PLANOS = [
     (236.14, "foto", F + "G_nosotros-felices/16_los-dos-1.jpg", {}),
     (238.9, "foto", F + "G_nosotros-felices/17_los-dos-2.jpg", {}),
     (240.86, "foto", F + "H_lo-mas-intimo/04_besito.jpg", {}),
-    (245.08, "video", "05_videos/besito.mov", {"desde": 1.0, "vel": 0.5}),
+    (245.08, "video", "05_videos/besito.mp4", {"desde": 1.0, "vel": 0.5}),
     (246.78, "foto", F + "A_apertura-flores/01_ella-oliendo-flores.jpg", {"zoom": (1.0, 1.06), "anegro": 1.2}),
     (251.3, "negro", None, {}),
     (252.3, "grafico", "cierre", {}),
