@@ -27,40 +27,69 @@ W, H, FPS = 1080, 1920, 30
 SR = 48000
 MUSICA_DESDE = 76.30
 
-# Planos en orden: (tipo, fondo/texto, desde, hasta en su grabación, zoom (inicio, fin), textos, sfx)
-# textos: [(segundos desde el inicio del plano, texto, etiqueta)] — cada texto dura hasta el siguiente o el fin del plano
-TITULO = "*Yo jugando con mi\\Namigo*"
+DUR = 53.4  # lo mismo que el reel de referencia
+# 2-dic (3ª corrección): dura EXACTAMENTE lo del reel, con sus 27 cortes en el mismo segundo. Cada toma entra cuando
+# él ya va a hablar (~0,2–0,3 s antes de abrir la boca, medido con boca.py y revisado a ojo) y, si su frase es algo
+# más larga que el plano del reel, se acelera un poco (vel ≤ 1,25: sin sonido no se nota) para que quepa entera.
+# (desde, hasta en el video = cortes del reel, tipo, fondo/texto, segundo de su grabación, velocidad, zoom (ini, fin))
 PLANOS = [
-    ("toma", "cuarto", 8.0, 9.5, (1.0, 1.0), [(0, TITULO, None)], None),            # él "peleando" de broma
-    ("toma", "cuarto", 115.6, 116.95, (1.0, 1.0), [(0, TITULO, None)], None),       # el amigo
-    ("toma", "cuarto", 11.0, 12.9, (1.11, 1.0), [(0, TITULO, None)], None),         # él (zoom out como la ref.)
-    ("toma", "cuarto", 123.4, 124.8, (1.0, 1.0), [(0, "“¿Qué pasa?”", "Amigo:")], None),
-    ("toma", "cuarto", 16.75, 21.7, (1.0, 1.08), [(0, "“Bro, me acabo de\\Nacordar...”", None),
-                                                  (2.45, "“tenemos un examen\\Nla semana que viene”", None)], None),
-    ("toma", "cuarto", 128.1, 129.6, (1.0, 1.07), [(0, "“¿Y qué?”", None)], None),
-    ("toma", "cuarto", 24.5, 29.9, (1.08, 1.0), [(0, "“Mmm”", None), (1.85, "“¿No deberíamos\\Nempezar a estudiar?”", None)], None),
-    ("toma", "cuarto", 133.2, 135.6, (1.0, 1.08), [(0, "“Yo no voy a estudiar”", None)], None),
-    ("toma", "cuarto", 34.1, 36.7, (1.0, 1.0), [(0, "“¿En serio?”", None)], None),
-    ("toma", "cuarto", 139.1, 140.8, (1.0, 1.0), [(0, "“Si bro”", None)], None),
-    ("toma", "cuarto", 47.4, 50.2, (1.0, 1.0), [(0, "“Entonces yo tampoco\\Nvoy a estudiar”", None)], None),
-    ("toma", "cuarto", 145.0, 147.2, (1.0, 1.09), [(0, "“¡Esa es!”", None)], None),
-    ("negro", "1 semana después...", 0, 1.35, None, [], None),
-    ("toma", "pasillo", 55.6, 58.0, (1.0, 1.0), [(0, "“Bro, no he estudiado\\Npara este examen”", None)], None),
-    ("toma", "pasillo", 153.5, 156.3, (1.0, 1.0), [(0, "“Yo tampoco”", None)], None),
-    ("toma", "pasillo", 65.5, 68.0, (1.08, 1.0), [(0, "“Vamos”", None)], "campana"),
-    ("toma", "pasillo", 159.2, 160.7, (1.0, 1.08), [(0, "“Si”", None)], None),
-    ("negro", "Día de resultados", 0, 1.4, None, [], None),
-    ("toma", "aula-alumnos", 77.4, 80.3, (1.0, 1.0), [(0, "“Bro, me voy a sacar\\Nun 0 tremendo”", None)], None),
-    ("toma", "aula-alumnos", 168.4, 172.6, (1.0, 1.0), [(0, "“Umm... si, yo igual”", None)], None),
-    ("toma", "aula-pizarra", 186.9, 188.8, (1.0, 1.0), [(0, "“Vale clase, sentaros”", "Profesor:")], None),
-    ("toma", "aula-pizarra", 195.5, 197.0, (1.0, 1.0), [(0, "“Este es el tuyo”", "Profesor:")], None),
-    ("toma", "aula-alumnos", 87.9, 89.1, (1.025, 1.0), [], None),          # él recibe el examen
-    ("examen", None, 0, 1.05, None, [], None),                             # el 0/10
-    ("toma", "aula-alumnos", 90.8, 92.0, (1.0, 1.04), [(0, "“Lo sabía”", None)], None),
-    ("toma", "aula-alumnos", 96.6, 99.9, (1.0, 1.07), [(0, "“Bro ¿que has sacado?”", None)], None),
-    ("toma", "aula-alumnos", 177.3, 180.6, (1.0, 1.0), [(0, "“Umm... he sacado un 10”", None)], None),
-    ("toma", "aula-alumnos", 103.6, 104.4, (1.0, 1.0), [], None),         # él lo mira
-    ("cara", "aula-alumnos", 105.7, 108.0, (1.95, 1.33), [], None),        # zoom de golpe: ya sorprendido
+    (0.00, 1.47, "toma", "cuarto", 8.00, 1.0, (1.0, 1.0)),         # él "peleando" de broma
+    (1.47, 2.80, "toma", "cuarto", 115.60, 1.0, (1.0, 1.0)),       # el amigo
+    (2.80, 4.70, "toma", "cuarto", 10.90, 1.0, (1.11, 1.0)),       # él sigue "peleando" (su primera toma, ya colocado)
+    (4.70, 6.10, "toma", "cuarto", 123.40, 1.0, (1.0, 1.0)),       # amigo: ¿Qué pasa?
+    (6.10, 10.20, "toma", "cuarto", 16.75, 1.0, (1.0, 1.08)),      # él: me acabo de acordar / tenemos un examen
+    (10.20, 11.90, "toma", "cuarto", 127.50, 1.0, (1.0, 1.07)),    # amigo: ¿Y qué?
+    (11.90, 14.40, "toma", "cuarto", 39.90, 1.1, (1.08, 1.0)),    # él: Mmm (mano en la barbilla) / ¿No deberíamos…?
+    (14.40, 16.67, "toma", "cuarto", 132.80, 1.0, (1.0, 1.08)),    # amigo: Yo no voy a estudiar
+    (16.67, 17.97, "toma", "cuarto", 34.20, 1.0, (1.0, 1.0)),      # él: ¿En serio?
+    (17.97, 19.50, "toma", "cuarto", 139.10, 1.0, (1.0, 1.0)),     # amigo: Si bro
+    (19.50, 21.73, "toma", "cuarto", 47.40, 1.0, (1.0, 1.0)),      # él: Entonces yo tampoco voy a estudiar
+    (21.73, 23.60, "toma", "cuarto", 145.00, 1.0, (1.0, 1.09)),    # amigo: ¡Esa es!
+    (23.60, 24.93, "negro", "1 semana después...", None, 1.0, None),
+    (24.93, 27.53, "toma", "pasillo", 55.60, 1.0, (1.0, 1.0)),     # él: no he estudiado
+    (27.53, 29.20, "toma", "pasillo", 153.50, 1.0, (1.0, 1.0)),    # amigo: Yo tampoco
+    (29.20, 31.67, "toma", "pasillo", 65.40, 1.0, (1.08, 1.0)),    # él: Vamos (campana)
+    (31.67, 33.23, "toma", "pasillo", 159.20, 1.0, (1.0, 1.08)),   # amigo: Si
+    (33.23, 34.63, "negro", "Día de resultados", None, 1.0, None),
+    (34.63, 37.30, "toma", "aula-alumnos", 77.40, 1.0, (1.0, 1.0)),    # él: me voy a sacar un 0 tremendo
+    (37.30, 40.10, "toma", "aula-alumnos", 168.50, 1.21, (1.0, 1.0)),  # amigo: Umm… si, yo igual
+    (40.10, 43.07, "toma", "aula-pizarra", 192.90, 1.3, (1.0, 1.0)),  # profesor: Vale clase, sentaros / Este es el tuyo
+    (43.07, 44.03, "toma", "aula-alumnos", 88.00, 1.0, (1.025, 1.0)),  # él recibe el examen
+    (44.03, 45.07, "examen", None, None, 1.0, None),
+    (45.07, 46.50, "toma", "aula-alumnos", 90.60, 1.0, (1.0, 1.035)),  # él: Lo sabía
+    (46.50, 48.07, "toma", "aula-alumnos", 96.70, 1.25, (1.035, 1.07)),  # él: Bro ¿que has sacado?
+    (48.07, 50.60, "toma", "aula-alumnos", 177.40, 1.19, (1.0, 1.0)),  # amigo: Umm… he sacado un 10
+    (50.60, 51.33, "toma", "aula-alumnos", 104.40, 1.0, (1.0, 1.0)),   # él lo mira
+    (51.33, DUR, "cara", "aula-alumnos", 105.70, 1.0, (1.95, 1.33)),   # zoom de golpe: ya sorprendido
+]
+CAMPANA = 29.25  # en el plano "Vamos", como el reel (29,3–31,4 s)
+TITULO = "*Yo jugando con mi\\Namigo*"
+# textos en los segundos del reel; los que dependen de su boca, en el segundo en que él empieza a decirlos
+TEXTOS = [
+    (0.00, 3.50, TITULO, None),
+    (4.70, 5.00, "", "Amigo:"),
+    (5.00, 6.10, "“¿Qué pasa?”", "Amigo:"),
+    (6.10, 8.00, "“Bro, me acabo de\\Nacordar...”", None),
+    (8.00, 10.20, "“tenemos un examen\\Nla semana que viene”", None),
+    (11.00, 11.90, "“¿Y qué?”", None),
+    (11.90, 12.55, "“Mmm”", None),
+    (12.55, 14.40, "“¿No deberíamos\\Nempezar a estudiar?”", None),
+    (15.00, 16.67, "“Yo no voy a estudiar”", None),
+    (16.67, 17.97, "“¿En serio?”", None),
+    (17.97, 19.50, "“Si bro”", None),
+    (19.50, 21.73, "“Entonces yo tampoco\\Nvoy a estudiar”", None),
+    (21.73, 23.00, "“¡Esa es!”", None),
+    (24.93, 27.53, "“Bro, no he estudiado\\Npara este examen”", None),
+    (27.53, 29.20, "“Yo tampoco”", None),
+    (29.50, 31.67, "“Vamos”", None),
+    (31.67, 33.23, "“Si”", None),
+    (34.63, 37.30, "“Bro, me voy a sacar\\Nun 0 tremendo”", None),
+    (37.30, 40.10, "“Umm... si, yo igual”", None),
+    (40.10, 41.80, "“Vale clase, sentaros”", "Profesor:"),
+    (41.80, 43.07, "“Este es el tuyo”", "Profesor:"),
+    (45.50, 46.50, "“Lo sabía”", None),
+    (46.50, 48.07, "“Bro ¿que has sacado?”", None),
+    (48.07, 50.60, "“Umm... he sacado un 10”", None),
 ]
 
 
@@ -95,12 +124,7 @@ def zoom(im, z, cx, cy):
 
 
 def tiempos():
-    t, out = 0.0, []
-    for p in PLANOS:
-        n = round((p[3] - p[2]) * FPS)
-        out.append((t, n))
-        t += n / FPS
-    return out, t
+    return [(a, round(b * FPS) - round(a * FPS)) for a, b, *_ in PLANOS], DUR
 
 
 def ass(ruta):
@@ -123,33 +147,23 @@ Style: Cartel,Montserrat Thin SemiBold,90,&H00FFFFFF,&H00FFFFFF,&H00000000,&H000
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     ev = []
-    tt, total = tiempos()
-    # el título del principio es un solo texto que sigue mientras se alternan los planos de la pelea
-    agrupados = []
-    for (t0, n), p in zip(tt, PLANOS):
-        fin = t0 + n / FPS
-        textos = p[5]
-        for k, (rel, tx, et) in enumerate(textos):
-            a = t0 + rel
-            b = t0 + textos[k + 1][0] if k + 1 < len(textos) else fin
-            if agrupados and agrupados[-1][2] == tx and abs(agrupados[-1][1] - a) < 0.05:
-                agrupados[-1][1] = b
-            else:
-                agrupados.append([a, b, tx, et])
-        if p[0] == "negro":  # cartel con el leve acercamiento de la referencia
-            ms = int(n / FPS * 1000)
-            ev.append(f"Dialogue: 1,{ts(t0)},{ts(fin)},Cartel,,0,0,0,,{{\\pos(540,960)\\t(0,{ms},\\fscx116\\fscy116)}}{p[1]}")
-    for a, b, tx, et in agrupados:
+    for a, b, tipo, tx, *_ in PLANOS:
+        if tipo == "negro":  # cartel con el leve acercamiento del reel
+            ms = int((b - a) * 1000)
+            ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},Cartel,,0,0,0,,{{\\pos(540,960)\\t(0,{ms},\\fscx116\\fscy116)}}{tx}")
+    for a, b, tx, et in TEXTOS:
         y = 400 if "\\N" in tx else 420
         if et:
             ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},Etiqueta,,0,0,0,,{{\\pos(540,270)}}{et}")
             y = 440
+        if not tx:
+            continue
         larga = max(len(x) for x in tx.split("\\N"))
         fs = min(92, int(1000 / (0.56 * larga)))
         estilo = "Caja" if tx == TITULO else "Comillas"
         ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},{estilo},,0,0,0,,{{\\pos(540,{y})\\fs{fs}}}{tx}")
     ruta.write_text(cab + "\n".join(ev) + "\n")
-    return total
+    return DUR
 
 
 def campana():
@@ -191,7 +205,7 @@ def main():
                             "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", str(tmp)],
                            stdin=subprocess.PIPE)
     tt, total = tiempos()
-    for (t0, n), (tipo, fnd, a, b, zm, _, _) in zip(tt, PLANOS):
+    for (t0, n), (_, _, tipo, fnd, a, vel, zm) in zip(tt, PLANOS):
         if tipo == "negro":
             for _ in range(n):
                 enc.stdin.write(np.zeros((H, W, 3), np.uint8).tobytes())
@@ -209,7 +223,8 @@ def main():
                 fondos[fnd] = fondo(fnd)
             bg = fondos[fnd]
             pre = 15  # medio segundo antes para que el recorte se estabilice (no se ve)
-            fr = leer_toma(a - pre / FPS, n + pre)
+            todos = leer_toma(a - pre / FPS, pre + int(np.ceil(n * vel)) + 2)
+            fr = [todos[k] for k in range(pre)] + [todos[min(len(todos) - 1, pre + round(k * vel))] for k in range(n)]
             rec = [np.zeros([1, 1, 1, 1], np.float32)] * 4
             dr = np.array([0.25], np.float32)
             for k, f in enumerate(fr):
@@ -233,7 +248,7 @@ def main():
                     cy = top + (300 if tipo == "cara" else 520)
                     im = zoom(im, z, cx, cy)
                 enc.stdin.write(np.asarray(im).tobytes())
-        print(f"{t0:5.2f}s {tipo:6s} {fnd or ''} {a}–{b}", flush=True)
+        print(f"{t0:5.2f}s {tipo:6s} {fnd or ''} {a} ×{vel}", flush=True)
     enc.stdin.close()
     enc.wait()
     total = ass(P / "textos.ass")
@@ -241,11 +256,9 @@ def main():
     raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(MUSICA_DESDE), "-t", str(total), "-i", str(P / "material/dancin.mp3"),
                           "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
     mus = np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
-    for (t0, n), p in zip(tt, PLANOS):
-        if p[6] == "campana":
-            c = campana()
-            i0 = int((t0 + 0.1) * SR)
-            mus[i0:i0 + len(c)] += np.stack([c, c], 1)[: len(mus) - i0] * 0.9
+    c = campana()
+    i0 = int(CAMPANA * SR)
+    mus[i0:i0 + len(c)] += np.stack([c, c], 1)[: len(mus) - i0] * 0.9
     fd = int(0.25 * SR)
     mus[-fd:] *= np.linspace(1, 0, fd)[:, None]
     tmpa = P / "_audio.wav"
