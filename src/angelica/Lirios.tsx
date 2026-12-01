@@ -382,7 +382,9 @@ const TextoGrande: React.FC<{ x: Texto }> = ({ x }) => {
   const f = useCurrentFrame();
   const t = f / FPS + x.a;
   const d = x.b - x.a;
-  const op = interpolate(t - x.a, [0, 0.7, d - 0.5, d], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const fi = Math.min(0.7, d * 0.4);
+  const fo = Math.min(0.5, d * 0.3);
+  const op = interpolate(t - x.a, [0, fi, d - fo, d], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const blur = interpolate(t - x.a, [0, 0.7], [10, 0], { extrapolateRight: "clamp" });
   const sube = interpolate(t - x.a, [0, 0.9], [24, 0], { extrapolateRight: "clamp", easing: suave });
   const sombra = "0 4px 30px rgba(0,0,0,0.55)";
@@ -412,7 +414,7 @@ const Subtitulo: React.FC<{ s: Sub }> = ({ s }) => {
   const f = useCurrentFrame();
   const t = f / FPS;
   const d = s.b - s.a;
-  const op = interpolate(t, [0, 0.15, d - 0.12, d], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const op = interpolate(t, [0, Math.min(0.15, d * 0.3), Math.max(Math.min(0.15, d * 0.3) + 0.01, d - 0.12), d + 0.02], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <div
       style={{
