@@ -52,3 +52,10 @@ Música: "Dancin (Krono Remix)" – Aaron Smith ft. Luvli (`material/dancin.mp3`
   el plano "Vamos" del pasillo.
 - **Final ya sorprendido**: 1:45,7–1:48 de su grabación (boca en "O"). Toma 14 tenía un corte oculto a 2:17
   (va a la cámara): "Yo no voy a estudiar" 133,2–135,6 y "Si bro" / "¡Esa es!" de la segunda parte.
+
+## v3 (2-dic, 3ª corrección): dura exactamente 53,4 s
+- Los 27 cortes del reel en el mismo segundo (`PLANOS` con desde/hasta del reel). Cada toma entra ~0,2 s antes de que
+  él abra la boca; si la frase es más larga que el plano del reel se acelera un poco (×1,1–1,3; sin sonido no se nota).
+- Comprobado con boca.py: todos los textos salen a ±0,2 s de que empiece a mover la boca. Fuera los arranques en los
+  que todavía vuelve de la cámara (cara que encoge: toma 2 hasta 15,6 s, toma 5 hasta 39,9 s).
+- Profesor: segunda toma ("Vale clase, sentaros" 192,9 s, "Este es el tuyo" 195,1 s al entregar el folio).
