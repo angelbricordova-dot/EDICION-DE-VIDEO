@@ -54,7 +54,7 @@ PLANOS = [
     ("toma", "aula-alumnos", 168.4, 172.6, (1.0, 1.0), [(0, "“Umm... si, yo igual”", None)], None),
     ("toma", "aula-pizarra", 186.9, 188.8, (1.0, 1.0), [(0, "“Vale clase, sentaros”", "Profesor:")], None),
     ("toma", "aula-pizarra", 195.5, 197.0, (1.0, 1.0), [(0, "“Este es el tuyo”", "Profesor:")], None),
-    ("toma", "aula-alumnos", 87.9, 89.1, (0.98, 1.0), [], None),          # él recibe el examen
+    ("toma", "aula-alumnos", 87.9, 89.1, (1.025, 1.0), [], None),          # él recibe el examen
     ("examen", None, 0, 1.05, None, [], None),                             # el 0/10
     ("toma", "aula-alumnos", 90.8, 92.0, (1.0, 1.04), [(0, "“Lo sabía”", None)], None),
     ("toma", "aula-alumnos", 96.6, 99.9, (1.0, 1.07), [(0, "“Bro ¿que has sacado?”", None)], None),
@@ -87,6 +87,7 @@ def suave(x):
 
 
 def zoom(im, z, cx, cy):
+    z = max(1.0, z)
     cw, ch = W / z, H / z
     x0 = min(max(cx - cw / 2, 0), W - cw)
     y0 = min(max(cy - ch / 2, 0), H - ch)
