@@ -40,3 +40,15 @@ Música: "Dancin (Krono Remix)" – Aaron Smith ft. Luvli (`material/dancin.mp3`
 - Tomas del amigo: 11 = jugar · 12 = "¿Qué pasa?" (se gira a 2:03) · 13 = "¿Y qué?" · 14 = "Yo no voy a estudiar",
   "Si bro", "¡Esa es!" · 15 = "Yo tampoco" · 16 = "Si" · 17 = "Umm… si, yo igual" · 18 = "he sacado un 10".
 - Frases largas en una línea, más pequeñas para que quepan (como la referencia).
+
+## v2 (1-dic, 2ª corrección de Alejandro)
+- **Cada plano dura lo que dura su actuación** de la frase (el texto no cambia antes de que termine): 65,3 s en vez
+  de 53,4; la canción sigue sola. Tramos elegidos con boca.py + revisión de su cara a 3–5 cuadros/s.
+- **Inicio**: solo los dos "peleándose" de broma bajo el título (él 8,0–9,5 / amigo 115,6–117,0 / él 11,0–12,9); él
+  se pone serio a los 16,8 s y dice "Bro, me acabo de acordar…" (16,75–21,7, segundo texto a +2,45 s).
+- **Zooms de la referencia** (medidos con ORB plano a plano): acercamiento lento ~8 % o alejamiento ~10 % en los
+  planos que lo tienen, carteles negros con el texto que se acerca, y al final zoom de golpe (×1,95→×1,33).
+- **Campana del instituto** (en la referencia, 29,3–31,4 s): extraída del original con máscara espectral y puesta en
+  el plano "Vamos" del pasillo.
+- **Final ya sorprendido**: 1:45,7–1:48 de su grabación (boca en "O"). Toma 14 tenía un corte oculto a 2:17
+  (va a la cámara): "Yo no voy a estudiar" 133,2–135,6 y "Si bro" / "¡Esa es!" de la segunda parte.
