@@ -9,3 +9,4 @@ contraste alto, luz de impacto y chispas, brillo en el arma, viñeta suave, deta
   luz cálida en la cara (Trama), nitidez de paso alto (Superponer) y viñeta (Multiplicar). Vista previa 1280×720.
 - Prompts para regenerarla con IA (Gemini / Nano Banana) en el chat del 1-dic.
 - Final (1-dic): imagen de la IA (Gemini) como base a 1920×1080 + retoques suaves (`psd_ia.py` → `miniatura-vr-final.psd`, 8 capas, la captura original oculta como referencia).
+- 2-dic: el cliente pidió manos menos realistas → capa "Manos menos realistas" (polígono de cada mano, mediana + desenfoque suave, piel más uniforme, contorno fino) y sin nitidez de paso alto sobre las manos.

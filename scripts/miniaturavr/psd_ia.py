@@ -40,11 +40,43 @@ def main():
     b = np.asarray(base).astype(np.float32)
     ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
     capas = []
+    # 2-dic (cliente): "que las manos no se vean TAN realistas" → capa con las manos suavizadas, de color más plano
+    # y un contorno fino, más cerca del estilo del juego (sin vello, arrugas ni manchas de piel)
+    # zona de cada mano (polígono marcado sobre la imagen) ∩ tono de piel (fuera la empuñadura roja y la arena)
+    from PIL import ImageDraw as _D
+    zona = Image.new("L", (W, H), 0)
+    dz = _D.Draw(zona)
+    dz.polygon([(0, 400), (60, 385), (130, 375), (200, 390), (260, 395), (320, 420), (370, 430), (405, 455), (410, 530),
+                (400, 600), (395, 650), (360, 690), (300, 720), (260, 760), (210, 760), (180, 735), (100, 700), (30, 665),
+                (0, 660)], fill=255)
+    dz.polygon([(520, 525), (560, 505), (600, 495), (650, 490), (700, 495), (745, 505), (770, 545), (768, 600),
+                (750, 660), (720, 720), (705, 760), (690, 790), (640, 800), (590, 795), (560, 750), (540, 700),
+                (520, 650), (512, 600)], fill=255)
+    zona = np.asarray(zona) > 0
+    r_, g_, b_ = b[..., 0], b[..., 1], b[..., 2]
+    # dentro de cada mano todo vale (las manchas de sangre se alisan); solo se respeta la empuñadura roja que asoma
+    empunadura = (ys > 505) & (ys < 630) & (xs > 395) & (xs < 790) & ((r_ - g_) > 100) & (g_ < 90)
+    empunadura = np.asarray(Image.fromarray((empunadura * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))) > 128
+    mp = Image.fromarray((zona & ~empunadura).astype(np.uint8) * 255).filter(ImageFilter.MedianFilter(7))
+    mp_ = np.asarray(mp.filter(ImageFilter.GaussianBlur(4))).astype(np.float32)
+    lisa = base
+    for _ in range(3):
+        lisa = lisa.filter(ImageFilter.MedianFilter(7))
+    lisa = np.asarray(lisa.filter(ImageFilter.GaussianBlur(1.6))).astype(np.float32)
+    # piel más uniforme: acerca cada tono al color medio de las manos y quita manchas rojas sueltas
+    medio = lisa[np.asarray(mp) > 128].mean(0)
+    lu = lisa.mean(2, keepdims=True)
+    lisa = lisa * 0.55 + (medio / medio.mean() * lu) * 0.45
+    lisa = np.clip((lisa - 128) * 1.05 + 128 + 6, 0, 255)
+    borde = np.asarray(mp.filter(ImageFilter.FIND_EDGES).filter(ImageFilter.GaussianBlur(1.2))).astype(np.float32) / 255
+    borde = np.clip(borde * 2, 0, 1)
+    lisa = lisa * (1 - 0.55 * borde[..., None])
+    capas.append(("Manos menos realistas", rgba(lisa, np.maximum(mp_, borde * 255)), BlendMode.NORMAL, 255))
     g = b / 255
     lum = g.mean(2, keepdims=True)
     sat = np.clip(lum + (g - lum) * 1.12, 0, 1)
     con = np.clip((sat - 0.5) * 1.08 + 0.5, 0, 1)
-    capas.append(("Color: viveza y contraste", rgba(con * 255), BlendMode.NORMAL, 255))
+    capas.insert(0, ("Color: viveza y contraste", rgba(con * 255), BlendMode.NORMAL, 255))  # debajo de las manos
     # hoja de la katana: de la guarda (~840,575) al cuello (~1240,660) en 1920×1080
     p0, p1 = np.array([850, 590]), np.array([1250, 675])
     v = p1 - p0
@@ -58,7 +90,7 @@ def main():
     capas.append(("Luz cálida en la cara", rgba(cab[..., None] * np.array([255, 190, 120], np.float32) * 0.55), BlendMode.SCREEN, 170))
     gris = np.asarray(base.convert("L")).astype(np.float32)
     suave = np.asarray(base.convert("L").filter(ImageFilter.GaussianBlur(2.5))).astype(np.float32)
-    hp = np.clip(128 + (gris - suave) * 1.8, 0, 255)
+    hp = np.clip(128 + (gris - suave) * 1.8 * (1 - mp_ / 255), 0, 255)  # sin nitidez en las manos (no devolverles el detalle)
     capas.append(("Nitidez (paso alto)", rgba(np.dstack([hp] * 3)), BlendMode.OVERLAY, 140))
     vr = np.hypot((xs - W / 2) / (W / 2), (ys - H / 2) / (H / 2))
     vin = np.clip(1 - 0.5 * np.clip(vr - 0.65, 0, 1) ** 1.4, 0, 1)[..., None] * 255
