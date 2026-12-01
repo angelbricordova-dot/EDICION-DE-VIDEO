@@ -377,3 +377,13 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   la frente, el pelo sube 100–150 px más** → en 215–216 imagen a 740 px y `bajarVideo` 170 para que nunca le tape el pelo.
 - 30-nov (3ª): 215 con la reacción entera (3,0–10,7 s del bruto) a 1,38x dentro de su canción (5,57 s); 221–222 con
   la imagen de "¿Cómo duermes?" en alta que mandó Alejandro (`duermes-alta.jpg`, se ven las 15 posturas).
+
+## Diciembre 2026 (1-dic): nuevo mes, videos 1–18
+- Carpeta de Drive `11mrpdv7DwCF5imOup-5CWohlICk2rdEp`: 9 carpetas (1-2 … 17-18), cada una con su .mov (2 tomas:
+  camiseta azul Adidas / chaqueta blanca) y un Doc con solo el enlace del Short de ejemplo.
+- Para no pisar los de noviembre (claves 1–230 en videos.json) las de diciembre van con clave `dN`
+  (proxies `public/marryto/proxies/vd1-2.mp4` …, composición `Marrytod1`).
+- Ejemplos: 1-2 E1QRTHOriJ8 "Ves algo raro en esta foto?" · 3-4 Wwpvx3eFrdc "Lo podies ver?" (cierra los ojos al 80 %) ·
+  5-6 wZ1w7VpsrQk "7 animales escondidos" · 7-8 Yiw9PyNHMkQ "huevos" · 9-10 WHch06HaomA "Lee esto" · 11-12
+  _7ZFRxmGKio "1 imagen o 2" · 13-14 FAWbjH6AZdY "4 diferencias" (su indicación: él vestido de Papá Noel / del Grinch,
+  imágenes con IA) · 15-16 WgMiK7XmRDw "Responde sin usar: sí, sip…" · 17-18 afXJpL7NKHU "Toca 2 veces y gira el móvil".
