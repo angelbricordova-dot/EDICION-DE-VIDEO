@@ -33,14 +33,14 @@ DUR = 53.4  # lo mismo que el reel de referencia
 # más larga que el plano del reel, se acelera un poco (vel ≤ 1,25: sin sonido no se nota) para que quepa entera.
 # (desde, hasta en el video = cortes del reel, tipo, fondo/texto, segundo de su grabación, velocidad, zoom (ini, fin))
 PLANOS = [
-    (0.00, 1.47, "toma", "cuarto", 8.00, 1.0, (1.0, 1.0)),         # él "peleando" de broma
+    (0.00, 1.47, "toma", "cuarto", 8.55, 1.0, (1.0, 1.0)),         # él "peleando" de broma
     (1.47, 2.80, "toma", "cuarto", 115.60, 1.0, (1.0, 1.0)),       # el amigo
     (2.80, 4.70, "toma", "cuarto", 15.70, 1.0, (1.11, 1.0)),       # él deja de jugar y se queda raro, callado (toma 2)
     (4.70, 6.10, "toma", "cuarto", 123.40, 1.0, (1.0, 1.0)),       # amigo: ¿Qué pasa?
-    (6.10, 10.20, "toma", "cuarto", 24.40, 1.3, (1.0, 1.08)),      # él (toma 3): cara de dolor "me acabo de acordar" / habla "tenemos un examen"
-    (10.20, 11.90, "toma", "cuarto", 127.50, 1.0, (1.0, 1.07)),    # amigo: ¿Y qué?
-    (11.90, 14.40, "toma", "cuarto", 40.20, 1.28, (1.08, 1.0)),   # él (toma 5): Mmm (mano en la barbilla) / ¿No deberíamos…?
-    (14.40, 16.67, "toma", "cuarto", 132.80, 1.0, (1.0, 1.08)),    # amigo: Yo no voy a estudiar
+    (6.10, 10.20, "toma", "cuarto", 26.45, 1.27, (1.0, 1.08)),      # él (toma 3): cara de dolor "me acabo de acordar" / habla "tenemos un examen"
+    (10.20, 11.90, "toma", "cuarto", 128.15, 1.0, (1.0, 1.07)),    # amigo: ¿Y qué?
+    (11.90, 14.40, "toma", "cuarto", 40.90, 1.15, (1.08, 1.0)),   # él (toma 5): Mmm (mano en la barbilla) / ¿No deberíamos…?
+    (14.40, 16.67, "toma", "cuarto", 133.20, 1.0, (1.0, 1.08)),    # amigo: Yo no voy a estudiar
     (16.67, 17.97, "toma", "cuarto", 35.95, 1.0, (1.0, 1.0)),      # él (toma 4): ¿En serio? (ojos muy abiertos)
     (17.97, 19.50, "toma", "cuarto", 139.10, 1.0, (1.0, 1.0)),     # amigo: Si bro
     (19.50, 21.73, "toma", "cuarto", 47.40, 1.0, (1.0, 1.0)),      # él: Entonces yo tampoco voy a estudiar
@@ -69,12 +69,12 @@ TEXTOS = [
     (0.00, 3.50, TITULO, None),
     (4.70, 5.00, "", "Amigo:"),
     (5.00, 6.10, "“¿Qué pasa?”", "Amigo:"),
-    (6.10, 7.68, "“Bro, me acabo de\\Nacordar...”", None),
-    (7.68, 10.20, "“tenemos un examen\\Nla semana que viene”", None),
-    (11.00, 11.90, "“¿Y qué?”", None),
-    (11.90, 13.07, "“Mmm”", None),
-    (13.07, 14.40, "“¿No deberíamos\\Nempezar a estudiar?”", None),
-    (15.00, 16.67, "“Yo no voy a estudiar”", None),
+    (6.10, 7.64, "“Bro, me acabo de\\Nacordar...”", None),
+    (7.64, 10.20, "“tenemos un examen\\Nla semana que viene”", None),
+    (10.30, 11.90, "“¿Y qué?”", None),
+    (11.90, 12.51, "“Mmm”", None),
+    (12.51, 14.40, "“¿No deberíamos\\Nempezar a estudiar?”", None),
+    (14.50, 16.67, "“Yo no voy a estudiar”", None),
     (16.67, 17.97, "“¿En serio?”", None),
     (17.97, 19.50, "“Si bro”", None),
     (19.50, 21.73, "“Entonces yo tampoco\\Nvoy a estudiar”", None),

@@ -67,3 +67,6 @@ Música: "Dancin (Krono Remix)" – Aaron Smith ft. Luvli (`material/dancin.mp3`
   examen la semana que viene").
 - Toma 4: 36,0 ojos muy abiertos = "¿En serio?". Toma 5: mano en la barbilla ("Mmm") y habla a 41,7 = "¿No
   deberíamos empezar a estudiar?". Toma 6: mano en la barbilla, sonríe y habla a 47,6 = "Entonces yo tampoco…".
+- v5 (2-dic): inicio ya golpeando (8,55 s); "me acabo de acordar / tenemos un examen" desde que empieza a hablar
+  (26,45–31,6 a ×1,27, sin la cara de colocarse); "¿Y qué?" sin el momento quieto (128,15); "¿No deberíamos…?"
+  hablando (40,9 a ×1,15); "Yo no voy a estudiar" desde que habla (133,2). Alejandro: "está excelente".
