@@ -35,7 +35,7 @@ PLANOS = [
     (1.2, 2.3, "toma", "cuarto", 111.4),     # el amigo jugando
     (2.3, 3.5, "toma", "cuarto", 10.0),       # él jugando
     (3.5, 4.4, "toma", "cuarto", 12.6),       # él se gira
-    (4.4, 6.0, "toma", "cuarto", 123.2),     # amigo: ¿Qué pasa?
+    (4.4, 6.0, "toma", "cuarto", 123.5),     # amigo: ¿Qué pasa?
     (6.0, 10.0, "toma", "cuarto", 15.1),     # él: me acabo de acordar… examen
     (10.0, 12.0, "toma", "cuarto", 127.2),   # amigo: ¿Y qué?
     (12.0, 12.5, "toma", "cuarto", 39.9),    # él: Mmm (mano en la barbilla)

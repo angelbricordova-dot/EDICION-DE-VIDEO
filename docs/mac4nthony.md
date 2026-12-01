@@ -31,3 +31,12 @@ Música: "Dancin (Krono Remix)" – Aaron Smith ft. Luvli (`material/dancin.mp3`
   examen con zoom al 0/10 y zoom de golpe a su cara al final. Montserrat SemiBold 92 blanca con borde negro; el
   primero en caja blanca; "Amigo:" y "Profesor:" en caja negra encima.
 - Música: "Dancin (Krono Remix)" desde 76,30 s, seguida, −14 LUFS. 53,4 s.
+
+## Corrección de timings (1-dic) — "el texto sale cuando él ya está hablando"
+- `scripts/mac4nthony/boca.py`: apertura de la boca cuadro a cuadro con MediaPipe (su grabación no tiene sonido).
+  Cada toma arranca justo antes de que empiece a mover la boca: el texto aparece cuando él empieza a hablar, como en
+  la referencia, y nunca se ve cuando se acomoda o va a la cámara (tamaño de la cara = se acerca).
+- Comprobado: en las 22 frases la boca está cerrada justo antes del texto y se abre en el primer medio segundo.
+- Tomas del amigo: 11 = jugar · 12 = "¿Qué pasa?" (se gira a 2:03) · 13 = "¿Y qué?" · 14 = "Yo no voy a estudiar",
+  "Si bro", "¡Esa es!" · 15 = "Yo tampoco" · 16 = "Si" · 17 = "Umm… si, yo igual" · 18 = "he sacado un 10".
+- Frases largas en una línea, más pequeñas para que quepan (como la referencia).
