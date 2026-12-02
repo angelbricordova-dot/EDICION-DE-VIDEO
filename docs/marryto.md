@@ -409,3 +409,5 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   10 dura 5 s (1,6x); 17 acaba antes de que vaya a la cámara a apagarla (10,2 s); 18 empieza tocando el móvil con los
   dedos; 6.ª ronda: desde el segundo 2 del anterior = 16,8 s del bruto, ya con el móvil en la mano tocándolo. 5.ª ronda: 16 acaba en 24,5 s (antes de ir a apagar la cámara); 17 empieza tocando el
   móvil (2,0 s).
+- 7.ª ronda (2-dic): 3-4 con su foto en alta flotando; 4 empieza ya tocando la cámara (13,45 s) y sigue la reacción
+  completa hasta 21,7 s a 1,3x (6,35 s).

@@ -36,6 +36,7 @@ SEP_PELO = 130  # frenteY mide la frente; el pelo sube 100–150 px más
 # 2-dic (3.ª ronda): "la reacción está cortada al final": la reacción COMPLETA (de la hoja a 2 cuadros/s), en 5–7 s
 # con cámara rápida (máx. 1,6x); si no cabe ni así, se deja completa aunque pase de 7 s. video: (desde, hasta, velocidad)
 COMPLETA = {
+    "d4": (13.45, 21.7, 1.3),  # 7.ª ronda: empieza ya tocando la cámara
     "d7": (1.2, 11.6, 1.5), "d8": (13.9, 25.0, 1.6), "d10": (15.6, 23.6, 1.6), "d12": (12.4, 24.6, 1.6),
     "d15": (1.4, 11.2, 1.45), "d16": (14.0, 24.5, 1.6), "d17": (2.0, 10.2, 1.4), "d18": (16.8, 26.6, 1.6),
 }
