@@ -36,8 +36,15 @@ SEP_PELO = 130  # frenteY mide la frente; el pelo sube 100–150 px más
 # 2-dic (3.ª ronda): "la reacción está cortada al final": la reacción COMPLETA (de la hoja a 2 cuadros/s), en 5–7 s
 # con cámara rápida (máx. 1,6x); si no cabe ni así, se deja completa aunque pase de 7 s. video: (desde, hasta, velocidad)
 COMPLETA = {
-    "d7": (1.2, 11.6, 1.5), "d8": (13.9, 25.0, 1.6), "d10": (15.6, 24.9, 1.35), "d12": (12.4, 24.6, 1.6),
-    "d15": (1.4, 11.2, 1.45), "d16": (14.0, 25.1, 1.6), "d17": (1.2, 10.6, 1.4), "d18": (13.0, 26.6, 1.6),
+    "d7": (1.2, 11.6, 1.5), "d8": (13.9, 25.0, 1.6), "d10": (15.6, 23.6, 1.6), "d12": (12.4, 24.6, 1.6),
+    "d15": (1.4, 11.2, 1.45), "d16": (14.0, 25.1, 1.6), "d17": (1.2, 10.2, 1.4), "d18": (13.25, 26.6, 1.6),
+}
+# 10: "que dure 5 segundos"; 17: sin el final en que va a la cámara a apagarla; 18: empieza tocando el móvil con los dedos.
+# Canción completa original (la mandó él) para que no se repita: (archivo, segundo donde empieza lo del Short),
+# medido con scripts/marryto/buscar_cancion.py (coincidencia 0,94–0,99, sin desfase)
+CANCION = {
+    "7-8": ("se-me-nota.mp3", 43.238), "11-12": ("grandpas-cell-phone.mp3", 16.859),
+    "15-16": ("super-funk.mp3", 26.084), "17-18": ("agua.mp3", 30.126),
 }
 
 
@@ -89,10 +96,12 @@ def main():
             if clave in COMPLETA:
                 desde, hasta, vel = COMPLETA[clave]
                 durv = round((hasta - desde) / vel, 2)
-                v.update(inicio=desde, fin=hasta, duracion=durv, velocidad=vel, audioBucle=durv > dc)
+                v.update(inicio=desde, fin=hasta, duracion=durv, velocidad=vel, audioBucle=durv > dc and par not in CANCION)
             else:
                 v.pop("velocidad", None)
                 v["audioBucle"] = False
+            if par in CANCION:
+                v.update(audio=f"marryto/audio/canciones/{CANCION[par][0]}", audioDesde=CANCION[par][1], audioBucle=False)
             d[clave] = v
             print(clave, par, f"{ini}–{v['fin']} ({dc} s)", img.split("/")[-1], ancho, asp)
     for n in ("d11", "d12"):

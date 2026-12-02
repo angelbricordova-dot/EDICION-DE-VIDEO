@@ -403,3 +403,8 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   pase de 7 s (18: 8,5 s). Si la canción del Short dura menos que el video, se repite en bucle (`audioBucle`), como
   suena el Short al repetirse. 1-2: imagen más grande con zoom 1,15 anclado arriba y `separacion` 60.
   `ojos.py` mide ahora el bruto que se ve con cámara rápida (duración × velocidad).
+- Correcciones (2-dic, 4.ª ronda): **canciones completas** que mandó él en `public/marryto/audio/canciones/`
+  (`se-me-nota.mp3` 7-8 desde 43,238 s · `grandpas-cell-phone.mp3` 9–12 desde 16,859 s · `super-funk.mp3` 15-16 desde
+  26,084 s · `agua.mp3` 17-18 desde 30,126 s), medidas con `scripts/marryto/buscar_cancion.py` → ya no se repite nada.
+  10 dura 5 s (1,6x); 17 acaba antes de que vaya a la cámara a apagarla (10,2 s); 18 empieza tocando el móvil con los
+  dedos (13,25 s).

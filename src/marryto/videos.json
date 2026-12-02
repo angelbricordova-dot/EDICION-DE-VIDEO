@@ -9435,8 +9435,8 @@
   "duracion": 6.93,
   "titulo": "",
   "sinTexto": true,
-  "audio": "marryto/audio/md7-8.mp3",
-  "audioDesde": 0,
+  "audio": "marryto/audio/canciones/se-me-nota.mp3",
+  "audioDesde": 43.238,
   "imagen": "marryto/material/dic-7-8.jpg",
   "caja": [
    121,
@@ -9456,7 +9456,7 @@
   "sinBanda": true,
   "zoomMax": 1,
   "velocidad": 1.5,
-  "audioBucle": true
+  "audioBucle": false
  },
  "d8": {
   "estilo": "superpuesto",
@@ -9476,8 +9476,8 @@
   "duracion": 6.94,
   "titulo": "",
   "sinTexto": true,
-  "audio": "marryto/audio/md7-8.mp3",
-  "audioDesde": 0,
+  "audio": "marryto/audio/canciones/se-me-nota.mp3",
+  "audioDesde": 43.238,
   "imagen": "marryto/material/dic-7-8.jpg",
   "caja": [
    121,
@@ -9497,7 +9497,7 @@
   "sinBanda": true,
   "zoomMax": 1,
   "velocidad": 1.6,
-  "audioBucle": true
+  "audioBucle": false
  },
  "d9": {
   "estilo": "superpuesto",
@@ -9553,8 +9553,8 @@
   "desplazar": false,
   "separacion": 130,
   "inicio": 15.6,
-  "fin": 24.9,
-  "duracion": 6.89,
+  "fin": 23.6,
+  "duracion": 5.0,
   "titulo": "",
   "sinTexto": true,
   "audio": "marryto/audio/md9-10.mp3",
@@ -9572,13 +9572,13 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 929,
-  "frenteY": 820,
+  "ojosY": 947,
+  "frenteY": 852,
   "ojosX": 482,
   "sinBanda": true,
   "zoomMax": 1,
-  "velocidad": 1.35,
-  "audioBucle": true
+  "velocidad": 1.6,
+  "audioBucle": false
  },
  "d11": {
   "estilo": "superpuesto",
@@ -9598,8 +9598,8 @@
   "duracion": 6.06,
   "titulo": "Toca 2 veces y comprueba\nsi es 1 imagen o 2",
   "sinTexto": false,
-  "audio": "marryto/audio/md11-12.mp3",
-  "audioDesde": 0,
+  "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
+  "audioDesde": 16.859,
   "imagen": "marryto/material/dic-11-12-alta.jpg",
   "caja": [
    40,
@@ -9638,8 +9638,8 @@
   "duracion": 7.62,
   "titulo": "Toca 2 veces y comprueba\nsi es 1 imagen o 2",
   "sinTexto": false,
-  "audio": "marryto/audio/md11-12.mp3",
-  "audioDesde": 0,
+  "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
+  "audioDesde": 16.859,
   "imagen": "marryto/material/dic-11-12-alta.jpg",
   "caja": [
    40,
@@ -9659,7 +9659,7 @@
   "sinBanda": true,
   "zoomMax": 1,
   "velocidad": 1.6,
-  "audioBucle": true
+  "audioBucle": false
  },
  "d13": {
   "estilo": "superpuesto",
@@ -9757,8 +9757,8 @@
   "duracion": 6.76,
   "titulo": "X: quieres dinero?\nYo: 😅",
   "sinTexto": false,
-  "audio": "marryto/audio/md15-16.mp3",
-  "audioDesde": 0,
+  "audio": "marryto/audio/canciones/super-funk.mp3",
+  "audioDesde": 26.084,
   "imagen": "marryto/material/dic-15-16.jpg",
   "caja": [
    40,
@@ -9778,7 +9778,7 @@
   "sinBanda": true,
   "zoomMax": 1,
   "velocidad": 1.45,
-  "audioBucle": true
+  "audioBucle": false
  },
  "d16": {
   "estilo": "superpuesto",
@@ -9798,8 +9798,8 @@
   "duracion": 6.94,
   "titulo": "X: quieres dinero?\nYo: 😅",
   "sinTexto": false,
-  "audio": "marryto/audio/md15-16.mp3",
-  "audioDesde": 0,
+  "audio": "marryto/audio/canciones/super-funk.mp3",
+  "audioDesde": 26.084,
   "imagen": "marryto/material/dic-15-16.jpg",
   "caja": [
    40,
@@ -9819,7 +9819,7 @@
   "sinBanda": true,
   "zoomMax": 1,
   "velocidad": 1.6,
-  "audioBucle": true
+  "audioBucle": false
  },
  "d17": {
   "estilo": "superpuesto",
@@ -9835,12 +9835,12 @@
   "desplazar": false,
   "separacion": 130,
   "inicio": 1.2,
-  "fin": 10.6,
-  "duracion": 6.71,
+  "fin": 10.2,
+  "duracion": 6.43,
   "titulo": "Toca 2 veces y gira 🔄\nel móvil",
   "sinTexto": false,
-  "audio": "marryto/audio/md17-18.mp3",
-  "audioDesde": 0,
+  "audio": "marryto/audio/canciones/agua.mp3",
+  "audioDesde": 30.126,
   "imagen": "marryto/material/dic-17-18.jpg",
   "caja": [
    154,
@@ -9855,12 +9855,12 @@
   "caraY": 900,
   "caraAncho": 300,
   "ojosY": 923,
-  "frenteY": 833,
+  "frenteY": 839,
   "ojosX": 512,
   "sinBanda": true,
   "zoomMax": 1,
   "velocidad": 1.4,
-  "audioBucle": true
+  "audioBucle": false
  },
  "d18": {
   "estilo": "superpuesto",
@@ -9875,13 +9875,13 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 13.0,
+  "inicio": 13.25,
   "fin": 26.6,
-  "duracion": 8.5,
+  "duracion": 8.34,
   "titulo": "Toca 2 veces y gira 🔄\nel móvil",
   "sinTexto": false,
-  "audio": "marryto/audio/md17-18.mp3",
-  "audioDesde": 0,
+  "audio": "marryto/audio/canciones/agua.mp3",
+  "audioDesde": 30.126,
   "imagen": "marryto/material/dic-17-18.jpg",
   "caja": [
    154,
@@ -9895,12 +9895,12 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 876,
+  "ojosY": 877,
   "frenteY": 803,
   "ojosX": 586,
   "sinBanda": true,
   "zoomMax": 1,
   "velocidad": 1.6,
-  "audioBucle": true
+  "audioBucle": false
  }
 }
