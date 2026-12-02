@@ -387,3 +387,4 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   5-6 wZ1w7VpsrQk "7 animales escondidos" · 7-8 Yiw9PyNHMkQ "huevos" · 9-10 WHch06HaomA "Lee esto" · 11-12
   _7ZFRxmGKio "1 imagen o 2" · 13-14 FAWbjH6AZdY "4 diferencias" (su indicación: él vestido de Papá Noel / del Grinch,
   imágenes con IA) · 15-16 WgMiK7XmRDw "Responde sin usar: sí, sip…" · 17-18 afXJpL7NKHU "Toca 2 veces y gira el móvil".
+- 13–14 (2-dic): imágenes de Gemini de Alejandro (Papá Noel / Grinch; "Grinch" se bloquea en Gemini por derechos → describirlo como "duende navideño verde"). 4 diferencias con `scripts/marryto/diferencias_dic.py`: Papá Noel = estrella del árbol azul, pompón verde, espiral rosa, hebilla plateada; Grinch = nariz roja, pompón amarillo, arete dorado, regalo de la derecha azul.
