@@ -44,7 +44,7 @@ COMPLETA = {
 # medido con scripts/marryto/buscar_cancion.py (coincidencia 0,94–0,99, sin desfase)
 CANCION = {
     "7-8": ("se-me-nota.mp3", 43.238), "11-12": ("grandpas-cell-phone.mp3", 16.859),
-    "15-16": ("super-funk.mp3", 26.084), "17-18": ("agua.mp3", 30.126),
+    "15-16": ("super-funk.mp3", 26.084), "17-18": ("agua-nivelada.mp3", 30.126),  # agua.mp3 suena 9 dB más bajo que el Short → copia nivelada
 }
 
 
@@ -53,7 +53,16 @@ def dur(ruta):
                                 capture_output=True, text=True).stdout)
 
 
+def nivelar_agua():
+    """agua.mp3 (la de noviembre) está a −18 LUFS y el Short a −9: copia +9,3 dB con limitador, sin tocar la original."""
+    c = P / "audio/canciones"
+    if not (c / "agua-nivelada.mp3").exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(c / "agua.mp3"), "-af", "volume=9.3dB,alimiter=limit=0.95:level=false",
+                        "-b:a", "256k", str(c / "agua-nivelada.mp3")], check=True)
+
+
 def main():
+    nivelar_agua()
     ruta = RAIZ / "src/marryto/videos.json"
     d = json.loads(ruta.read_text())
     for par, (short, rec, titulo, inicios) in PARES.items():
