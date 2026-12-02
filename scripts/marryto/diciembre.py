@@ -33,6 +33,12 @@ PARES = {
 # pares con la imagen flotando (todos menos 3-4 y 13-14, que quedaron bien con su banda)
 FLOTA = {"1-2", "5-6", "7-8", "9-10", "11-12", "15-16", "17-18"}
 SEP_PELO = 130  # frenteY mide la frente; el pelo sube 100–150 px más
+# 2-dic (3.ª ronda): "la reacción está cortada al final": la reacción COMPLETA (de la hoja a 2 cuadros/s), en 5–7 s
+# con cámara rápida (máx. 1,6x); si no cabe ni así, se deja completa aunque pase de 7 s. video: (desde, hasta, velocidad)
+COMPLETA = {
+    "d7": (1.2, 11.6, 1.5), "d8": (13.9, 25.0, 1.6), "d10": (15.6, 24.9, 1.35), "d12": (12.4, 24.6, 1.6),
+    "d15": (1.4, 11.2, 1.45), "d16": (14.0, 25.1, 1.6), "d17": (1.2, 10.6, 1.4), "d18": (13.0, 26.6, 1.6),
+}
 
 
 def dur(ruta):
@@ -75,15 +81,25 @@ def main():
             if par in FLOTA:
                 # 2-dic: "no veo la necesidad de ponerle ese fondo blanco": la imagen flota sobre su video a pantalla
                 # completa, como el Short; se encoge lo justo para quedar encima de su pelo
-                v.update(desplazar=False, sinBanda=True, separacion=SEP_PELO, zoomMax=1)
+                v.update(desplazar=False, sinBanda=True, separacion=SEP_PELO, zoomMax=1)  # (1-2: ver abajo)
                 v.pop("fondoArriba", None)
                 v.pop("bajarVideo", None)
             elif ancho < 1080:
                 v["fondoArriba"] = "#fff"
+            if clave in COMPLETA:
+                desde, hasta, vel = COMPLETA[clave]
+                durv = round((hasta - desde) / vel, 2)
+                v.update(inicio=desde, fin=hasta, duracion=durv, velocidad=vel, audioBucle=durv > dc)
+            else:
+                v.pop("velocidad", None)
+                v["audioBucle"] = False
             d[clave] = v
             print(clave, par, f"{ini}–{v['fin']} ({dc} s)", img.split("/")[-1], ancho, asp)
     for n in ("d11", "d12"):
         d[n]["textoTam"] = 58  # título largo: más pequeño y él más abajo (pelo libre)
+    for n in ("d1", "d2"):
+        # "la imagen más grande": un poco de zoom anclado arriba (su cara baja) y menos margen con el pelo
+        d[n].update(zoomMax=1.15, separacion=60)
     for n in ("d13", "d14"):
         d[n]["bajarVideo"] = 130
     ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))

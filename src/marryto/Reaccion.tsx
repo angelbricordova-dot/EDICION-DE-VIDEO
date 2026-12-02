@@ -36,6 +36,7 @@ export type Video = {
   // el ancho arriba (tapa la parte de arriba del video); su frente queda debajo del texto con separación
   desplazar?: boolean; escalaVideo?: number;
   velocidad?: number; // con duracion: cámara rápida (p. ej. 1.5)
+  audioBucle?: boolean; // 2-dic: la canción del Short dura menos que la reacción → se repite como el Short en bucle
   sinBanda?: boolean; // 2-dic: imagen flotando sobre su video a pantalla completa, como el Short (sin banda blanca/negra)
   bajarVideo?: number; // 30-nov: baja solo su video (sin hueco: nunca por debajo del final de la imagen) para que quede más centrado
   fondoArriba?: string; // 30-nov: color de la banda de arriba cuando la imagen no llega a los bordes (blanco como en los ejemplos)
@@ -327,7 +328,7 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
           </AbsoluteFill>
         </Sequence>
       ) : null}
-      {v.audio ? <Audio src={staticFile(v.audio)} trimBefore={Math.round((v.audioDesde ?? 0) * fps)} volume={1} /* 18-nov: sin fundido al final; el Short se repite en bucle y la música sigue hasta el último cuadro */ /> : null}
+      {v.audio ? <Audio src={staticFile(v.audio)} loop={v.audioBucle} trimBefore={Math.round((v.audioDesde ?? 0) * fps)} volume={1} /* 18-nov: sin fundido al final; el Short se repite en bucle y la música sigue hasta el último cuadro */ /> : null}
       {v.coco && v.imagen && !v.sinBanda && ((v.caja?.[1] ?? 40) > 0 || (v.caja?.[2] ?? 900) < 1080) ? (
         // banda negra de arriba hasta el final de la imagen: no se ve el video cortado por encima ni a los lados
         <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: bajar + k * ((v.caja?.[1] ?? 40) + (v.cajaAlto ?? (v.caja?.[2] ?? 900) * (v.imgAspecto ?? 0))), background: v.fondoArriba ?? "#000" }} />
@@ -499,7 +500,7 @@ export const Reaccion: React.FC<PropsReaccion> = ({ n }) => {
             <Superpuesto n={n} v={sinAudio} />
           </Sequence>
         )}
-        {v.audio ? <Audio src={staticFile(v.audio)} trimBefore={Math.round((v.audioDesde ?? 0) * fps)} volume={1} /> : null}
+        {v.audio ? <Audio src={staticFile(v.audio)} loop={v.audioBucle} trimBefore={Math.round((v.audioDesde ?? 0) * fps)} volume={1} /> : null}
       </AbsoluteFill>
     );
   }

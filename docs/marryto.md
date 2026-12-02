@@ -398,3 +398,8 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   Fotos nuevas en alta (que mandó él): 1-2 `dic-1-2-alta.jpg` completa, sin recortar, con "Ves algo raro en esta foto?"
   encima en blanco con borde (`scripts/marryto/titulo_foto_dic.py`), 5-6 `dic-5-6-alta.jpg`, 11-12 `dic-11-12-alta.jpg`.
   6 empieza ya riéndose (13,6 s); 10 empieza en la 2.ª vez que apunta arriba (15,6 s); 15-16 dice "Yo:", no "Nosotros:".
+- Correcciones (2-dic, 3.ª ronda): **nunca cortar la reacción al final**. Duración 5–7 s: la reacción completa con
+  cámara rápida (`velocidad` hasta 1,6x; tabla `COMPLETA` en `diciembre.py`); si ni así cabe, se deja completa aunque
+  pase de 7 s (18: 8,5 s). Si la canción del Short dura menos que el video, se repite en bucle (`audioBucle`), como
+  suena el Short al repetirse. 1-2: imagen más grande con zoom 1,15 anclado arriba y `separacion` 60.
+  `ojos.py` mide ahora el bruto que se ve con cámara rápida (duración × velocidad).

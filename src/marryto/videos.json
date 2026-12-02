@@ -9189,7 +9189,7 @@
   ],
   "bajar": 0,
   "desplazar": false,
-  "separacion": 130,
+  "separacion": 60,
   "inicio": 4.5,
   "fin": 10.22,
   "duracion": 5.72,
@@ -9214,7 +9214,8 @@
   "frenteY": 756,
   "ojosX": 490,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1.15,
+  "audioBucle": false
  },
  "d2": {
   "estilo": "superpuesto",
@@ -9228,7 +9229,7 @@
   ],
   "bajar": 0,
   "desplazar": false,
-  "separacion": 130,
+  "separacion": 60,
   "inicio": 19.8,
   "fin": 25.52,
   "duracion": 5.72,
@@ -9253,7 +9254,8 @@
   "frenteY": 774,
   "ojosX": 542,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1.15,
+  "audioBucle": false
  },
  "d3": {
   "estilo": "superpuesto",
@@ -9292,7 +9294,8 @@
   "ojosY": 841,
   "frenteY": 785,
   "ojosX": 509,
-  "bajarVideo": 90
+  "bajarVideo": 90,
+  "audioBucle": false
  },
  "d4": {
   "estilo": "superpuesto",
@@ -9331,7 +9334,8 @@
   "ojosY": 927,
   "frenteY": 845,
   "ojosX": 498,
-  "bajarVideo": 90
+  "bajarVideo": 90,
+  "audioBucle": false
  },
  "d5": {
   "estilo": "superpuesto",
@@ -9370,7 +9374,8 @@
   "frenteY": 795,
   "ojosX": 500,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "audioBucle": false
  },
  "d6": {
   "estilo": "superpuesto",
@@ -9409,7 +9414,8 @@
   "frenteY": 797,
   "ojosX": 477,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "audioBucle": false
  },
  "d7": {
   "estilo": "superpuesto",
@@ -9424,9 +9430,9 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 2.0,
-  "fin": 7.38,
-  "duracion": 5.38,
+  "inicio": 1.2,
+  "fin": 11.6,
+  "duracion": 6.93,
   "titulo": "",
   "sinTexto": true,
   "audio": "marryto/audio/md7-8.mp3",
@@ -9444,11 +9450,13 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 875,
-  "frenteY": 811,
-  "ojosX": 504,
+  "ojosY": 883,
+  "frenteY": 815,
+  "ojosX": 500,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "velocidad": 1.5,
+  "audioBucle": true
  },
  "d8": {
   "estilo": "superpuesto",
@@ -9463,9 +9471,9 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 14.3,
-  "fin": 19.68,
-  "duracion": 5.38,
+  "inicio": 13.9,
+  "fin": 25.0,
+  "duracion": 6.94,
   "titulo": "",
   "sinTexto": true,
   "audio": "marryto/audio/md7-8.mp3",
@@ -9483,11 +9491,13 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 934,
-  "frenteY": 813,
-  "ojosX": 518,
+  "ojosY": 838,
+  "frenteY": 760,
+  "ojosX": 513,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "velocidad": 1.6,
+  "audioBucle": true
  },
  "d9": {
   "estilo": "superpuesto",
@@ -9526,7 +9536,8 @@
   "frenteY": 851,
   "ojosX": 487,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "audioBucle": false
  },
  "d10": {
   "estilo": "superpuesto",
@@ -9542,8 +9553,8 @@
   "desplazar": false,
   "separacion": 130,
   "inicio": 15.6,
-  "fin": 22.28,
-  "duracion": 6.68,
+  "fin": 24.9,
+  "duracion": 6.89,
   "titulo": "",
   "sinTexto": true,
   "audio": "marryto/audio/md9-10.mp3",
@@ -9561,11 +9572,13 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 947,
-  "frenteY": 852,
-  "ojosX": 480,
+  "ojosY": 929,
+  "frenteY": 820,
+  "ojosX": 482,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "velocidad": 1.35,
+  "audioBucle": true
  },
  "d11": {
   "estilo": "superpuesto",
@@ -9604,7 +9617,8 @@
   "frenteY": 815,
   "ojosX": 519,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "audioBucle": false
  },
  "d12": {
   "estilo": "superpuesto",
@@ -9619,9 +9633,9 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 12.0,
-  "fin": 18.06,
-  "duracion": 6.06,
+  "inicio": 12.4,
+  "fin": 24.6,
+  "duracion": 7.62,
   "titulo": "Toca 2 veces y comprueba\nsi es 1 imagen o 2",
   "sinTexto": false,
   "audio": "marryto/audio/md11-12.mp3",
@@ -9639,11 +9653,13 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 981,
-  "frenteY": 875,
-  "ojosX": 538,
+  "ojosY": 881,
+  "frenteY": 790,
+  "ojosX": 533,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "velocidad": 1.6,
+  "audioBucle": true
  },
  "d13": {
   "estilo": "superpuesto",
@@ -9681,7 +9697,8 @@
   "ojosY": 902,
   "frenteY": 792,
   "ojosX": 476,
-  "bajarVideo": 130
+  "bajarVideo": 130,
+  "audioBucle": false
  },
  "d14": {
   "estilo": "superpuesto",
@@ -9719,7 +9736,8 @@
   "ojosY": 985,
   "frenteY": 865,
   "ojosX": 477,
-  "bajarVideo": 130
+  "bajarVideo": 130,
+  "audioBucle": false
  },
  "d15": {
   "estilo": "superpuesto",
@@ -9735,8 +9753,8 @@
   "desplazar": false,
   "separacion": 130,
   "inicio": 1.4,
-  "fin": 6.2,
-  "duracion": 4.8,
+  "fin": 11.2,
+  "duracion": 6.76,
   "titulo": "X: quieres dinero?\nYo: 😅",
   "sinTexto": false,
   "audio": "marryto/audio/md15-16.mp3",
@@ -9754,11 +9772,13 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 885,
-  "frenteY": 781,
-  "ojosX": 528,
+  "ojosY": 911,
+  "frenteY": 793,
+  "ojosX": 513,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "velocidad": 1.45,
+  "audioBucle": true
  },
  "d16": {
   "estilo": "superpuesto",
@@ -9773,9 +9793,9 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 14.6,
-  "fin": 19.4,
-  "duracion": 4.8,
+  "inicio": 14.0,
+  "fin": 25.1,
+  "duracion": 6.94,
   "titulo": "X: quieres dinero?\nYo: 😅",
   "sinTexto": false,
   "audio": "marryto/audio/md15-16.mp3",
@@ -9793,11 +9813,13 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 899,
-  "frenteY": 786,
-  "ojosX": 540,
+  "ojosY": 905,
+  "frenteY": 789,
+  "ojosX": 513,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "velocidad": 1.6,
+  "audioBucle": true
  },
  "d17": {
   "estilo": "superpuesto",
@@ -9812,9 +9834,9 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 4.4,
-  "fin": 8.0,
-  "duracion": 3.6,
+  "inicio": 1.2,
+  "fin": 10.6,
+  "duracion": 6.71,
   "titulo": "Toca 2 veces y gira 🔄\nel móvil",
   "sinTexto": false,
   "audio": "marryto/audio/md17-18.mp3",
@@ -9832,11 +9854,13 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 924,
-  "frenteY": 848,
-  "ojosX": 514,
+  "ojosY": 923,
+  "frenteY": 833,
+  "ojosX": 512,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "velocidad": 1.4,
+  "audioBucle": true
  },
  "d18": {
   "estilo": "superpuesto",
@@ -9851,9 +9875,9 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 20.6,
-  "fin": 24.2,
-  "duracion": 3.6,
+  "inicio": 13.0,
+  "fin": 26.6,
+  "duracion": 8.5,
   "titulo": "Toca 2 veces y gira 🔄\nel móvil",
   "sinTexto": false,
   "audio": "marryto/audio/md17-18.mp3",
@@ -9871,10 +9895,12 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "ojosY": 873,
-  "frenteY": 808,
-  "ojosX": 590,
+  "ojosY": 876,
+  "frenteY": 803,
+  "ojosX": 586,
   "sinBanda": true,
-  "zoomMax": 1
+  "zoomMax": 1,
+  "velocidad": 1.6,
+  "audioBucle": true
  }
 }

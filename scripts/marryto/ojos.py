@@ -31,7 +31,7 @@ def tramos(v):
     if v.get("tomas"):
         return [(tm["desde"], tm["dur"]) for tm in v["tomas"]]
     if v.get("duracion"):
-        return [(v["inicio"], v["duracion"])]
+        return [(v["inicio"], v["duracion"] * v.get("velocidad", 1))]  # con cámara rápida se ve más bruto
     return [tramo(v)]
 
 
