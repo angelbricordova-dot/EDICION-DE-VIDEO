@@ -407,5 +407,5 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   (`se-me-nota.mp3` 7-8 desde 43,238 s · `grandpas-cell-phone.mp3` 9–12 desde 16,859 s · `super-funk.mp3` 15-16 desde
   26,084 s · `agua.mp3` 17-18 desde 30,126 s), medidas con `scripts/marryto/buscar_cancion.py` → ya no se repite nada.
   10 dura 5 s (1,6x); 17 acaba antes de que vaya a la cámara a apagarla (10,2 s); 18 empieza tocando el móvil con los
-  dedos (13,6 s; 5.ª ronda). 5.ª ronda: 16 acaba en 24,5 s (antes de ir a apagar la cámara); 17 empieza tocando el
+  dedos; 6.ª ronda: desde el segundo 2 del anterior = 16,8 s del bruto, ya con el móvil en la mano tocándolo. 5.ª ronda: 16 acaba en 24,5 s (antes de ir a apagar la cámara); 17 empieza tocando el
   móvil (2,0 s).
