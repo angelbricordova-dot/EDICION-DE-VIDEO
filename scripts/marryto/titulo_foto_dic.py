@@ -12,14 +12,14 @@ M = RAIZ / "public/marryto/material"
 
 foto = Image.open(M / "dic-1-2-alta.jpg").convert("RGBA")
 W, H = foto.size
-f = ImageFont.truetype(str(RAIZ / "public/marryto/fuentes/montserrat-700.ttf"), int(W * 0.062))
+f = ImageFont.truetype(str(RAIZ / "public/marryto/fuentes/montserrat-700.ttf"), int(W * 0.088))
 t = "Ves algo raro en esta foto?"
 d0 = ImageDraw.Draw(foto)
-bb = d0.textbbox((0, 0), t, font=f, stroke_width=8)
+bb = d0.textbbox((0, 0), t, font=f, stroke_width=11)
 alto = bb[3] - bb[1] + 24
 lienzo = Image.new("RGBA", (W, H + alto), (0, 0, 0, 0))
 lienzo.paste(foto, (0, alto))
 d = ImageDraw.Draw(lienzo)
-d.text(((W - (bb[2] - bb[0])) // 2 - bb[0], 6 - bb[1]), t, font=f, fill="white", stroke_width=8, stroke_fill="black")
+d.text(((W - (bb[2] - bb[0])) // 2 - bb[0], 6 - bb[1]), t, font=f, fill="white", stroke_width=11, stroke_fill="black")
 lienzo.save(M / "dic-1-2-titulo.png")
 print(lienzo.size)
