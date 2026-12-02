@@ -388,3 +388,7 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   _7ZFRxmGKio "1 imagen o 2" · 13-14 FAWbjH6AZdY "4 diferencias" (su indicación: él vestido de Papá Noel / del Grinch,
   imágenes con IA) · 15-16 WgMiK7XmRDw "Responde sin usar: sí, sip…" · 17-18 afXJpL7NKHU "Toca 2 veces y gira el móvil".
 - 13–14 (2-dic): imágenes de Gemini de Alejandro (Papá Noel / Grinch; "Grinch" se bloquea en Gemini por derechos → describirlo como "duende navideño verde"). 4 diferencias con `scripts/marryto/diferencias_dic.py`: Papá Noel = estrella del árbol azul, pompón verde, espiral rosa, hebilla plateada; Grinch = nariz roja, pompón amarillo, arete dorado, regalo de la derecha azul.
+- Diciembre 1–18 (2-dic): `scripts/marryto/diciembre.py` (claves d1…d18; proxies por video = enlaces duros a
+  `vd<par>.mp4`). Imagen de arriba = recorte 1:1 de la miniatura 1080 del Short; música = audio del propio Short
+  (`public/marryto/shorts/dic/ej<par>.mp4` → `audio/md<par>.mp3`), duración = la canción (3,6–6,7 s). Tramos elegidos a
+  ojo (2 cuadros/s). `bajarVideo` 90 (130–140 en 11–14) para no taparle el pelo.

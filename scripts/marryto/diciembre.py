@@ -1,0 +1,83 @@
+"""Marryto diciembre 1–18 (2-dic): config en videos.json (claves d1…d18), imágenes de arriba y proxies por video.
+
+- Imagen de arriba: recorte a 1:1 de la miniatura 1080×1920 del Short (nítida); 13–14 las diferencias con las
+  imágenes de Gemini (diferencias_dic.py).
+- Tramo de cada toma elegido a ojo (hojas de 2 cuadros/s): empieza ya actuando, acaba antes de que se acerque a
+  la cámara. Duración = la canción del Short (seguida, sin repetir ni empalmar).
+- Música: el audio del propio Short (public/marryto/audio/md<par>.mp3).
+
+    python3 scripts/marryto/diciembre.py
+"""
+import json
+import os
+import subprocess
+from pathlib import Path
+
+from PIL import Image
+
+RAIZ = Path(__file__).resolve().parents[2]
+P = RAIZ / "public/marryto"
+# par: (id del Short, recorte en la miniatura (x0,y0,x1,y1) o imagen propia, título bajo la imagen, tomas (inicio A, inicio B))
+PARES = {
+    "1-2": ("E1QRTHOriJ8", (115, 100, 960, 800), "Yo al darme cuenta:", (4.5, 19.8)),
+    "3-4": ("Wwpvx3eFrdc", (227, 65, 864, 637), "Toca 2 veces y cierra\nlos ojos al 80%", (0.8, 12.0)),
+    "5-6": ("wZ1w7VpsrQk", (302, 60, 782, 724), "", (0.6, 12.0)),
+    "7-8": ("Yiw9PyNHMkQ", (205, 130, 875, 659), "", (2.0, 14.3)),
+    "9-10": ("WHch06HaomA", (298, 60, 782, 713), "", (2.0, 13.8)),
+    "11-12": ("_7ZFRxmGKio", (205, 48, 875, 560), "Toca 2 veces y comprueba\nsi es 1 imagen o 2", (2.6, 12.0)),
+    "13-14": ("FAWbjH6AZdY", ("dif-santa.jpg", "dif-grinch.jpg"), "Encuentra las 4 diferencias", (16.0, 35.0)),
+    "15-16": ("WgMiK7XmRDw", (93, 69, 985, 572), "X: quieres dinero?\nNosotros: 😅", (1.4, 14.6)),
+    "17-18": ("afXJpL7NKHU", (231, 80, 849, 659), "Toca 2 veces y gira 🔄\nel móvil", (4.4, 20.6)),
+}
+
+
+def dur(ruta):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(ruta)],
+                                capture_output=True, text=True).stdout)
+
+
+def main():
+    ruta = RAIZ / "src/marryto/videos.json"
+    d = json.loads(ruta.read_text())
+    for par, (short, rec, titulo, inicios) in PARES.items():
+        a, b = [int(x) for x in par.split("-")]
+        cancion = P / f"audio/md{par}.mp3"
+        dc = round(dur(cancion) - 0.03, 2)
+        for k, (n, ini) in enumerate(((a, inicios[0]), (b, inicios[1]))):
+            clave = f"d{n}"
+            prox = P / f"proxies/v{clave}.mp4"
+            if not prox.exists():
+                os.link(P / f"proxies/vd{par}.mp4", prox)  # enlace duro: no ocupa más disco
+            if isinstance(rec[0], str):
+                img = f"marryto/material/{rec[k]}"
+                im = Image.open(P / "material" / rec[k])
+            else:
+                im = Image.open(P / f"shorts/{short}-oardefault.jpg").convert("RGB").crop(rec)
+                im.save(P / f"material/dic-{par}.jpg", quality=95)
+                img = f"marryto/material/dic-{par}.jpg"
+            w, h = im.size
+            ancho = 1080 if isinstance(rec[0], str) else min(1000, round(w * 1.25))
+            x0 = (1080 - ancho) // 2
+            asp = round(h / w, 4)
+            y_txt = 30 + round(ancho * asp) + 20
+            v = d.get(clave, {})
+            v.update({
+                "estilo": "superpuesto", "short": short, "rojo": "", "recorte": [0, 0, 1080, 1920], "bajar": 0,
+                "desplazar": True, "separacion": 40, "inicio": ini, "fin": round(ini + dc, 2), "duracion": dc,
+                "titulo": titulo, "sinTexto": not titulo, "audio": f"marryto/audio/md{par}.mp3", "audioDesde": 0,
+                "imagen": img, "caja": [x0, 30 if ancho < 1080 else 0, ancho], "imgAspecto": asp, "textoY": y_txt,
+                "textoTam": 72, "coco": True, "caraX": 540, "caraY": 900, "caraAncho": 300, "bajarVideo": 90,  # que no le tape el pelo
+            })
+            if ancho < 1080:
+                v["fondoArriba"] = "#fff"
+            d[clave] = v
+            print(clave, par, f"{ini}–{v['fin']} ({dc} s)", img.split("/")[-1], ancho, asp)
+    for n in ("d11", "d12"):
+        d[n].update(textoTam=58, bajarVideo=140)  # título largo: más pequeño y él más abajo (pelo libre)
+    for n in ("d13", "d14"):
+        d[n]["bajarVideo"] = 130
+    ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
