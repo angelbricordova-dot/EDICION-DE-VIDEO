@@ -394,7 +394,7 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   ojo (2 cuadros/s). `bajarVideo` 90 (130–140 en 11–14) para no taparle el pelo.
 - Correcciones (2-dic, 2.ª ronda): **sin banda blanca alrededor de la foto**: "hazlo como el video original" → la imagen
   flota sobre su video a pantalla completa (`sinBanda`, `desplazar: false`, `separacion` 130 para dejar libre el pelo); el
-  bloque imagen + título se encoge lo justo. Se aplica a 1-2, 5–12 y 15–18 (3-4 y 13-14 se quedan como estaban).
+  bloque imagen + título se encoge lo justo. Se aplica a todos menos 13-14 (3-4 desde la 7.ª ronda, con `dic-3-4-alta.jpg`, la foto que mandó).
   Fotos nuevas en alta (que mandó él): 1-2 `dic-1-2-alta.jpg` completa, sin recortar, con "Ves algo raro en esta foto?"
   encima en blanco con borde (`scripts/marryto/titulo_foto_dic.py`), 5-6 `dic-5-6-alta.jpg`, 11-12 `dic-11-12-alta.jpg`.
   6 empieza ya riéndose (13,6 s); 10 empieza en la 2.ª vez que apunta arriba (15,6 s); 15-16 dice "Yo:", no "Nosotros:".

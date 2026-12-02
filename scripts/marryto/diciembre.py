@@ -20,7 +20,7 @@ P = RAIZ / "public/marryto"
 # par: (id del Short, recorte en la miniatura (x0,y0,x1,y1) o imagen propia, título bajo la imagen, tomas (inicio A, inicio B))
 PARES = {
     "1-2": ("E1QRTHOriJ8", ("dic-1-2-titulo.png",) * 2, "Yo al darme cuenta:", (4.5, 19.8)),
-    "3-4": ("Wwpvx3eFrdc", (227, 65, 864, 637), "Toca 2 veces y cierra\nlos ojos al 80%", (0.8, 12.0)),
+    "3-4": ("Wwpvx3eFrdc", ("dic-3-4-alta.jpg",) * 2, "Toca 2 veces y cierra\nlos ojos al 80%", (0.8, 12.0)),
     "5-6": ("wZ1w7VpsrQk", ("dic-5-6-alta.jpg",) * 2, "", (0.6, 13.6)),  # 6: empieza ya riéndose
     "7-8": ("Yiw9PyNHMkQ", (205, 130, 875, 659), "", (2.0, 14.3)),
     "9-10": ("WHch06HaomA", (298, 60, 782, 713), "", (2.0, 15.6)),  # 10: la 2.ª vez que apunta arriba
@@ -30,8 +30,8 @@ PARES = {
     "17-18": ("afXJpL7NKHU", (231, 80, 849, 659), "Toca 2 veces y gira 🔄\nel móvil", (4.4, 20.6)),
 }
 
-# pares con la imagen flotando (todos menos 3-4 y 13-14, que quedaron bien con su banda)
-FLOTA = {"1-2", "5-6", "7-8", "9-10", "11-12", "15-16", "17-18"}
+# pares con la imagen flotando (todos menos 13-14; 3-4 desde la 7.ª ronda con su foto en alta)
+FLOTA = {"1-2", "3-4", "5-6", "7-8", "9-10", "11-12", "15-16", "17-18"}
 SEP_PELO = 130  # frenteY mide la frente; el pelo sube 100–150 px más
 # 2-dic (3.ª ronda): "la reacción está cortada al final": la reacción COMPLETA (de la hoja a 2 cuadros/s), en 5–7 s
 # con cámara rápida (máx. 1,6x); si no cabe ni así, se deja completa aunque pase de 7 s. video: (desde, hasta, velocidad)

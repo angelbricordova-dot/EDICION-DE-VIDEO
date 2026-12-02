@@ -9268,8 +9268,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 0.8,
   "fin": 7.2,
   "duracion": 6.4,
@@ -9277,25 +9277,25 @@
   "sinTexto": false,
   "audio": "marryto/audio/md3-4.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/dic-3-4.jpg",
+  "imagen": "marryto/material/dic-3-4-alta.jpg",
   "caja": [
-   142,
+   40,
    30,
-   796
+   1000
   ],
-  "imgAspecto": 0.898,
-  "textoY": 765,
+  "imgAspecto": 0.8954,
+  "textoY": 945,
   "textoTam": 72,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 841,
   "frenteY": 785,
   "ojosX": 509,
-  "bajarVideo": 90,
-  "audioBucle": false
+  "audioBucle": false,
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d4": {
   "estilo": "superpuesto",
@@ -9308,8 +9308,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 12.0,
   "fin": 18.4,
   "duracion": 6.4,
@@ -9317,25 +9317,25 @@
   "sinTexto": false,
   "audio": "marryto/audio/md3-4.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/dic-3-4.jpg",
+  "imagen": "marryto/material/dic-3-4-alta.jpg",
   "caja": [
-   142,
+   40,
    30,
-   796
+   1000
   ],
-  "imgAspecto": 0.898,
-  "textoY": 765,
+  "imgAspecto": 0.8954,
+  "textoY": 945,
   "textoTam": 72,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 927,
   "frenteY": 845,
   "ojosX": 498,
-  "bajarVideo": 90,
-  "audioBucle": false
+  "audioBucle": false,
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d5": {
   "estilo": "superpuesto",
