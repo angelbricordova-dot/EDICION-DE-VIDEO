@@ -9188,8 +9188,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 4.5,
   "fin": 10.22,
   "duracion": 5.72,
@@ -9197,24 +9197,24 @@
   "sinTexto": false,
   "audio": "marryto/audio/md1-2.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/dic-1-2.jpg",
+  "imagen": "marryto/material/dic-1-2-titulo.png",
   "caja": [
    40,
    30,
    1000
   ],
-  "imgAspecto": 0.8284,
-  "textoY": 878,
+  "imgAspecto": 0.8668,
+  "textoY": 917,
   "textoTam": 72,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 842,
   "frenteY": 756,
   "ojosX": 490,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d2": {
   "estilo": "superpuesto",
@@ -9227,8 +9227,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 19.8,
   "fin": 25.52,
   "duracion": 5.72,
@@ -9236,24 +9236,24 @@
   "sinTexto": false,
   "audio": "marryto/audio/md1-2.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/dic-1-2.jpg",
+  "imagen": "marryto/material/dic-1-2-titulo.png",
   "caja": [
    40,
    30,
    1000
   ],
-  "imgAspecto": 0.8284,
-  "textoY": 878,
+  "imgAspecto": 0.8668,
+  "textoY": 917,
   "textoTam": 72,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 852,
   "frenteY": 774,
   "ojosX": 542,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d3": {
   "estilo": "superpuesto",
@@ -9344,8 +9344,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 0.6,
   "fin": 5.69,
   "duracion": 5.09,
@@ -9353,24 +9353,24 @@
   "sinTexto": true,
   "audio": "marryto/audio/md5-6.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/dic-5-6.jpg",
+  "imagen": "marryto/material/dic-5-6-alta.jpg",
   "caja": [
-   240,
+   180,
    30,
-   600
+   720
   ],
-  "imgAspecto": 1.3833,
-  "textoY": 880,
+  "imgAspecto": 1.3636,
+  "textoY": 1032,
   "textoTam": 72,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 852,
   "frenteY": 795,
   "ojosX": 500,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d6": {
   "estilo": "superpuesto",
@@ -9383,33 +9383,33 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
-  "inicio": 12.0,
-  "fin": 17.09,
+  "desplazar": false,
+  "separacion": 130,
+  "inicio": 13.6,
+  "fin": 18.69,
   "duracion": 5.09,
   "titulo": "",
   "sinTexto": true,
   "audio": "marryto/audio/md5-6.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/dic-5-6.jpg",
+  "imagen": "marryto/material/dic-5-6-alta.jpg",
   "caja": [
-   240,
+   180,
    30,
-   600
+   720
   ],
-  "imgAspecto": 1.3833,
-  "textoY": 880,
+  "imgAspecto": 1.3636,
+  "textoY": 1032,
   "textoTam": 72,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 863,
-  "frenteY": 798,
-  "ojosX": 469,
-  "bajarVideo": 90
+  "frenteY": 797,
+  "ojosX": 477,
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d7": {
   "estilo": "superpuesto",
@@ -9422,8 +9422,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 2.0,
   "fin": 7.38,
   "duracion": 5.38,
@@ -9444,11 +9444,11 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 875,
   "frenteY": 811,
   "ojosX": 504,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d8": {
   "estilo": "superpuesto",
@@ -9461,8 +9461,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 14.3,
   "fin": 19.68,
   "duracion": 5.38,
@@ -9483,11 +9483,11 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 934,
   "frenteY": 813,
   "ojosX": 518,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d9": {
   "estilo": "superpuesto",
@@ -9500,8 +9500,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 2.0,
   "fin": 8.68,
   "duracion": 6.68,
@@ -9522,11 +9522,11 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 935,
   "frenteY": 851,
   "ojosX": 487,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d10": {
   "estilo": "superpuesto",
@@ -9539,10 +9539,10 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
-  "inicio": 13.8,
-  "fin": 20.48,
+  "desplazar": false,
+  "separacion": 130,
+  "inicio": 15.6,
+  "fin": 22.28,
   "duracion": 6.68,
   "titulo": "",
   "sinTexto": true,
@@ -9561,11 +9561,11 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
-  "ojosY": 958,
-  "frenteY": 863,
-  "ojosX": 478,
-  "bajarVideo": 90
+  "ojosY": 947,
+  "frenteY": 852,
+  "ojosX": 480,
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d11": {
   "estilo": "superpuesto",
@@ -9578,8 +9578,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 2.6,
   "fin": 8.66,
   "duracion": 6.06,
@@ -9587,24 +9587,24 @@
   "sinTexto": false,
   "audio": "marryto/audio/md11-12.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/dic-11-12.jpg",
+  "imagen": "marryto/material/dic-11-12-alta.jpg",
   "caja": [
-   121,
+   40,
    30,
-   838
+   1000
   ],
-  "imgAspecto": 0.7642,
-  "textoY": 690,
+  "imgAspecto": 0.7473,
+  "textoY": 797,
   "textoTam": 58,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 908,
   "frenteY": 815,
   "ojosX": 519,
-  "bajarVideo": 140
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d12": {
   "estilo": "superpuesto",
@@ -9617,8 +9617,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 12.0,
   "fin": 18.06,
   "duracion": 6.06,
@@ -9626,24 +9626,24 @@
   "sinTexto": false,
   "audio": "marryto/audio/md11-12.mp3",
   "audioDesde": 0,
-  "imagen": "marryto/material/dic-11-12.jpg",
+  "imagen": "marryto/material/dic-11-12-alta.jpg",
   "caja": [
-   121,
+   40,
    30,
-   838
+   1000
   ],
-  "imgAspecto": 0.7642,
-  "textoY": 690,
+  "imgAspecto": 0.7473,
+  "textoY": 797,
   "textoTam": 58,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 981,
   "frenteY": 875,
   "ojosX": 538,
-  "bajarVideo": 140
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d13": {
   "estilo": "superpuesto",
@@ -9732,12 +9732,12 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 1.4,
   "fin": 6.2,
   "duracion": 4.8,
-  "titulo": "X: quieres dinero?\nNosotros: 😅",
+  "titulo": "X: quieres dinero?\nYo: 😅",
   "sinTexto": false,
   "audio": "marryto/audio/md15-16.mp3",
   "audioDesde": 0,
@@ -9754,11 +9754,11 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 885,
   "frenteY": 781,
   "ojosX": 528,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d16": {
   "estilo": "superpuesto",
@@ -9771,12 +9771,12 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 14.6,
   "fin": 19.4,
   "duracion": 4.8,
-  "titulo": "X: quieres dinero?\nNosotros: 😅",
+  "titulo": "X: quieres dinero?\nYo: 😅",
   "sinTexto": false,
   "audio": "marryto/audio/md15-16.mp3",
   "audioDesde": 0,
@@ -9793,11 +9793,11 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 899,
   "frenteY": 786,
   "ojosX": 540,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d17": {
   "estilo": "superpuesto",
@@ -9810,8 +9810,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 4.4,
   "fin": 8.0,
   "duracion": 3.6,
@@ -9832,11 +9832,11 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 924,
   "frenteY": 848,
   "ojosX": 514,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  },
  "d18": {
   "estilo": "superpuesto",
@@ -9849,8 +9849,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
-  "separacion": 40,
+  "desplazar": false,
+  "separacion": 130,
   "inicio": 20.6,
   "fin": 24.2,
   "duracion": 3.6,
@@ -9871,10 +9871,10 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "fondoArriba": "#fff",
   "ojosY": 873,
   "frenteY": 808,
   "ojosX": 590,
-  "bajarVideo": 90
+  "sinBanda": true,
+  "zoomMax": 1
  }
 }

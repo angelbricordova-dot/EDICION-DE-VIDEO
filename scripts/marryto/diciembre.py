@@ -19,16 +19,20 @@ RAIZ = Path(__file__).resolve().parents[2]
 P = RAIZ / "public/marryto"
 # par: (id del Short, recorte en la miniatura (x0,y0,x1,y1) o imagen propia, título bajo la imagen, tomas (inicio A, inicio B))
 PARES = {
-    "1-2": ("E1QRTHOriJ8", (115, 100, 960, 800), "Yo al darme cuenta:", (4.5, 19.8)),
+    "1-2": ("E1QRTHOriJ8", ("dic-1-2-titulo.png",) * 2, "Yo al darme cuenta:", (4.5, 19.8)),
     "3-4": ("Wwpvx3eFrdc", (227, 65, 864, 637), "Toca 2 veces y cierra\nlos ojos al 80%", (0.8, 12.0)),
-    "5-6": ("wZ1w7VpsrQk", (302, 60, 782, 724), "", (0.6, 12.0)),
+    "5-6": ("wZ1w7VpsrQk", ("dic-5-6-alta.jpg",) * 2, "", (0.6, 13.6)),  # 6: empieza ya riéndose
     "7-8": ("Yiw9PyNHMkQ", (205, 130, 875, 659), "", (2.0, 14.3)),
-    "9-10": ("WHch06HaomA", (298, 60, 782, 713), "", (2.0, 13.8)),
-    "11-12": ("_7ZFRxmGKio", (205, 48, 875, 560), "Toca 2 veces y comprueba\nsi es 1 imagen o 2", (2.6, 12.0)),
+    "9-10": ("WHch06HaomA", (298, 60, 782, 713), "", (2.0, 15.6)),  # 10: la 2.ª vez que apunta arriba
+    "11-12": ("_7ZFRxmGKio", ("dic-11-12-alta.jpg",) * 2, "Toca 2 veces y comprueba\nsi es 1 imagen o 2", (2.6, 12.0)),
     "13-14": ("FAWbjH6AZdY", ("dif-santa.jpg", "dif-grinch.jpg"), "Encuentra las 4 diferencias", (16.0, 35.0)),
-    "15-16": ("WgMiK7XmRDw", (93, 69, 985, 572), "X: quieres dinero?\nNosotros: 😅", (1.4, 14.6)),
+    "15-16": ("WgMiK7XmRDw", (93, 69, 985, 572), "X: quieres dinero?\nYo: 😅", (1.4, 14.6)),
     "17-18": ("afXJpL7NKHU", (231, 80, 849, 659), "Toca 2 veces y gira 🔄\nel móvil", (4.4, 20.6)),
 }
+
+# pares con la imagen flotando (todos menos 3-4 y 13-14, que quedaron bien con su banda)
+FLOTA = {"1-2", "5-6", "7-8", "9-10", "11-12", "15-16", "17-18"}
+SEP_PELO = 130  # frenteY mide la frente; el pelo sube 100–150 px más
 
 
 def dur(ruta):
@@ -56,7 +60,7 @@ def main():
                 im.save(P / f"material/dic-{par}.jpg", quality=95)
                 img = f"marryto/material/dic-{par}.jpg"
             w, h = im.size
-            ancho = 1080 if isinstance(rec[0], str) else min(1000, round(w * 1.25))
+            ancho = 1080 if par == "13-14" else (720 if h > w else 1000) if isinstance(rec[0], str) else min(1000, round(w * 1.25))
             x0 = (1080 - ancho) // 2
             asp = round(h / w, 4)
             y_txt = 30 + round(ancho * asp) + 20
@@ -68,12 +72,18 @@ def main():
                 "imagen": img, "caja": [x0, 30 if ancho < 1080 else 0, ancho], "imgAspecto": asp, "textoY": y_txt,
                 "textoTam": 72, "coco": True, "caraX": 540, "caraY": 900, "caraAncho": 300, "bajarVideo": 90,  # que no le tape el pelo
             })
-            if ancho < 1080:
+            if par in FLOTA:
+                # 2-dic: "no veo la necesidad de ponerle ese fondo blanco": la imagen flota sobre su video a pantalla
+                # completa, como el Short; se encoge lo justo para quedar encima de su pelo
+                v.update(desplazar=False, sinBanda=True, separacion=SEP_PELO, zoomMax=1)
+                v.pop("fondoArriba", None)
+                v.pop("bajarVideo", None)
+            elif ancho < 1080:
                 v["fondoArriba"] = "#fff"
             d[clave] = v
             print(clave, par, f"{ini}–{v['fin']} ({dc} s)", img.split("/")[-1], ancho, asp)
     for n in ("d11", "d12"):
-        d[n].update(textoTam=58, bajarVideo=140)  # título largo: más pequeño y él más abajo (pelo libre)
+        d[n]["textoTam"] = 58  # título largo: más pequeño y él más abajo (pelo libre)
     for n in ("d13", "d14"):
         d[n]["bajarVideo"] = 130
     ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))
