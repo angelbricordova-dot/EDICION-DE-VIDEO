@@ -37,7 +37,7 @@ SEP_PELO = 130  # frenteY mide la frente; el pelo sube 100–150 px más
 # con cámara rápida (máx. 1,6x); si no cabe ni así, se deja completa aunque pase de 7 s. video: (desde, hasta, velocidad)
 COMPLETA = {
     "d7": (1.2, 11.6, 1.5), "d8": (13.9, 25.0, 1.6), "d10": (15.6, 23.6, 1.6), "d12": (12.4, 24.6, 1.6),
-    "d15": (1.4, 11.2, 1.45), "d16": (14.0, 25.1, 1.6), "d17": (1.2, 10.2, 1.4), "d18": (13.25, 26.6, 1.6),
+    "d15": (1.4, 11.2, 1.45), "d16": (14.0, 24.5, 1.6), "d17": (2.0, 10.2, 1.4), "d18": (13.6, 26.6, 1.6),
 }
 # 10: "que dure 5 segundos"; 17: sin el final en que va a la cámara a apagarla; 18: empieza tocando el móvil con los dedos.
 # Canción completa original (la mandó él) para que no se repita: (archivo, segundo donde empieza lo del Short),
