@@ -75,7 +75,7 @@ Música: "Dancin (Krono Remix)" – Aaron Smith ft. Luvli (`material/dancin.mp3`
 - Lo que dijo: no se debe ver cuando empieza/deja de grabar (va a la cámara); él y el amigo no pueden tener el mismo
   fondo: plano y **contraplano** del mismo sitio (él en una parte de la habitación, el amigo en la otra). Igual en el
   pasillo. Quiere una edición "más profesional".
-- Fondos nuevos de Gemini (contraplano, el mismo sitio visto desde el otro lado): `cuarto-amigo.jpg`,
+- Fondos nuevos de Gemini (contraplano, el mismo sitio visto desde el otro lado, 3-dic): `cuarto-amigo.jpg`,
   `pasillo-amigo.jpg`, `aula-amigo.jpg`. Mientras no estén, el script usa el fondo en espejo (solo para pruebas).
 - Quitados los momentos de cámara: amigo 1 empieza en 116,0 (antes salía agachado entrando); toma 3 acaba en 30,95
   (luego se acerca a la cámara; ×1,098); "Si" del pasillo 158,66–160,22 (antes se giraba hacia la cámara al final).
