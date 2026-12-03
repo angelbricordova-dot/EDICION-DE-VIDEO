@@ -35,4 +35,9 @@ contraste alto, luz de impacto y chispas, brillo en el arma, viñeta suave, deta
   `public/miniaturavr/bonelab-gemini-final.jpg` (1376×768). `scripts/miniaturavr/bonelab_final.py` la lleva a
   1920×1080 y pone nitidez, luz suave en la cara y viñeta en capas → `out/miniaturavr/enviar/miniatura-bonelab-final*`.
   Lección: el mejor flujo fue componer yo el fondo correcto y que Gemini solo "unifique el render".
+- **Cara original (3-dic):** Gemini embellece a Doppel (guapo, pelo hacia atrás). `scripts/miniaturavr/bonelab_cara.py`
+  pega la cabeza de la captura sobre la final (puntos MediaPipe, ajuste de semejanza; las dos caras casi coinciden),
+  máscara = contorno de la cara + pelo oscuro, color de piel igualado → `PARA-GEMINI-cara-bonelab.jpg` +
+  `CARA-original-doppel.jpg` (primer plano de referencia). Prompt: "solo pasa la cara al estilo 3D, no la embellezcas,
+  ojos caídos medio cerrados, boca abierta, pelo despeinado en punta; no cambies nada más".
 
