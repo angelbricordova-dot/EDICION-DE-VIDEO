@@ -31,4 +31,8 @@ contraste alto, luz de impacto y chispas, brillo en el arma, viñeta suave, deta
   vecinos (convolución normalizada). Para un acabado sin uniones: se le manda a Gemini la composición
   (`PARA-GEMINI-bonelab.jpg`) con un prompt de "un solo render coherente, interior de estación espacial, nebulosa roja,
   conserva 06 MODS y BONEL, manos estilizadas, no cambies composición".
+- **Final (3-dic):** Gemini con ese prompt devolvió la imagen limpia (sin uniones, con 06 MODS, BONEL y la nebulosa):
+  `public/miniaturavr/bonelab-gemini-final.jpg` (1376×768). `scripts/miniaturavr/bonelab_final.py` la lleva a
+  1920×1080 y pone nitidez, luz suave en la cara y viñeta en capas → `out/miniaturavr/enviar/miniatura-bonelab-final*`.
+  Lección: el mejor flujo fue componer yo el fondo correcto y que Gemini solo "unifique el render".
 
