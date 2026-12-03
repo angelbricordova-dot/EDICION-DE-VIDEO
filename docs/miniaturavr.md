@@ -26,5 +26,9 @@ contraste alto, luz de impacto y chispas, brillo en el arma, viñeta suave, deta
   (nebulosa roja, estrellas, focos; saturación 1.5, contraste 1.25), repone el cartel "BONEL" y añade neblina rosada
   en Trama. PSD de 8 capas (captura oculta de referencia) → `out/miniaturavr/enviar/miniatura-bonelab-ia*.{psd,jpg}`.
   Prompt que funcionó en Gemini: "Edita la PRIMERA imagen, no cambies composición…"; nunca pedir "cielo azul".
-  Se perdió el letrero "06 MODS" de la pared izquierda (Gemini lo borró).
+  Alejandro pidió de vuelta el letrero "06 MODS" (importante): se pintan las letras oscuras de la captura sobre la
+  pared de Gemini (4 px a la izquierda). Halo azul de Gemini en los bordes: máscara crecida 2 px + relleno con colores
+  vecinos (convolución normalizada). Para un acabado sin uniones: se le manda a Gemini la composición
+  (`PARA-GEMINI-bonelab.jpg`) con un prompt de "un solo render coherente, interior de estación espacial, nebulosa roja,
+  conserva 06 MODS y BONEL, manos estilizadas, no cambies composición".
 
