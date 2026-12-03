@@ -81,3 +81,10 @@ Música: "Dancin (Krono Remix)" – Aaron Smith ft. Luvli (`material/dancin.mp3`
   (luego se acerca a la cámara; ×1,098); "Si" del pasillo 158,66–160,22 (antes se giraba hacia la cámara al final).
 - Recorte más integrado: fondo con desenfoque de móvil (3 px), su tono llevado un poco hacia la luz del fondo,
   "light wrap" en el borde y grano fino común.
+
+## v7 (3-dic): "más dinámico, que no se quede parado antes de hablar"
+- Cada plano con diálogo empieza ya hablando: el bruto se adelanta lo que tardaba en abrir la boca (0,25–0,7 s, medido
+  con `boca.json`: primer cuadro con apertura > 0,035 tres cuadros seguidos) y los textos salen en el mismo corte.
+- El "Si" del pasillo dura 0,83 s (no se puede alargar: luego se gira a la cámara); el cartel "Día de resultados"
+  entra antes y el plano siguiente gana ese tiempo. Duración total igual (53,4 s).
+- Revisados los finales que se alargan (0,25–0,45 s): sigue actuando, nunca va a la cámara.

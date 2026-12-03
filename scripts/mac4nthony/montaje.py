@@ -28,37 +28,39 @@ SR = 48000
 MUSICA_DESDE = 76.30
 
 DUR = 53.4  # lo mismo que el reel de referencia
+# v7 (3-dic): "más dinámico": cada plano empieza YA hablando (boca abierta a ≤0,05 s del corte, medido con boca.json);
+# el "Si" del pasillo es más corto (se giraba a la cámara) y el cartel "Día de resultados" entra antes
 # 2-dic (3ª corrección): dura EXACTAMENTE lo del reel, con sus 27 cortes en el mismo segundo. Cada toma entra cuando
 # él ya va a hablar (~0,2–0,3 s antes de abrir la boca, medido con boca.py y revisado a ojo) y, si su frase es algo
 # más larga que el plano del reel, se acelera un poco (vel ≤ 1,25: sin sonido no se nota) para que quepa entera.
 # (desde, hasta en el video = cortes del reel, tipo, fondo/texto, segundo de su grabación, velocidad, zoom (ini, fin))
 PLANOS = [
     (0.00, 1.47, "toma", "cuarto", 8.55, 1.0, (1.0, 1.0)),         # él "peleando" de broma
-    (1.47, 2.80, "toma", "cuarto-amigo", 116.00, 1.0, (1.0, 1.0)),  # el amigo (v6: sin el arranque agachado de cuando empieza a grabar)
+    (1.47, 2.80, "toma", "cuarto-amigo", 116.32, 1.0, (1.0, 1.0)),  # el amigo (v6: sin el arranque agachado de cuando empieza a grabar)
     (2.80, 4.70, "toma", "cuarto", 15.70, 1.0, (1.11, 1.0)),       # él deja de jugar y se queda raro, callado (toma 2)
     (4.70, 6.10, "toma", "cuarto-amigo", 123.40, 1.0, (1.0, 1.0)),       # amigo: ¿Qué pasa?
     (6.10, 10.20, "toma", "cuarto", 26.45, 1.098, (1.0, 1.08)),  # v6: acaba en 30,95 (luego se acerca a la cámara)      # él (toma 3): cara de dolor "me acabo de acordar" / habla "tenemos un examen"
-    (10.20, 11.90, "toma", "cuarto-amigo", 128.15, 1.0, (1.0, 1.07)),    # amigo: ¿Y qué?
+    (10.20, 11.90, "toma", "cuarto-amigo", 128.40, 1.0, (1.0, 1.07)),    # amigo: ¿Y qué?
     (11.90, 14.40, "toma", "cuarto", 40.90, 1.15, (1.08, 1.0)),   # él (toma 5): Mmm (mano en la barbilla) / ¿No deberíamos…?
-    (14.40, 16.67, "toma", "cuarto-amigo", 133.20, 1.0, (1.0, 1.08)),    # amigo: Yo no voy a estudiar
+    (14.40, 16.67, "toma", "cuarto-amigo", 133.52, 1.0, (1.0, 1.08)),    # amigo: Yo no voy a estudiar
     (16.67, 17.97, "toma", "cuarto", 35.95, 1.0, (1.0, 1.0)),      # él (toma 4): ¿En serio? (ojos muy abiertos)
-    (17.97, 19.50, "toma", "cuarto-amigo", 139.10, 1.0, (1.0, 1.0)),     # amigo: Si bro
-    (19.50, 21.73, "toma", "cuarto", 47.40, 1.0, (1.0, 1.0)),      # él: Entonces yo tampoco voy a estudiar
+    (17.97, 19.50, "toma", "cuarto-amigo", 139.35, 1.0, (1.0, 1.0)),     # amigo: Si bro
+    (19.50, 21.73, "toma", "cuarto", 47.65, 1.0, (1.0, 1.0)),      # él: Entonces yo tampoco voy a estudiar
     (21.73, 23.60, "toma", "cuarto-amigo", 145.00, 1.0, (1.0, 1.09)),    # amigo: ¡Esa es!
     (23.60, 24.93, "negro", "1 semana después...", None, 1.0, None),
-    (24.93, 27.53, "toma", "pasillo", 55.60, 1.0, (1.0, 1.0)),     # él: no he estudiado
-    (27.53, 29.20, "toma", "pasillo-amigo", 153.50, 1.0, (1.0, 1.0)),    # amigo: Yo tampoco
+    (24.93, 27.53, "toma", "pasillo", 55.88, 1.0, (1.0, 1.0)),     # él: no he estudiado
+    (27.53, 29.20, "toma", "pasillo-amigo", 153.78, 1.0, (1.0, 1.0)),    # amigo: Yo tampoco
     (29.20, 31.67, "toma", "pasillo", 65.40, 1.0, (1.08, 1.0)),    # él: Vamos (campana)
-    (31.67, 33.23, "toma", "pasillo-amigo", 158.66, 1.0, (1.0, 1.08)),  # amigo: Si (v6: acaba antes de girarse a la cámara)
-    (33.23, 34.63, "negro", "Día de resultados", None, 1.0, None),
-    (34.63, 37.30, "toma", "aula-alumnos", 77.40, 1.0, (1.0, 1.0)),    # él: me voy a sacar un 0 tremendo
-    (37.30, 40.10, "toma", "aula-amigo", 168.50, 1.21, (1.0, 1.0)),  # amigo: Umm… si, yo igual
-    (40.10, 43.07, "toma", "aula-pizarra", 192.90, 1.3, (1.0, 1.0)),  # profesor: Vale clase, sentaros / Este es el tuyo
+    (31.67, 32.50, "toma", "pasillo-amigo", 159.37, 1.0, (1.0, 1.08)),  # amigo: Si (v6: acaba antes de girarse a la cámara)
+    (32.50, 33.90, "negro", "Día de resultados", None, 1.0, None),
+    (33.90, 37.30, "toma", "aula-alumnos", 77.65, 1.0, (1.0, 1.0)),    # él: me voy a sacar un 0 tremendo
+    (37.30, 40.10, "toma", "aula-amigo", 168.62, 1.21, (1.0, 1.0)),  # amigo: Umm… si, yo igual
+    (40.10, 43.07, "toma", "aula-pizarra", 192.98, 1.3, (1.0, 1.0)),  # profesor: Vale clase, sentaros / Este es el tuyo
     (43.07, 44.03, "toma", "aula-alumnos", 88.00, 1.0, (1.025, 1.0)),  # él recibe el examen
     (44.03, 45.07, "examen", None, None, 1.0, None),
-    (45.07, 46.50, "toma", "aula-alumnos", 90.60, 1.0, (1.0, 1.035)),  # él: Lo sabía
+    (45.07, 46.50, "toma", "aula-alumnos", 91.05, 1.0, (1.0, 1.035)),  # él: Lo sabía
     (46.50, 48.07, "toma", "aula-alumnos", 96.70, 1.25, (1.035, 1.07)),  # él: Bro ¿que has sacado?
-    (48.07, 50.60, "toma", "aula-amigo", 177.40, 1.19, (1.0, 1.0)),  # amigo: Umm… he sacado un 10
+    (48.07, 50.60, "toma", "aula-amigo", 177.65, 1.19, (1.0, 1.0)),  # amigo: Umm… he sacado un 10
     (50.60, 51.33, "toma", "aula-alumnos", 104.40, 1.0, (1.0, 1.0)),   # él lo mira
     (51.33, DUR, "cara", "aula-alumnos", 105.70, 1.0, (1.95, 1.33)),   # zoom de golpe: ya sorprendido
 ]
@@ -71,10 +73,10 @@ TEXTOS = [
     (5.00, 6.10, "“¿Qué pasa?”", "Amigo:"),
     (6.10, 7.88, "“Bro, me acabo de\\Nacordar...”", None),
     (7.88, 10.20, "“tenemos un examen\\Nla semana que viene”", None),
-    (10.30, 11.90, "“¿Y qué?”", None),
+    (10.20, 11.90, "“¿Y qué?”", None),
     (11.90, 12.51, "“Mmm”", None),
     (12.51, 14.40, "“¿No deberíamos\\Nempezar a estudiar?”", None),
-    (14.50, 16.67, "“Yo no voy a estudiar”", None),
+    (14.40, 16.67, "“Yo no voy a estudiar”", None),
     (16.67, 17.97, "“¿En serio?”", None),
     (17.97, 19.50, "“Si bro”", None),
     (19.50, 21.73, "“Entonces yo tampoco\\Nvoy a estudiar”", None),
@@ -82,12 +84,12 @@ TEXTOS = [
     (24.93, 27.53, "“Bro, no he estudiado\\Npara este examen”", None),
     (27.53, 29.20, "“Yo tampoco”", None),
     (29.50, 31.67, "“Vamos”", None),
-    (32.30, 33.23, "“Si”", None),
-    (34.63, 37.30, "“Bro, me voy a sacar\\Nun 0 tremendo”", None),
+    (31.67, 32.50, "“Si”", None),
+    (33.90, 37.30, "“Bro, me voy a sacar\\Nun 0 tremendo”", None),
     (37.30, 40.10, "“Umm... si, yo igual”", None),
     (40.10, 41.80, "“Vale clase, sentaros”", "Profesor:"),
     (41.80, 43.07, "“Este es el tuyo”", "Profesor:"),
-    (45.50, 46.50, "“Lo sabía”", None),
+    (45.07, 46.50, "“Lo sabía”", None),
     (46.50, 48.07, "“Bro ¿que has sacado?”", None),
     (48.07, 50.60, "“Umm... he sacado un 10”", None),
 ]
