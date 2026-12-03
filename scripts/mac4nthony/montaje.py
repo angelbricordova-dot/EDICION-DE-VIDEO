@@ -34,31 +34,31 @@ DUR = 53.4  # lo mismo que el reel de referencia
 # (desde, hasta en el video = cortes del reel, tipo, fondo/texto, segundo de su grabación, velocidad, zoom (ini, fin))
 PLANOS = [
     (0.00, 1.47, "toma", "cuarto", 8.55, 1.0, (1.0, 1.0)),         # él "peleando" de broma
-    (1.47, 2.80, "toma", "cuarto", 115.60, 1.0, (1.0, 1.0)),       # el amigo
+    (1.47, 2.80, "toma", "cuarto-amigo", 116.00, 1.0, (1.0, 1.0)),  # el amigo (v6: sin el arranque agachado de cuando empieza a grabar)
     (2.80, 4.70, "toma", "cuarto", 15.70, 1.0, (1.11, 1.0)),       # él deja de jugar y se queda raro, callado (toma 2)
-    (4.70, 6.10, "toma", "cuarto", 123.40, 1.0, (1.0, 1.0)),       # amigo: ¿Qué pasa?
-    (6.10, 10.20, "toma", "cuarto", 26.45, 1.27, (1.0, 1.08)),      # él (toma 3): cara de dolor "me acabo de acordar" / habla "tenemos un examen"
-    (10.20, 11.90, "toma", "cuarto", 128.15, 1.0, (1.0, 1.07)),    # amigo: ¿Y qué?
+    (4.70, 6.10, "toma", "cuarto-amigo", 123.40, 1.0, (1.0, 1.0)),       # amigo: ¿Qué pasa?
+    (6.10, 10.20, "toma", "cuarto", 26.45, 1.098, (1.0, 1.08)),  # v6: acaba en 30,95 (luego se acerca a la cámara)      # él (toma 3): cara de dolor "me acabo de acordar" / habla "tenemos un examen"
+    (10.20, 11.90, "toma", "cuarto-amigo", 128.15, 1.0, (1.0, 1.07)),    # amigo: ¿Y qué?
     (11.90, 14.40, "toma", "cuarto", 40.90, 1.15, (1.08, 1.0)),   # él (toma 5): Mmm (mano en la barbilla) / ¿No deberíamos…?
-    (14.40, 16.67, "toma", "cuarto", 133.20, 1.0, (1.0, 1.08)),    # amigo: Yo no voy a estudiar
+    (14.40, 16.67, "toma", "cuarto-amigo", 133.20, 1.0, (1.0, 1.08)),    # amigo: Yo no voy a estudiar
     (16.67, 17.97, "toma", "cuarto", 35.95, 1.0, (1.0, 1.0)),      # él (toma 4): ¿En serio? (ojos muy abiertos)
-    (17.97, 19.50, "toma", "cuarto", 139.10, 1.0, (1.0, 1.0)),     # amigo: Si bro
+    (17.97, 19.50, "toma", "cuarto-amigo", 139.10, 1.0, (1.0, 1.0)),     # amigo: Si bro
     (19.50, 21.73, "toma", "cuarto", 47.40, 1.0, (1.0, 1.0)),      # él: Entonces yo tampoco voy a estudiar
-    (21.73, 23.60, "toma", "cuarto", 145.00, 1.0, (1.0, 1.09)),    # amigo: ¡Esa es!
+    (21.73, 23.60, "toma", "cuarto-amigo", 145.00, 1.0, (1.0, 1.09)),    # amigo: ¡Esa es!
     (23.60, 24.93, "negro", "1 semana después...", None, 1.0, None),
     (24.93, 27.53, "toma", "pasillo", 55.60, 1.0, (1.0, 1.0)),     # él: no he estudiado
-    (27.53, 29.20, "toma", "pasillo", 153.50, 1.0, (1.0, 1.0)),    # amigo: Yo tampoco
+    (27.53, 29.20, "toma", "pasillo-amigo", 153.50, 1.0, (1.0, 1.0)),    # amigo: Yo tampoco
     (29.20, 31.67, "toma", "pasillo", 65.40, 1.0, (1.08, 1.0)),    # él: Vamos (campana)
-    (31.67, 33.23, "toma", "pasillo", 159.20, 1.0, (1.0, 1.08)),   # amigo: Si
+    (31.67, 33.23, "toma", "pasillo-amigo", 158.66, 1.0, (1.0, 1.08)),  # amigo: Si (v6: acaba antes de girarse a la cámara)
     (33.23, 34.63, "negro", "Día de resultados", None, 1.0, None),
     (34.63, 37.30, "toma", "aula-alumnos", 77.40, 1.0, (1.0, 1.0)),    # él: me voy a sacar un 0 tremendo
-    (37.30, 40.10, "toma", "aula-alumnos", 168.50, 1.21, (1.0, 1.0)),  # amigo: Umm… si, yo igual
+    (37.30, 40.10, "toma", "aula-amigo", 168.50, 1.21, (1.0, 1.0)),  # amigo: Umm… si, yo igual
     (40.10, 43.07, "toma", "aula-pizarra", 192.90, 1.3, (1.0, 1.0)),  # profesor: Vale clase, sentaros / Este es el tuyo
     (43.07, 44.03, "toma", "aula-alumnos", 88.00, 1.0, (1.025, 1.0)),  # él recibe el examen
     (44.03, 45.07, "examen", None, None, 1.0, None),
     (45.07, 46.50, "toma", "aula-alumnos", 90.60, 1.0, (1.0, 1.035)),  # él: Lo sabía
     (46.50, 48.07, "toma", "aula-alumnos", 96.70, 1.25, (1.035, 1.07)),  # él: Bro ¿que has sacado?
-    (48.07, 50.60, "toma", "aula-alumnos", 177.40, 1.19, (1.0, 1.0)),  # amigo: Umm… he sacado un 10
+    (48.07, 50.60, "toma", "aula-amigo", 177.40, 1.19, (1.0, 1.0)),  # amigo: Umm… he sacado un 10
     (50.60, 51.33, "toma", "aula-alumnos", 104.40, 1.0, (1.0, 1.0)),   # él lo mira
     (51.33, DUR, "cara", "aula-alumnos", 105.70, 1.0, (1.95, 1.33)),   # zoom de golpe: ya sorprendido
 ]
@@ -69,8 +69,8 @@ TEXTOS = [
     (0.00, 3.50, TITULO, None),
     (4.70, 5.00, "", "Amigo:"),
     (5.00, 6.10, "“¿Qué pasa?”", "Amigo:"),
-    (6.10, 7.64, "“Bro, me acabo de\\Nacordar...”", None),
-    (7.64, 10.20, "“tenemos un examen\\Nla semana que viene”", None),
+    (6.10, 7.88, "“Bro, me acabo de\\Nacordar...”", None),
+    (7.88, 10.20, "“tenemos un examen\\Nla semana que viene”", None),
     (10.30, 11.90, "“¿Y qué?”", None),
     (11.90, 12.51, "“Mmm”", None),
     (12.51, 14.40, "“¿No deberíamos\\Nempezar a estudiar?”", None),
@@ -82,7 +82,7 @@ TEXTOS = [
     (24.93, 27.53, "“Bro, no he estudiado\\Npara este examen”", None),
     (27.53, 29.20, "“Yo tampoco”", None),
     (29.50, 31.67, "“Vamos”", None),
-    (31.67, 33.23, "“Si”", None),
+    (32.30, 33.23, "“Si”", None),
     (34.63, 37.30, "“Bro, me voy a sacar\\Nun 0 tremendo”", None),
     (37.30, 40.10, "“Umm... si, yo igual”", None),
     (40.10, 41.80, "“Vale clase, sentaros”", "Profesor:"),
@@ -94,11 +94,17 @@ TEXTOS = [
 
 
 def fondo(nombre):
-    im = Image.open(P / "fondos" / f"{nombre}.jpg").convert("RGB")
+    ruta = P / "fondos" / f"{nombre}.jpg"
+    if not ruta.exists():  # v6: contraplano del amigo (Gemini) aún sin llegar → el mismo sitio en espejo (solo prueba)
+        base = nombre.replace("-amigo", "").replace("aula", "aula-alumnos") if nombre == "aula-amigo" else nombre.replace("-amigo", "")
+        print("  falta", ruta.name, "→ espejo de", base)
+        im = Image.open(P / "fondos" / f"{base}.jpg").convert("RGB").transpose(Image.FLIP_LEFT_RIGHT)
+    else:
+        im = Image.open(ruta).convert("RGB")
     esc = max(W / im.width, H / im.height)
     im = im.resize((round(im.width * esc), round(im.height * esc)), Image.LANCZOS)
     x, y = (im.width - W) // 2, (im.height - H) // 2
-    im = im.crop((x, y, x + W, y + H)).filter(ImageFilter.GaussianBlur(1.2))
+    im = im.crop((x, y, x + W, y + H)).filter(ImageFilter.GaussianBlur(3.0))  # v6: profundidad de campo de móvil
     return np.asarray(im).astype(np.float32) / 255
 
 
@@ -205,6 +211,8 @@ def main():
                             "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", str(tmp)],
                            stdin=subprocess.PIPE)
     tt, total = tiempos()
+    rng = np.random.default_rng(7)  # v6: grano fino común a todos los planos (une recorte y fondo)
+    grano = [rng.normal(0, 0.012, (H, W, 1)).astype(np.float32) for _ in range(6)]
     for (t0, n), (_, _, tipo, fnd, a, vel, zm) in zip(tt, PLANOS):
         if tipo == "negro":
             for _ in range(n):
@@ -233,7 +241,17 @@ def main():
                 if k < pre:
                     continue
                 al = pha[0, 0][..., None]
-                o = fgr[0].transpose(1, 2, 0) * al + bg * (1 - al)
+                fg = fgr[0].transpose(1, 2, 0)
+                if k == pre:  # v6: su luz (pared amarilla) llevada un poco hacia la del fondo
+                    m = al[..., 0] > 0.9
+                    gan = np.clip((bg.reshape(-1, 3).mean(0) / (fg[m].mean(0) + 1e-6)) ** 0.35, 0.85, 1.15) if m.any() else np.ones(3)
+                    gan = (gan / gan.mean()).astype(np.float32)  # solo el tono, no el brillo
+                fg = fg * gan
+                o = fg * al + bg * (1 - al)
+                # v6: "light wrap": el borde recoge la luz del fondo para que no parezca pegado
+                borde = al * (1 - np.asarray(Image.fromarray((al[..., 0] * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(6)), np.float32)[..., None] / 255)
+                o = o + (bg - o) * np.clip(borde * 1.6, 0, 0.55)
+                o = o + grano[k % len(grano)]
                 im = Image.fromarray((np.clip(o, 0, 1) * 255).astype(np.uint8))
                 u = (k - pre) / max(1, n - 1)
                 if tipo == "cara":  # zoom de golpe a la cara que se abre rápido y se asienta
