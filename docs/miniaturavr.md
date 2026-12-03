@@ -20,3 +20,11 @@ contraste alto, luz de impacto y chispas, brillo en el arma, viñeta suave, deta
   cielo más vivo, contraluz azul, luz en la cara, brillo de la pistola, nitidez, viñeta) + jpg 1920/1280.
   Primer intento demasiado fuerte (manos rojas, cara quemada): retoque suave, que siga pareciendo el juego.
 - Prompts de Gemini para una versión con IA en el chat del 3-dic.
+- Versión IA (3-dic, pedida por el estilo del cliente: 3D brillante, manos menos realistas): Gemini re-renderizó la
+  captura (`public/miniaturavr/bonelab-ia.jpg`) pero la sacó al exterior con cielo azul. Alejandro quiere que siga
+  dentro de la nave. `scripts/miniaturavr/bonelab_ia.py` cambia el cielo azul de Gemini por el de la captura
+  (nebulosa roja, estrellas, focos; saturación 1.5, contraste 1.25), repone el cartel "BONEL" y añade neblina rosada
+  en Trama. PSD de 8 capas (captura oculta de referencia) → `out/miniaturavr/enviar/miniatura-bonelab-ia*.{psd,jpg}`.
+  Prompt que funcionó en Gemini: "Edita la PRIMERA imagen, no cambies composición…"; nunca pedir "cielo azul".
+  Se perdió el letrero "06 MODS" de la pared izquierda (Gemini lo borró).
+
