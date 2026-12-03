@@ -10,3 +10,13 @@ contraste alto, luz de impacto y chispas, brillo en el arma, viñeta suave, deta
 - Prompts para regenerarla con IA (Gemini / Nano Banana) en el chat del 1-dic.
 - Final (1-dic): imagen de la IA (Gemini) como base a 1920×1080 + retoques suaves (`psd_ia.py` → `miniatura-vr-final.psd`, 8 capas, la captura original oculta como referencia).
 - 2-dic: el cliente pidió manos menos realistas → capa "Manos menos realistas" (polígono de cada mano, mediana + desenfoque suave, piel más uniforme, contorno fino) y sin nitidez de paso alto sobre las manos.
+
+## Miniatura 2 (3-dic): BONELAB con el compañero IA "Doppel"
+- Video: "¿Puedo pasarme la campaña de BONELAB con un compañero con IA malísimo?". Doppel = muñeco de pelo oscuro
+  hacia arriba, cara de nada, buzo gris con línea naranja punteada. Chiste central: se queda mirando la pared
+  mientras al jugador lo matan; le pega a su compañero; el jugador le agarra la cara; go-karts y lo atropella.
+- Captura: `public/miniaturavr/bonelab-captura.png` (Doppel de frente, mano en su pecho y pistola).
+- `scripts/miniaturavr/bonelab.py` → `out/miniaturavr/enviar/miniatura-bonelab.psd` (8 capas: captura, color,
+  cielo más vivo, contraluz azul, luz en la cara, brillo de la pistola, nitidez, viñeta) + jpg 1920/1280.
+  Primer intento demasiado fuerte (manos rojas, cara quemada): retoque suave, que siga pareciendo el juego.
+- Prompts de Gemini para una versión con IA en el chat del 3-dic.
