@@ -283,14 +283,17 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
     const SMAX = v.zoomMax ?? 1;
     s = Math.min(s, SMAX);
     const bruto = finEncimaBruto(v);
-    const limite = v.frenteY * SMAX - SEP; // lo más abajo que puede acabar lo de arriba
+    // 3-dic ("la foto es muy pequeña, hazla más grande sin tapar nada; si tapas, baja"): con la imagen flotando,
+    // `bajarVideo` baja su video esos px; lo que queda arriba se rellena con el mismo video desenfocado
+    const bv = v.sinBanda ? v.bajarVideo ?? 0 : 0;
+    const limite = v.frenteY * SMAX + bv - SEP; // lo más abajo que puede acabar lo de arriba
     k = Math.max(0.5, Math.min(1, (limite - bajar) / bruto));
     const fin = bajar + k * bruto;
     s = Math.min(SMAX, Math.max(s, (fin + SEP) / v.frenteY));
     const vh0 = 1920 * s;
     const yCara = 1080 - v.caraY * s; // su cara hacia el centro, como en la referencia
     const yMin = fin + SEP - v.frenteY * s; // la frente por debajo de lo de arriba
-    y = Math.min(0, Math.max(1920 - vh0, Math.max(yCara, yMin)));
+    y = bv > 0 ? bv : Math.min(0, Math.max(1920 - vh0, Math.max(yCara, yMin)));
     x = Math.min(0, Math.max(1080 - 1080 * s, 540 - (v.ojosX ?? v.caraX) * s));
   } else {
     const centro = Math.max(1080, finEncima(v) + 90 + 0.12 * v.caraAncho * s);
@@ -302,7 +305,7 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
   const vh = 1920 * s;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {v.desplazar && !v.coco && (y > 0 || s < 1) ? (
+      {(v.desplazar && !v.coco && (y > 0 || s < 1)) || (v.sinBanda && y > 0) ? (
         // la imagen no llega a los bordes: lo que queda arriba del video bajado se rellena con el mismo
         // video ampliado y desenfocado (no se ve una franja negra)
         <AbsoluteFill style={{ filter: "blur(28px) brightness(0.92)", transform: "scale(1.25)", transformOrigin: "50% 0%" }}>

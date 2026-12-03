@@ -20,8 +20,9 @@ P = RAIZ / "public/marryto"
 # par: (id del Short, recorte en la miniatura (x0,y0,x1,y1) o imagen propia, título bajo la imagen, tomas (inicio A, inicio B))
 PARES = {
     "1-2": ("E1QRTHOriJ8", ("dic-1-2-titulo.png",) * 2, "Yo al darme cuenta:", (4.5, 19.8)),
-    "3-4": ("Wwpvx3eFrdc", ("dic-3-4-alta.jpg",) * 2, "Toca 2 veces y cierra\nlos ojos al 80%", (0.8, 12.0)),
-    "5-6": ("wZ1w7VpsrQk", ("dic-5-6-alta.jpg",) * 2, "", (0.6, 13.6)),  # 6: empieza ya riéndose
+    "3-4": ("Wwpvx3eFrdc", ("dic-3-4-alta.jpg",) * 2, "Toca 2 veces y cierra\nlos ojos al 80%", (1.5, 12.0)),  # 3-dic: 3 empieza ya con la cara puesta
+    # 3-dic: la foto de la libreta venía cortada (NOTAR) → rehecha entera en HD (animales_dic.mjs) y con título
+    "5-6": ("wZ1w7VpsrQk", ("dic-5-6-hd.png",) * 2, "Dale 2 Toques\npara encontrarlos", (0.6, 13.6)),  # 6: empieza ya riéndose
     "7-8": ("Yiw9PyNHMkQ", (205, 130, 875, 659), "", (2.0, 14.3)),
     "9-10": ("WHch06HaomA", (298, 60, 782, 713), "", (2.0, 15.6)),  # 10: la 2.ª vez que apunta arriba
     "11-12": ("_7ZFRxmGKio", ("dic-11-12-alta.jpg",) * 2, "Toca 2 veces y comprueba\nsi es 1 imagen o 2", (2.6, 12.0)),
@@ -36,7 +37,7 @@ SEP_PELO = 130  # frenteY mide la frente; el pelo sube 100–150 px más
 # 2-dic (3.ª ronda): "la reacción está cortada al final": la reacción COMPLETA (de la hoja a 2 cuadros/s), en 5–7 s
 # con cámara rápida (máx. 1,6x); si no cabe ni así, se deja completa aunque pase de 7 s. video: (desde, hasta, velocidad)
 COMPLETA = {
-    "d4": (13.45, 21.7, 1.3),  # 7.ª ronda: empieza ya tocando la cámara
+    "d4": (13.45, 21.7, 1.38),  # 7.ª ronda: empieza ya tocando la cámara; 3-dic: 5,98 s para acabar en la pausa de AGUA
     "d7": (1.2, 11.6, 1.5), "d8": (13.9, 25.0, 1.6), "d10": (15.6, 23.6, 1.6), "d12": (12.4, 24.6, 1.6),
     "d15": (1.4, 11.2, 1.45), "d16": (14.0, 24.5, 1.6), "d17": (2.0, 10.2, 1.4), "d18": (16.8, 26.6, 1.6),
 }
@@ -46,7 +47,16 @@ COMPLETA = {
 CANCION = {
     "7-8": ("se-me-nota.mp3", 43.238), "11-12": ("grandpas-cell-phone.mp3", 16.859),
     "15-16": ("super-funk.mp3", 26.084), "17-18": ("agua-nivelada.mp3", 30.126),  # agua.mp3 suena 9 dB más bajo que el Short → copia nivelada
+    # 3-dic: el audio del Short 3-4 trae las voces y el "AAAAHHH" de los de las instrucciones → la canción limpia (AGUA,
+    # coincidencia 0,94); 5-6 y 13-14 también con la canción completa (Celular do vovô, 0,96) por si acaso
+    "3-4": ("agua-nivelada.mp3", 30.126), "5-6": ("grandpas-cell-phone.mp3", 16.859), "13-14": ("grandpas-cell-phone.mp3", 16.859),
 }
+# duración para acabar en una pausa de la canción completa (huecos.py): AGUA 36,12 s → 5,99; Celular do vovô 22,78 → 5,92
+DURA = {"3-4": 5.99, "5-6": 5.92, "13-14": 5.92}
+# 3-dic: "la foto es muy pequeña, hazla más grande sin tapar nada; si tapas, baja": ancho de la imagen y su video bajado
+# lo justo (bajarVideo) para que la frente quede a SEP_PELO del título; arriba, el mismo video desenfocado
+GRANDE = {"3-4": 800, "5-6": 1000, "11-12": 1000, "17-18": 900}
+TAM = {"11-12": 66}
 
 
 def dur(ruta):
@@ -69,7 +79,7 @@ def main():
     for par, (short, rec, titulo, inicios) in PARES.items():
         a, b = [int(x) for x in par.split("-")]
         cancion = P / f"audio/md{par}.mp3"
-        dc = round(dur(cancion) - 0.03, 2)
+        dc = DURA.get(par) or round(dur(cancion) - 0.03, 2)
         for k, (n, ini) in enumerate(((a, inicios[0]), (b, inicios[1]))):
             clave = f"d{n}"
             prox = P / f"proxies/v{clave}.mp4"
@@ -83,7 +93,7 @@ def main():
                 im.save(P / f"material/dic-{par}.jpg", quality=95)
                 img = f"marryto/material/dic-{par}.jpg"
             w, h = im.size
-            ancho = 1080 if par == "13-14" else (720 if h > w else 1000) if isinstance(rec[0], str) else min(1000, round(w * 1.25))
+            ancho = GRANDE[par] if par in GRANDE else 1080 if par == "13-14" else (720 if h > w else 1000) if isinstance(rec[0], str) else min(1000, round(w * 1.25))
             x0 = (1080 - ancho) // 2
             asp = round(h / w, 4)
             y_txt = 30 + round(ancho * asp) + 20
@@ -101,6 +111,11 @@ def main():
                 v.update(desplazar=False, sinBanda=True, separacion=SEP_PELO, zoomMax=1)  # (1-2: ver abajo)
                 v.pop("fondoArriba", None)
                 v.pop("bajarVideo", None)
+                if par in GRANDE and v.get("frenteY"):
+                    tam = TAM.get(par, 72)
+                    lineas = titulo.count("\n") + 1 if titulo else 0
+                    bruto = max(30 + ancho * asp, (y_txt + lineas * tam * 1.12 + 8) if titulo else 0)
+                    v["bajarVideo"] = max(0, round(bruto + SEP_PELO - v["frenteY"]))
             elif ancho < 1080:
                 v["fondoArriba"] = "#fff"
             if clave in COMPLETA:
@@ -115,7 +130,7 @@ def main():
             d[clave] = v
             print(clave, par, f"{ini}–{v['fin']} ({dc} s)", img.split("/")[-1], ancho, asp)
     for n in ("d11", "d12"):
-        d[n]["textoTam"] = 58  # título largo: más pequeño y él más abajo (pelo libre)
+        d[n]["textoTam"] = TAM["11-12"]  # 3-dic: "las letras e imagen un poco más grandes" (antes 58)
     for n in ("d1", "d2"):
         # "la imagen más grande": un poco de zoom anclado arriba (su cara baja) y menos margen con el pelo
         d[n].update(zoomMax=1.15, separacion=60)

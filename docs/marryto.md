@@ -5,6 +5,23 @@ Contrato firmado el 5-nov-2026 (renovación mensual): **10–15 videos al día**
 día de retraso; hora límite de entrega 5:00 a. m. (Venezuela).** Avisar cuando estén subidos.
 Confidencialidad 2 años; no editar para nichos que compitan con él.
 
+## ⚠️ LISTA DE CONTROL ANTES DE ENTREGAR (3-dic, advertencia de Fernando: "si siguen estos errores, el mes que viene no trabajamos")
+Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entrega:
+1. **Nombre del archivo: `N-diciembre.mp4`** (`1-diciembre`, `2-diciembre`… con el mes en curso), nada de `marryto-…-01`.
+2. **Audio:** nunca el audio del Short con voces, gritos o efectos de los de las instrucciones. Buscar la canción limpia
+   (`buscar_cancion.py` contra `audio/canciones/`) o pedirla. Transcribir el audio final con whisper: si sale una voz
+   que no es la letra de la canción, está mal.
+3. **Conteos: el título dice UNO MÁS de lo que hay.** "Encuentra las 4 diferencias" → la imagen tiene 3 (comprobar con el
+   diff píxel a píxel de A y B). "Yo veo 16" → hay 15. Desde el día 1.
+4. **La imagen nunca cortada** (aunque venga cortada en el ejemplo o en la foto que manda: rehacerla entera en HD) y
+   **grande** (≈ 800–1000 px de ancho); si tapa el pelo, se baja su video (`bajarVideo`), nunca se encoge la imagen.
+5. **Arranque:** ya actuando (ni la cara normal ni el cambio a la cara del video). Mirar a 5 cuadros/s el primer segundo.
+6. **Final:** antes de que deje de actuar o vaya a la cámara. Mirar el último segundo.
+7. Ojos y pelo libres en TODO el video; texto en zona segura; 5–7 s; música seguida acabando en una pausa.
+8. El título exacto que pida (mayúsculas incluidas) y que pida interacción ("Dale 2 toques…").
+9. **Hacerlo igual o MEJOR que el ejemplo**: si el ejemplo tiene un error (imagen cortada, pequeña), corregirlo.
+10. Exportación: 1080×1920, 60 fps, H.264 High CRF 18 (~14 Mb/s), AAC 192 kb/s (`render1080.sh`).
+
 ## Formato (su referencia `public/marryto/referencia/whatsapp.mp4`)
 - Franja blanca arriba con el título del Short original (la parte clave en rojo).
 - Debajo, la imagen del Short (acertijo, "encuentra las diferencias", etc.) a todo el ancho.
@@ -411,3 +428,19 @@ Confidencialidad 2 años; no editar para nichos que compitan con él.
   móvil (2,0 s).
 - 7.ª ronda (2-dic): 3-4 con su foto en alta flotando; 4 empieza ya tocando la cámara (13,45 s) y sigue la reacción
   completa hasta 21,7 s a 1,3x (6,35 s).
+
+## 8.ª ronda (3-dic) — audio de Fernando muy molesto ("9 de 18 mal")
+- Bien: 1, 2, 7, 8, 9, 10, 14 (rehecho igual, ver abajo), 15, 16.
+- 3: empieza en 1,5 s (antes se veía el cambio de cara normal a la cara del video). 3-4: el audio del Short traía las voces y
+  el "AAAAHHH" de los de las instrucciones → AGUA limpia (`agua-nivelada.mp3` desde 30,126 s, coincidencia 0,94), 5,99 s
+  (pausa 36,12 s); 4 a 1,38x. Foto a 800 px (`bajarVideo` automático).
+- 5-6: la libreta venía cortada (también en el Short) → rehecha en HD, ancha a dos columnas
+  (`scripts/marryto/animales_dic.mjs`, Patrick Hand, `material/dic-5-6-hd.png`) a 1000 px; título "Dale 2 Toques\npara
+  encontrarlos"; Celular do vovô completa (16,859 s), 5,92 s.
+- 11-12 imagen a 1000 px y título 66 px; 17-18 imagen a 900 px. `GRANDE` en `diciembre.py`: la imagen se queda grande y su
+  video baja lo justo (`bajarVideo` = fin del título + 130 − frente); lo de arriba se rellena con su video desenfocado
+  (`Reaccion.tsx`, rama sin banda).
+- 13 (y 14, mismo error): "Encuentra las 4 diferencias" tenía 4 → ahora 3 (`diferencias_dic.py`: sin la espiral rosa / sin el
+  arete dorado). Canción completa en 13-14.
+- Archivos renombrados `N-diciembre.mp4`; captura de la calidad de exportación `calidad-exportacion.png`.
+

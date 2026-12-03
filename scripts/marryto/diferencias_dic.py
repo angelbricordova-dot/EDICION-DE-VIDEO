@@ -1,6 +1,6 @@
 """Marryto diciembre 13–14: "Encuentra las 4 diferencias" con las imágenes de Gemini de Alejandro (Papá Noel / Grinch).
 
-Imagen B = la A con 4 cambios de color en zonas marcadas (máscara por color dentro de cada caja, bordes suaves).
+Imagen B = la A con 3 cambios (3-dic: el título dice 4 y SIEMPRE hay una menos) de color en zonas marcadas (máscara por color dentro de cada caja, bordes suaves).
 Escribe public/marryto/material/dic-santa-B.jpg y dic-grinch-B.jpg y la composición A|B (dif-santa.jpg, dif-grinch.jpg).
 
     python3 scripts/marryto/diferencias_dic.py
@@ -52,8 +52,7 @@ def santa():
     aplicar(a, (395, 1140, 540, 1264), amarillo, gris)                               # 1 hebilla dorada → plateada
     aplicar(a, (90, 10, 175, 100), amarillo, teñir((90, 170, 255)))                  # 2 estrella del árbol → azul
     aplicar(a, (95, 290, 255, 450), blanco, teñir((120, 225, 130)))                  # 3 pompón blanco → verde
-    aplicar(a, (635, 400, 700, 475), lambda r, h: (h[..., 1] > 80) & (h[..., 2] > 80) & (r[..., 1] > r[..., 0]),
-            teñir((255, 80, 200)))                                                     # 4 espiral verde → rosa
+    # (3-dic) la 4.ª (espiral verde → rosa) se quitó: el título dice 4 y tiene que haber 3 (regla de Fernando)
     return a
 
 
@@ -62,7 +61,7 @@ def grinch():
     aplicar(a, (350, 552, 404, 598), lambda r, h: (r[..., 1] > r[..., 0] * 1.1) & (h[..., 2] < 135) & (h[..., 1] > 120),
             teñir((235, 40, 40), 1.25))                                               # 1 nariz verde oscuro → roja
     aplicar(a, (660, 465, 810, 605), blanco, teñir((255, 215, 70)))                  # 2 pompón blanco → amarillo
-    aplicar(a, (603, 580, 640, 630), lambda r, h: (h[..., 1] < 70) & (h[..., 2] > 90), teñir((255, 200, 70)))  # 3 arete plata → oro
+    # (3-dic) el arete plata → oro se quitó: "Encuentra las 4 diferencias" y hay 3 (regla de Fernando)
     # 4 el papel rojo del regalo de la derecha → azul
     aplicar(a, (700, 615, 848, 790), lambda r, h: ((h[..., 0] < 12) | (h[..., 0] > 240)) & (h[..., 1] > 110) & (h[..., 2] > 60),
             teñir((40, 90, 230), 1.1))
