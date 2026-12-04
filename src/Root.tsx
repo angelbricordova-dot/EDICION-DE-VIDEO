@@ -7,6 +7,7 @@ import { ComposicionesGlowup } from "./glowup/Composiciones";
 import { ComposicionesInmobiliaria } from "./inmobiliaria/Composiciones";
 import { ComposicionesKatia } from "./katia/Composiciones";
 import { ComposicionesMarryto } from "./marryto/Composiciones";
+import { ComposicionesIsma } from "./isma/Composiciones";
 import { ComposicionesIvm } from "./ivm/Composiciones";
 import { ComposicionesPaul } from "./paul/Composiciones";
 import { ComposicionesPollichris } from "./pollichris/Composiciones";
@@ -21,6 +22,7 @@ import { ComposicionesTucacas } from "./tucacas/Composiciones";
 // sale en su propia carpeta de Remotion Studio. Un cliente nuevo: carpeta nueva + una línea aquí.
 export const RemotionRoot: React.FC = () => (
   <>
+    <ComposicionesIsma />
     <ComposicionesAngelica />
     <ComposicionesPollichris />
     <ComposicionesMarryto />

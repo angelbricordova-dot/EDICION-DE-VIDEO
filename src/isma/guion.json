@@ -1,0 +1,507 @@
+{
+ "duracion": 21.8,
+ "escenas": [
+  {
+   "tipo": "cara",
+   "ini": 0.0,
+   "fin": 1.54,
+   "zoom": [
+    1.14,
+    1.04
+   ]
+  },
+  {
+   "tipo": "cara",
+   "ini": 1.54,
+   "fin": 3.02,
+   "zoom": [
+    1.26,
+    1.18
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "ini": 3.02,
+   "fin": 5.1,
+   "img": "benito-gorra.jpg",
+   "ancho": 1000
+  },
+  {
+   "tipo": "rock",
+   "ini": 5.1,
+   "fin": 6.92,
+   "img": "concierto-soda.jpg",
+   "the": 5.86,
+   "rock": 6.3
+  },
+  {
+   "tipo": "cara",
+   "ini": 6.92,
+   "fin": 8.04,
+   "zoom": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "tipo": "tarjeta",
+   "ini": 8.04,
+   "fin": 10.8,
+   "img": "img3.jpg",
+   "ancho": 880
+  },
+  {
+   "tipo": "cara",
+   "ini": 10.8,
+   "fin": 12.14,
+   "zoom": [
+    1.2,
+    1.12
+   ]
+  },
+  {
+   "tipo": "cubrir",
+   "ini": 12.14,
+   "fin": 15.0,
+   "img": "img2.jpg",
+   "zoom": [
+    1.0,
+    1.22
+   ],
+   "origen": "52% 50%"
+  },
+  {
+   "tipo": "tarjeta",
+   "ini": 15.0,
+   "fin": 16.38,
+   "img": "gorra-cerca.jpg",
+   "ancho": 790
+  },
+  {
+   "tipo": "historias",
+   "ini": 16.38,
+   "fin": 18.7,
+   "tarjetas": [
+    [
+     "historia-soda.jpg",
+     16.38
+    ],
+    [
+     "historia-pixies.jpg",
+     16.9
+    ],
+    [
+     "historia-witt.jpg",
+     17.55
+    ]
+   ]
+  },
+  {
+   "tipo": "cara",
+   "ini": 18.7,
+   "fin": 21.8,
+   "zoom": [
+    1.04,
+    1.14
+   ]
+  }
+ ],
+ "palabras": [
+  {
+   "p": "NO",
+   "ini": 0.08,
+   "fin": 0.58,
+   "color": "#fff"
+  },
+  {
+   "p": "SE",
+   "ini": 0.58,
+   "fin": 0.72,
+   "color": "#fff"
+  },
+  {
+   "p": "LOS",
+   "ini": 0.72,
+   "fin": 0.86,
+   "color": "#fff"
+  },
+  {
+   "p": "QUERÍA",
+   "ini": 0.86,
+   "fin": 1.12,
+   "color": "#fff"
+  },
+  {
+   "p": "DECIR",
+   "ini": 1.12,
+   "fin": 1.54,
+   "color": "#fff"
+  },
+  {
+   "p": "NI",
+   "ini": 1.54,
+   "fin": 1.8,
+   "color": "#fff"
+  },
+  {
+   "p": "SE",
+   "ini": 1.8,
+   "fin": 1.92,
+   "color": "#fff"
+  },
+  {
+   "p": "LOS",
+   "ini": 1.92,
+   "fin": 2.08,
+   "color": "#fff"
+  },
+  {
+   "p": "QUERÍA",
+   "ini": 2.08,
+   "fin": 2.32,
+   "color": "#fff"
+  },
+  {
+   "p": "ADELANTAR",
+   "ini": 2.32,
+   "fin": 2.92,
+   "color": "#fff"
+  },
+  {
+   "p": "PERO",
+   "ini": 3.02,
+   "fin": 3.46,
+   "color": "#fff"
+  },
+  {
+   "p": "EL",
+   "ini": 3.46,
+   "fin": 3.84,
+   "color": "#fff"
+  },
+  {
+   "p": "PRÓXIMO",
+   "ini": 3.84,
+   "fin": 4.16,
+   "color": "#fff"
+  },
+  {
+   "p": "ÁLBUM",
+   "ini": 4.16,
+   "fin": 4.48,
+   "color": "#FFD21F"
+  },
+  {
+   "p": "DE",
+   "ini": 4.48,
+   "fin": 4.64,
+   "color": "#fff"
+  },
+  {
+   "p": "BAD BUNNY",
+   "ini": 4.64,
+   "fin": 5.1,
+   "color": "#FF2E3B"
+  },
+  {
+   "p": "ES",
+   "ini": 5.1,
+   "fin": 5.86,
+   "color": "#fff"
+  },
+  {
+   "p": "Y",
+   "ini": 6.96,
+   "fin": 7.48,
+   "color": "#fff"
+  },
+  {
+   "p": "AQUÍ",
+   "ini": 7.48,
+   "fin": 7.7,
+   "color": "#fff"
+  },
+  {
+   "p": "ESTÁN",
+   "ini": 7.7,
+   "fin": 7.86,
+   "color": "#fff"
+  },
+  {
+   "p": "LAS",
+   "ini": 7.86,
+   "fin": 8.04,
+   "color": "#fff"
+  },
+  {
+   "p": "PRUEBAS",
+   "ini": 8.04,
+   "fin": 8.34,
+   "color": "#FFD21F"
+  },
+  {
+   "p": "SUFICIENTES",
+   "ini": 8.34,
+   "fin": 9.0,
+   "color": "#fff"
+  },
+  {
+   "p": "COMO",
+   "ini": 9.0,
+   "fin": 9.38,
+   "color": "#fff"
+  },
+  {
+   "p": "PARA",
+   "ini": 9.38,
+   "fin": 9.64,
+   "color": "#fff"
+  },
+  {
+   "p": "EMPEZAR",
+   "ini": 9.64,
+   "fin": 9.94,
+   "color": "#fff"
+  },
+  {
+   "p": "ESTA",
+   "ini": 9.94,
+   "fin": 10.22,
+   "color": "#fff"
+  },
+  {
+   "p": "TEORÍA",
+   "ini": 10.22,
+   "fin": 10.6,
+   "color": "#FFD21F"
+  },
+  {
+   "p": "Y",
+   "ini": 11.0,
+   "fin": 11.38,
+   "color": "#fff"
+  },
+  {
+   "p": "NO",
+   "ini": 11.38,
+   "fin": 11.48,
+   "color": "#fff"
+  },
+  {
+   "p": "ES",
+   "ini": 11.48,
+   "fin": 11.54,
+   "color": "#fff"
+  },
+  {
+   "p": "CASUALIDAD",
+   "ini": 11.54,
+   "fin": 11.98,
+   "color": "#fff"
+  },
+  {
+   "p": "QUE",
+   "ini": 11.98,
+   "fin": 12.14,
+   "color": "#fff"
+  },
+  {
+   "p": "BENITO",
+   "ini": 12.14,
+   "fin": 12.5,
+   "color": "#FF2E3B"
+  },
+  {
+   "p": "DESPUÉS",
+   "ini": 12.5,
+   "fin": 12.72,
+   "color": "#fff"
+  },
+  {
+   "p": "DE",
+   "ini": 12.72,
+   "fin": 12.94,
+   "color": "#fff"
+  },
+  {
+   "p": "TANTO",
+   "ini": 12.94,
+   "fin": 13.16,
+   "color": "#fff"
+  },
+  {
+   "p": "TIEMPO",
+   "ini": 13.16,
+   "fin": 13.52,
+   "color": "#fff"
+  },
+  {
+   "p": "SE",
+   "ini": 13.52,
+   "fin": 13.72,
+   "color": "#fff"
+  },
+  {
+   "p": "DEJE",
+   "ini": 13.72,
+   "fin": 13.88,
+   "color": "#fff"
+  },
+  {
+   "p": "VER",
+   "ini": 13.88,
+   "fin": 14.04,
+   "color": "#fff"
+  },
+  {
+   "p": "CON",
+   "ini": 14.04,
+   "fin": 14.22,
+   "color": "#fff"
+  },
+  {
+   "p": "ESTE",
+   "ini": 14.22,
+   "fin": 14.38,
+   "color": "#fff"
+  },
+  {
+   "p": "NUEVO",
+   "ini": 14.38,
+   "fin": 14.64,
+   "color": "#fff"
+  },
+  {
+   "p": "LOOK",
+   "ini": 14.64,
+   "fin": 14.98,
+   "color": "#FFD21F"
+  },
+  {
+   "p": "Y",
+   "ini": 14.98,
+   "fin": 15.4,
+   "color": "#fff"
+  },
+  {
+   "p": "CON",
+   "ini": 15.4,
+   "fin": 15.58,
+   "color": "#fff"
+  },
+  {
+   "p": "ESTA",
+   "ini": 15.58,
+   "fin": 15.78,
+   "color": "#fff"
+  },
+  {
+   "p": "GORRA",
+   "ini": 15.78,
+   "fin": 16.2,
+   "color": "#FFD21F"
+  },
+  {
+   "p": "CON",
+   "ini": 16.38,
+   "fin": 16.64,
+   "color": "#fff"
+  },
+  {
+   "p": "ESTA",
+   "ini": 16.64,
+   "fin": 16.84,
+   "color": "#fff"
+  },
+  {
+   "p": "HISTORIA",
+   "ini": 16.84,
+   "fin": 17.14,
+   "color": "#FFD21F"
+  },
+  {
+   "p": "DETRÁS",
+   "ini": 17.14,
+   "fin": 17.6,
+   "color": "#fff"
+  },
+  {
+   "p": "COMO",
+   "ini": 17.6,
+   "fin": 17.86,
+   "color": "#fff"
+  },
+  {
+   "p": "CONTEXTO",
+   "ini": 17.86,
+   "fin": 18.32,
+   "color": "#FFD21F"
+  },
+  {
+   "p": "ASÍ",
+   "ini": 18.86,
+   "fin": 19.24,
+   "color": "#fff"
+  },
+  {
+   "p": "QUE",
+   "ini": 19.24,
+   "fin": 19.4,
+   "color": "#fff"
+  },
+  {
+   "p": "DIME",
+   "ini": 19.4,
+   "fin": 19.6,
+   "color": "#fff"
+  },
+  {
+   "p": "QUÉ",
+   "ini": 19.84,
+   "fin": 19.94,
+   "color": "#fff"
+  },
+  {
+   "p": "ESPERAS",
+   "ini": 19.94,
+   "fin": 20.24,
+   "color": "#fff"
+  },
+  {
+   "p": "DE",
+   "ini": 20.24,
+   "fin": 20.32,
+   "color": "#fff"
+  },
+  {
+   "p": "ESTE",
+   "ini": 20.32,
+   "fin": 20.42,
+   "color": "#fff"
+  },
+  {
+   "p": "NUEVO",
+   "ini": 20.42,
+   "fin": 20.62,
+   "color": "#fff"
+  },
+  {
+   "p": "PROYECTO",
+   "ini": 20.62,
+   "fin": 21.02,
+   "color": "#FFD21F"
+  },
+  {
+   "p": "DE",
+   "ini": 21.02,
+   "fin": 21.16,
+   "color": "#fff"
+  },
+  {
+   "p": "BENITO",
+   "ini": 21.16,
+   "fin": 21.5,
+   "color": "#FF2E3B"
+  }
+ ]
+}
