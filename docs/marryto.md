@@ -17,10 +17,15 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
    **grande** (≈ 800–1000 px de ancho); si tapa el pelo, se baja su video (`bajarVideo`), nunca se encoge la imagen.
 5. **Arranque:** ya actuando (ni la cara normal ni el cambio a la cara del video). Mirar a 5 cuadros/s el primer segundo.
 6. **Final:** antes de que deje de actuar o vaya a la cámara. Mirar el último segundo.
-7. Ojos y pelo libres en TODO el video; texto en zona segura; 5–7 s; música seguida acabando en una pausa.
+7. Ojos y pelo libres en TODO el video; **todo dentro de la ZONA SEGURA nueva (punto 11)**; 5–7 s; música seguida acabando en una pausa.
 8. El título exacto que pida (mayúsculas incluidas) y que pida interacción ("Dale 2 toques…").
 9. **Hacerlo igual o MEJOR que el ejemplo**: si el ejemplo tiene un error (imagen cortada, pequeña), corregirlo.
 10. Exportación: 1080×1920, 60 fps, H.264 High CRF 18 (~14 Mb/s), AAC 192 kb/s (`render1080.sh`).
+11. **ZONA SEGURA (audio de Fernando, 5-dic, "con decírtelo ahora es suficiente, para que no haya correcciones futuras"):**
+    al subirlo, YouTube/TikTok/IG recortan y tapan los bordes. Plantilla `public/marryto/referencia/zona-segura.png`
+    (lo blanco es lo seguro): **x 48–1034, y 244–1428; de y 778 hacia abajo solo hasta x 882** (botones de la derecha).
+    Imagen, título, pastillas y textos SIEMPRE dentro, con margen generoso ("la línea mucho más gruesa arriba y a los
+    lados"). Desde el video 19 de diciembre. Comprobar superponiendo la plantilla en un cuadro de cada video.
 
 ## Formato (su referencia `public/marryto/referencia/whatsapp.mp4`)
 - Franja blanca arriba con el título del Short original (la parte clave en rojo).
