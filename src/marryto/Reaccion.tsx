@@ -58,6 +58,10 @@ export type Video = {
   etiqueta?: string; etiquetaY?: number; lista?: [string[], string[]]; listaY?: number; listaTam?: number; listaMargen?: number; // distancia de la lista a los bordes (zona segura de las redes)
   // pastillas amarillas a los dos lados (p. ej. "Dale like sin utilizar: Pies, Codo…"), en zigzag
   pastillas?: [string[], string[]]; pastillasY?: number; pastillasPaso?: number; pastillasMargen?: number;
+  // 6-dic, zona segura (referencia/zona-segura.png): de y 778 para abajo la derecha la tapan los botones → margen
+  // derecho propio para pastillas y títulos ([izquierda, derecha] en px)
+  pastillasMargenDer?: number; textoMargen?: [number, number]; pastillasTam?: number;
+  fichas?: { texto: string; y: number; izq?: number; der?: number }[]; // pastillas sueltas (28-29), cada una donde cabe en la zona segura sin taparle la cara
 };
 export const VIDEOS = videos as unknown as Record<string, Video>;
 
@@ -378,12 +382,12 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
                   position: "absolute",
                   top: (v.pastillasY ?? 480) + k * (v.pastillasPaso ?? 170) + (i === 1 ? (v.pastillasPaso ?? 170) * 0.35 : 0),
                   left: i === 0 ? (v.pastillasMargen ?? 140) + (k % 2) * 30 : undefined,
-                  right: i === 1 ? (v.pastillasMargen ?? 140) + ((k + 1) % 2) * 30 : undefined,
+                  right: i === 1 ? (v.pastillasMargenDer ?? v.pastillasMargen ?? 140) + ((k + 1) % 2) * 30 : undefined,
                   background: v.pastillasFondo ?? "#FCE7A2",
                   color: v.pastillasColor ?? "#B9771A",
                   fontFamily: FUENTE,
                   fontWeight: 700,
-                  fontSize: 56,
+                  fontSize: v.pastillasTam ?? 56,
                   padding: "8px 26px",
                   borderRadius: 16,
                   boxShadow: "0 4px 10px rgba(0,0,0,0.18)",
@@ -394,9 +398,14 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
             )),
           )
         : null}
+      {(v.fichas ?? []).map((f, i) => (
+        <div key={`f${i}`} style={{ position: "absolute", top: f.y, left: f.izq, right: f.der, background: v.pastillasFondo ?? "#E0262E", color: v.pastillasColor ?? "#fff", fontFamily: FUENTE, fontWeight: 800, fontSize: v.pastillasTam ?? 56, lineHeight: 1.2, padding: "8px 26px 10px", borderRadius: 18, boxShadow: "0 6px 14px rgba(0,0,0,0.35)" }}>
+          {f.texto}
+        </div>
+      ))}
       {v.sinTexto ? null : (
         v.coco ? (
-          <div style={{ position: "absolute", left: 40, right: 40, top: v.textoY ?? 560, textAlign: "center", whiteSpace: "pre-line", ...estiloCoco(v.textoTam ?? 64, v.textoColor ?? "#fff") }}>{rico(tituloAhora, v.textoTam ?? 64)}</div>
+          <div style={{ position: "absolute", left: v.textoMargen?.[0] ?? 40, right: v.textoMargen?.[1] ?? 40, top: v.textoY ?? 560, textAlign: "center", whiteSpace: "pre-line", ...estiloCoco(v.textoTam ?? 64, v.textoColor ?? "#fff") }}>{rico(tituloAhora, v.textoTam ?? 64)}</div>
         ) : (
         <div style={{ position: "absolute", left: 40, right: 40, top: v.textoY ?? 560, textAlign: "center", fontFamily: FUENTE, fontWeight: 700, fontSize: v.textoTam ?? 64, lineHeight: 1.12, color: v.textoColor ?? "#fff", WebkitTextStroke: "7px #000", paintOrder: "stroke fill", textWrap: "balance", whiteSpace: "pre-line" }}>{conAcento(tituloAhora)}</div>
         )

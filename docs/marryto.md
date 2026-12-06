@@ -449,3 +449,22 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   arete dorado). Canción completa en 13-14.
 - Archivos renombrados `N-diciembre.mp4`; captura de la calidad de exportación `calidad-exportacion.png`.
 
+
+## Diciembre 19–31 (6-dic) — primera tanda con la ZONA SEGURA nueva
+- Drive (misma carpeta de diciembre): Video 19, 20-21, 22-23, 24-25, 26-27, 28-29, 30-31 (hay más hasta el 50). Cada bruto
+  trae 2 tomas: camiseta del **Milan** y camiseta **amarilla** "emestudios". Proxies `vd<par>.mp4` (60 fps).
+- **Transcribir SIEMPRE el bruto antes de pedir nada**: en 30-31 Marryto dice cómo quiere las imágenes de las diferencias
+  (toma Milan: "como si fuera un duende de Navidad con regalos"; toma amarilla: "en una playa con sol tomando algo"). La
+  primera vez pedí a Alejandro otras (estadio/mercadillo) por no haberlo transcrito: hubo que repetirlas.
+- Ejemplos (Shorts que mandó Alejandro en .rar, `shorts/dic/ej<par>.mp4`): 19 "El que puede leerlo" (cartel leet + Gamer /
+  No Gamer) · 20-21 "Cuál es el mejor?" (uniformes, "Toca doble en el mejor") · 22-23 "Sabes qué pone?" (VIDEO de las chicas
+  de rosa arriba, "cierra los ojos al 80%") · 24-25 "Quién es?" (árbol de futbolistas, "Toca 2 veces en el más listo") ·
+  26-27 "Que has visto?" (ardilla/caballo, "Toca 2 veces y gira el móvil") · 28-29 "Con qué le diste?" (pastillas "Dale like a
+  este vídeo sin usar:", **del color de su camiseta**: amarilla/negro, roja/blanco) · 30-31 "Sabes cuáles son?" (3 diferencias).
+- Música (`buscar_cancion.py`): 22–29 AGUA limpia desde 30,126 s; 30-31 Celular do vovô desde 16,859 s; 19 y 20-21 la del
+  Short 19 ("Llegó Kevin White…", 7,83 s; 20-21 acaba en su pausa de 6,85 s).
+- `scripts/marryto/material_dic19.py` (recortes sin el texto del Short, video 22-23 en ida y vuelta, `m19-comp.mp4`),
+  `scripts/marryto/diciembre19.py` (config: imagen desde y 260; si baja de y 778, 684 px de ancho centrada; título en la caja
+  198–882; su video bajado para dejar libre el pelo), `scripts/marryto/render_dic.sh` (→ `enviar/diciembre/N-diciembre.mp4`).
+  `fichas` en `Reaccion.tsx`: pastillas sueltas colocadas a mano en la zona segura (a la derecha solo por encima de 778 o
+  por debajo de la barbilla). Comprobado con la plantilla encima de un cuadro de cada video.

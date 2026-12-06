@@ -1,0 +1,121 @@
+"""Marryto diciembre 19–31 (6-dic): config en videos.json (claves d19…d31) y proxies por video.
+
+Reglas que se aplican (docs/marryto.md, lista de control):
+- ZONA SEGURA nueva (audio de Fernando, 5-dic; public/marryto/referencia/zona-segura.png): todo entre x 48–1034 e
+  y 244–1428, y de y 778 hacia abajo solo hasta x 882. Por eso la imagen empieza en y 260 y, si baja de 778,
+  no pasa de 684 px de ancho centrada (198–882); el título centrado en esa misma caja.
+- Reacción completa con cámara rápida (≤ 1,6x) y el video acaba en una pausa de la canción.
+- Música = la del Short: 22–29 AGUA limpia desde 30,126 s; 30–31 Celular do vovô desde 16,859 s; 19–21 la del
+  Short 19 ("Llegó Kevin White…"), que es la del 20-21 pero más larga.
+- 19 (Gamer / No Gamer) es una composición de video (material_dic19.py → m19-comp.mp4) con las etiquetas encima.
+
+    python3 scripts/marryto/diciembre19.py
+"""
+import json
+import os
+from pathlib import Path
+
+from PIL import Image
+
+RAIZ = Path(__file__).resolve().parents[2]
+P = RAIZ / "public/marryto"
+ARRIBA, LIMITE_Y, ANCHO_ABAJO = 260, 778, 684  # zona segura
+SEP_PELO = 130
+TAM = 64
+AGUA = ("marryto/audio/canciones/agua-nivelada.mp3", 30.126)
+VOVO = ("marryto/audio/canciones/grandpas-cell-phone.mp3", 16.859)
+KEVIN = ("marryto/audio/md19.mp3", 0.0)
+# clave: (par, imagen, título, (desde, hasta) del bruto, duración = pausa de la canción, canción)
+VIDEOS = {
+    "d20": ("20-21", "uniformes-alta.jpg", "Toca doble en\nel mejor", (1.5, 12.4), 6.85, KEVIN),
+    "d21": ("20-21", "uniformes-alta.jpg", "Toca doble en\nel mejor", (14.0, 24.4), 6.85, KEVIN),
+    "d22": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos\nal 80%", (3.5, 12.6), 5.99, AGUA),
+    "d23": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos\nal 80%", (16.0, 26.0), 7.31, AGUA),
+    "d24": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (1.0, 12.6), 7.31, AGUA),
+    "d25": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (13.0, 24.5), 7.31, AGUA),
+    "d26": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (2.5, 14.2), 7.31, AGUA),
+    "d27": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (19.0, 30.6), 7.31, AGUA),
+    "d30": ("30-31", "dif-duende.jpg", "Encuentra las\n3 diferencias", (14.5, 25.0), 7.03, VOVO),
+    "d31": ("30-31", "dif-playa.jpg", "Encuentra las\n3 diferencias", (38.5, 46.6), 7.03, VOVO),
+}
+SHORT = {"19": "g7qiBD_AeLg", "20-21": "zwbJX78eHpk", "22-23": "T4kOGRNheys", "24-25": "JGxWlSuSC1k", "26-27": "O_UPB4IIowY",
+         "28-29": "y3qSBbqqluI", "30-31": "ktB4uUw49J4"}
+# 28-29: pastillas del color de su camiseta (Doc: "pon los colores dependiendo el color de la camiseta")
+PASTILLAS = {"d28": ((1.5, 10.0), "#FFD21F", "#111"), "d29": ((12.0, 20.6), "#D7191F", "#fff")}
+
+
+# como el Short (Mano/Pie arriba … Frente), cada una en la zona segura y sin taparle la cara (frente ≈ 820–835,
+# cara de x ≈ 360 a 720, barbilla ≈ 1250): a la derecha solo por encima de y 778 o por debajo de la barbilla
+FICHAS = [{"texto": "Mano", "y": 470, "izq": 80}, {"texto": "Pie", "y": 470, "der": 80}, {"texto": "Codo", "y": 700, "izq": 110},
+          {"texto": "Nariz", "y": 650, "der": 110}, {"texto": "Rodilla", "y": 940, "izq": 80}, {"texto": "Frente", "y": 1180, "izq": 110},
+          {"texto": "Barbilla", "y": 1320, "der": 220}]
+
+
+def enlazar(clave, par):
+    prox = P / f"proxies/v{clave}.mp4"
+    if not prox.exists():
+        os.link(P / f"proxies/vd{par}.mp4", prox)
+
+
+def aspecto(nombre):
+    if nombre.endswith(".mp4"):
+        return 710 / 1080  # dic-22-23.mp4 es 1080×710
+    im = Image.open(P / "material" / nombre)
+    return im.height / im.width
+
+
+def base(par, desde, hasta, dur, cancion, titulo):
+    return {"estilo": "superpuesto", "short": SHORT[par], "rojo": "", "recorte": [0, 0, 1080, 1920], "bajar": 0, "desplazar": False,
+            "separacion": SEP_PELO, "inicio": desde, "fin": hasta, "duracion": dur, "velocidad": round((hasta - desde) / dur, 3),
+            "titulo": titulo, "sinTexto": not titulo, "audio": cancion[0], "audioDesde": cancion[1], "audioBucle": False,
+            "coco": True, "caraX": 540, "caraY": 900, "caraAncho": 300, "textoTam": TAM, "zoomMax": 1}
+
+
+def main():
+    ruta = RAIZ / "src/marryto/videos.json"
+    d = json.loads(ruta.read_text())
+    previos = {k: d.get(k, {}) for k in list(VIDEOS) + list(PASTILLAS) + ["d19"]}
+    for clave, (par, img, titulo, (desde, hasta), dur, cancion) in VIDEOS.items():
+        if not (P / "material" / img).exists():
+            print(clave, "falta", img)
+            continue
+        enlazar(clave, par)
+        asp = aspecto(img)
+        # lo más grande que quepa: entera por encima de y 778 (hasta 986 de ancho) o, si baja de 778, 684 de ancho
+        ancho = min(986, round((LIMITE_Y - ARRIBA) / asp))
+        if ancho < ANCHO_ABAJO:
+            ancho = ANCHO_ABAJO
+        alto = round(ancho * asp)
+        v = base(par, desde, hasta, dur, cancion, titulo)
+        texto_y = ARRIBA + alto + 16
+        lineas = titulo.count("\n") + 1
+        fin = texto_y + lineas * TAM * 1.18 + 8
+        v.update({"imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, ARRIBA, ancho], "imgAspecto": round(asp, 4),
+                  "textoY": texto_y, "textoMargen": [198, 198], "sinBanda": True})
+        frente = previos[clave].get("frenteY")
+        if frente:
+            v.update(frenteY=frente, ojosY=previos[clave]["ojosY"], ojosX=previos[clave]["ojosX"])
+            v["bajarVideo"] = max(0, round(fin + SEP_PELO - frente))
+        d[clave] = v
+        print(clave, par, f"{desde}–{hasta} a {v['velocidad']}x = {dur} s", img, ancho, "fin texto", round(fin), "bajar", v.get("bajarVideo"))
+    for clave, ((desde, hasta), fondo, color) in PASTILLAS.items():
+        enlazar(clave, "28-29")
+        v = base("28-29", desde, hasta, 7.31, AGUA, "Dale like a este\nvídeo sin usar:")
+        v.update({"sinImagen": True, "textoY": 262, "textoMargen": [80, 80], "pastillasFondo": fondo, "pastillasColor": color, "fichas": FICHAS})
+        for k in ("frenteY", "ojosY", "ojosX"):
+            if k in previos[clave]:
+                v[k] = previos[clave][k]
+        d[clave] = v
+        print(clave, f"{desde}–{hasta} a {v['velocidad']}x")
+    # 19: Gamer (Milan, se ríe) | No Gamer (amarilla, frustrado) debajo del cartel, como el Short; 7,83 s = el Short entero
+    enlazar("d19", "19")
+    d["d19"] = {"estilo": "superpuesto", "short": SHORT["19"], "rojo": "", "recorte": [0, 0, 1080, 1920], "bajar": 0, "desplazar": False,
+                "separacion": 40, "caraX": 540, "caraY": 900, "caraAncho": 300, "sinTexto": True, "sinImagen": True, "coco": True,
+                "inicio": 0.6, "fin": 8.43, "duracion": 7.83, "titulo": "",
+                "outro": {"desde": 0, "dur": 7.83, "video": "marryto/material/m19-comp.mp4", "audioTodo": "marryto/audio/md19.mp3",
+                          "letras": [{"t": 0, "y": 742, "x": 270, "texto": "Gamer", "tam": 62}, {"t": 0, "y": 742, "x": 810, "texto": "No Gamer", "tam": 62}]}}
+    ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
