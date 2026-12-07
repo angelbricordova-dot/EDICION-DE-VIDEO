@@ -2,8 +2,8 @@
 
 Reglas que se aplican (docs/marryto.md, lista de control):
 - ZONA SEGURA nueva (audio de Fernando, 5-dic; public/marryto/referencia/zona-segura.png): todo entre x 48–1034 e
-  y 244–1428, y de y 778 hacia abajo solo hasta x 882. Por eso la imagen empieza en y 260 y, si baja de 778,
-  no pasa de 684 px de ancho centrada (198–882); el título centrado en esa misma caja.
+  y 244–1428, y de y 778 hacia abajo solo hasta x 882. La imagen empieza en y 244–260 y acaba hacia y 780–840.
+- 8-dic: el encaje se copia del Short original (ENCAJE): sin relleno desenfocado y, salvo 20-21, sin fondo blanco.
 - Reacción completa con cámara rápida (≤ 1,6x) y el video acaba en una pausa de la canción.
 - Música = la del Short: 22–29 AGUA limpia desde 30,126 s; 30–31 Celular do vovô desde 16,859 s; 19–21 la del
   Short 19 ("Llegó Kevin White…"), que es la del 20-21 pero más larga.
@@ -27,19 +27,27 @@ VOVO = ("marryto/audio/canciones/grandpas-cell-phone.mp3", 16.859)
 KEVIN = ("marryto/audio/md19.mp3", 0.0)
 # clave: (par, imagen, título, (desde, hasta) del bruto, duración = pausa de la canción, canción)
 VIDEOS = {
-    "d20": ("20-21", "uniformes-alta.jpg", "Toca doble en\nel mejor", (1.5, 12.4), 6.85, KEVIN),
-    "d21": ("20-21", "uniformes-alta.jpg", "Toca doble en\nel mejor", (14.0, 24.4), 6.85, KEVIN),
-    "d22": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos\nal 80%", (3.5, 12.6), 5.99, AGUA),
-    "d23": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos\nal 80%", (16.0, 26.0), 7.31, AGUA),
+    "d20": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (1.5, 11.7), 6.85, KEVIN),
+    "d21": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (14.0, 22.9), 6.85, KEVIN),
+    "d22": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (3.5, 12.6), 5.99, AGUA),
+    "d23": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (16.0, 26.0), 7.31, AGUA),
     "d24": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (1.0, 12.3), 7.31, AGUA),  # 12,5: ya sale la toma del Milan
     "d25": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (13.0, 24.5), 7.31, AGUA),
     "d26": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (2.5, 14.2), 7.31, AGUA),
     "d27": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (19.0, 30.6), 7.31, AGUA),
-    "d30": ("30-31", "dif-duende.jpg", "Encuentra las\n3 diferencias", (14.5, 25.0), 7.03, VOVO),
-    "d31": ("30-31", "dif-playa.jpg", "Encuentra las\n3 diferencias", (38.5, 46.6), 7.03, VOVO),
+    "d30": ("30-31", "dif-duende.png", "Encuentra las\n3 diferencias", (14.5, 25.0), 7.03, VOVO),
+    "d31": ("30-31", "dif-playa.png", "Encuentra las\n3 diferencias", (38.5, 46.6), 7.03, VOVO),
 }
 SHORT = {"19": "g7qiBD_AeLg", "20-21": "zwbJX78eHpk", "22-23": "T4kOGRNheys", "24-25": "JGxWlSuSC1k", "26-27": "O_UPB4IIowY",
          "28-29": "y3qSBbqqluI", "30-31": "ktB4uUw49J4"}
+# 8-dic (Alejandro: "encájalo como el video original"): cuánto mide la imagen en cada par, copiado del Short
+#   "ancha": como el Short 20-21, la foto casi a todo el ancho con su borde blanco y su video debajo (sin hueco)
+#   ancho en px: como 22-27, su video a pantalla completa SIN moverlo y la imagen flotando encima, sin fondo; el
+#   texto pisa el borde de abajo de la imagen (como en el Short) y nunca le llega a los ojos
+ENCAJE = {"20-21": "ancha", "22-23": (790, 260), "24-25": (740, 260), "26-27": (720, 260), "30-31": (986, 244)}  # (ancho, arriba)
+ARRIBA_ANCHA, ANCHO_ANCHA, SEP_ANCHA = 244, 986, 70  # 8-dic: "la imagen se sigue viendo chiquita" → todo el ancho seguro (48–1034)
+SOBRE_TEXTO = 40  # el texto acaba 40 px por debajo de la imagen (en el Short 20-50 px)
+TAM_PAR = {"22-23": 56}  # "cierra los ojos al 80%" en una línea sin entrar en los botones de la derecha
 # 28-29: pastillas del color de su camiseta (Doc: "pon los colores dependiendo el color de la camiseta")
 PASTILLAS = {"d28": ((1.5, 10.0), "#FFD21F", "#111"), "d29": ((12.0, 20.6), "#D7191F", "#fff")}
 
@@ -53,6 +61,9 @@ FICHAS = [{"texto": "Mano", "y": 470, "izq": 80}, {"texto": "Pie", "y": 470, "de
 
 def enlazar(clave, par):
     prox = P / f"proxies/v{clave}.mp4"
+    if not (P / f"proxies/vd{par}.mp4").exists():
+        print(clave, "falta el bruto", par)
+        return False
     if not prox.exists():
         os.link(P / f"proxies/vd{par}.mp4", prox)
 
@@ -79,27 +90,33 @@ def main():
         if not (P / "material" / img).exists():
             print(clave, "falta", img)
             continue
-        enlazar(clave, par)
+        if enlazar(clave, par) is False:
+            continue
         asp = aspecto(img)
-        # lo más grande que quepa: entera por encima de y 778 (hasta 986 de ancho) o, si baja de 778, 684 de ancho
-        ancho = min(986, round((LIMITE_Y - ARRIBA) / asp))
-        if ancho < ANCHO_ABAJO:
-            ancho = ANCHO_ABAJO
-        alto = round(ancho * asp)
         v = base(par, desde, hasta, dur, cancion, titulo)
-        texto_y = ARRIBA + alto + 16
+        tam = TAM_PAR.get(par, TAM)
         lineas = titulo.count("\n") + 1
-        fin = texto_y + lineas * TAM * 1.18 + 8
-        v.update({"imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, ARRIBA, ancho], "imgAspecto": round(asp, 4),
-                  "textoY": texto_y, "textoMargen": [198, 198],
-                  # 7-dic (Alejandro): nada de video bajado con desenfoque arriba: la imagen rodeada de BLANCO arriba y a
-                  # los lados (banda blanca de y 0 al final de la imagen); su video sigue debajo, con el pelo libre
-                  "desplazar": True, "fondoArriba": "#fff"})
+        alto_texto = lineas * tam * 1.18
+        if ENCAJE[par] == "ancha":
+            ancho, arriba = ANCHO_ANCHA, ARRIBA_ANCHA
+            alto = round(ancho * asp)
+            texto_y = arriba + alto + 12
+            # banda blanca (el borde blanco de la foto, como en el Short) y su video justo debajo de la foto
+            v.update({"desplazar": True, "fondoArriba": "#fff", "separacion": SEP_ANCHA})
+        else:
+            ancho, arriba = ENCAJE[par]
+            alto = round(ancho * asp)
+            texto_y = round(arriba + alto + SOBRE_TEXTO - alto_texto)
+            v.update({"videoFijo": True, "sinBanda": True})
+        v.update({"imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, arriba, ancho], "imgAspecto": round(asp, 4),
+                  "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
+        fin = texto_y + alto_texto
         frente = previos[clave].get("frenteY")
         if frente:
             v.update(frenteY=frente, ojosY=previos[clave]["ojosY"], ojosX=previos[clave]["ojosX"])
         d[clave] = v
-        print(clave, par, f"{desde}–{hasta} a {v['velocidad']}x = {dur} s", img, ancho, "fin texto", round(fin), "bajar", v.get("bajarVideo"))
+        print(clave, par, f"{desde}–{hasta} a {v['velocidad']}x = {dur} s", img, ancho, "imagen", arriba, "→", arriba + alto, "texto", texto_y, "→", round(fin),
+              "ojos", v.get("ojosY"))
     for clave, ((desde, hasta), fondo, color) in PASTILLAS.items():
         enlazar(clave, "28-29")
         v = base("28-29", desde, hasta, 7.31, AGUA, "Dale like a este\nvídeo sin usar:")
@@ -115,7 +132,7 @@ def main():
                 "separacion": 40, "caraX": 540, "caraY": 900, "caraAncho": 300, "sinTexto": True, "sinImagen": True, "coco": True,
                 "inicio": 0.6, "fin": 8.43, "duracion": 7.83, "titulo": "",
                 "outro": {"desde": 0, "dur": 7.83, "video": "marryto/material/m19-comp.mp4", "audioTodo": "marryto/audio/md19.mp3",
-                          "letras": [{"t": 0, "y": 1012, "x": 270, "texto": "Gamer", "tam": 58}, {"t": 0, "y": 1012, "x": 711, "texto": "No Gamer", "tam": 58}]}}
+                          "letras": [{"t": 0, "y": 1058, "x": 270, "texto": "Gamer", "tam": 62}, {"t": 0, "y": 1058, "x": 705, "texto": "No Gamer", "tam": 62}]}}
     ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))
 
 

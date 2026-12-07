@@ -62,6 +62,9 @@ export type Video = {
   // derecho propio para pastillas y títulos ([izquierda, derecha] en px)
   pastillasMargenDer?: number; textoMargen?: [number, number]; pastillasTam?: number;
   fichas?: { texto: string; y: number; izq?: number; der?: number }[]; // pastillas sueltas (28-29), cada una donde cabe en la zona segura sin taparle la cara
+  // 8-dic ("encájalo como el video original, sin ese fondo blanco"): su video a pantalla completa, quieto (sin bajarlo,
+  // sin zoom, sin relleno) y la imagen flotando encima a su tamaño, con el texto sobre el borde de abajo de la imagen
+  videoFijo?: boolean;
 };
 export const VIDEOS = videos as unknown as Record<string, Video>;
 
@@ -269,7 +272,11 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
   let x: number;
   let y: number;
   const bajar = v.bajar ?? 0;
-  if (v.desplazar && v.frenteY) {
+  if (v.videoFijo) {
+    s = 1;
+    x = 0;
+    y = 0;
+  } else if (v.desplazar && v.frenteY) {
     s = v.escalaVideo ?? 1; // < 1 aleja el video (cuando en el bruto está muy pegado a la cámara)
     const ancho = v.caja?.[2] ?? 1080;
     const finImg = (v.caja?.[1] ?? 0) + ancho * (v.imgAspecto ?? 0);

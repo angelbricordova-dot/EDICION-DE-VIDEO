@@ -9924,11 +9924,11 @@
   ],
   "bajar": 0,
   "desplazar": true,
-  "separacion": 130,
+  "separacion": 70,
   "inicio": 1.5,
-  "fin": 12.4,
+  "fin": 11.7,
   "duracion": 6.85,
-  "velocidad": 1.591,
+  "velocidad": 1.489,
   "titulo": "Toca doble en\nel mejor",
   "sinTexto": false,
   "audio": "marryto/audio/md19.mp3",
@@ -9940,19 +9940,19 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "imagen": "marryto/material/uniformes-alta.jpg",
-  "caja": [
-   138,
-   260,
-   803
-  ],
-  "imgAspecto": 0.6455,
-  "textoY": 794,
-  "textoMargen": [
-   198,
-   198
-  ],
   "fondoArriba": "#fff",
+  "imagen": "marryto/material/dic-20-21.jpg",
+  "caja": [
+   47,
+   244,
+   986
+  ],
+  "imgAspecto": 0.6451,
+  "textoY": 892,
+  "textoMargen": [
+   60,
+   60
+  ],
   "frenteY": 814,
   "ojosY": 916,
   "ojosX": 534
@@ -9969,11 +9969,11 @@
   ],
   "bajar": 0,
   "desplazar": true,
-  "separacion": 130,
+  "separacion": 70,
   "inicio": 14.0,
-  "fin": 24.4,
+  "fin": 22.9,
   "duracion": 6.85,
-  "velocidad": 1.518,
+  "velocidad": 1.299,
   "titulo": "Toca doble en\nel mejor",
   "sinTexto": false,
   "audio": "marryto/audio/md19.mp3",
@@ -9985,19 +9985,19 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "imagen": "marryto/material/uniformes-alta.jpg",
-  "caja": [
-   138,
-   260,
-   803
-  ],
-  "imgAspecto": 0.6455,
-  "textoY": 794,
-  "textoMargen": [
-   198,
-   198
-  ],
   "fondoArriba": "#fff",
+  "imagen": "marryto/material/dic-20-21.jpg",
+  "caja": [
+   47,
+   244,
+   986
+  ],
+  "imgAspecto": 0.6451,
+  "textoY": 892,
+  "textoMargen": [
+   60,
+   60
+  ],
   "frenteY": 859,
   "ojosY": 947,
   "ojosX": 538
@@ -10103,7 +10103,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
+  "desplazar": false,
   "separacion": 130,
   "inicio": 1.0,
   "fin": 12.3,
@@ -10120,19 +10120,20 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
+  "videoFijo": true,
+  "sinBanda": true,
   "imagen": "marryto/material/dic-24-25.jpg",
   "caja": [
-   179,
+   170,
    260,
-   722
+   740
   ],
-  "imgAspecto": 0.717,
-  "textoY": 794,
+  "imgAspecto": 0.718,
+  "textoY": 680,
   "textoMargen": [
-   198,
-   198
+   60,
+   60
   ],
-  "fondoArriba": "#fff",
   "frenteY": 813,
   "ojosY": 888,
   "ojosX": 476
@@ -10148,7 +10149,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
+  "desplazar": false,
   "separacion": 130,
   "inicio": 13.0,
   "fin": 24.5,
@@ -10165,19 +10166,20 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
+  "videoFijo": true,
+  "sinBanda": true,
   "imagen": "marryto/material/dic-24-25.jpg",
   "caja": [
-   179,
+   170,
    260,
-   722
+   740
   ],
-  "imgAspecto": 0.717,
-  "textoY": 794,
+  "imgAspecto": 0.718,
+  "textoY": 680,
   "textoMargen": [
-   198,
-   198
+   60,
+   60
   ],
-  "fondoArriba": "#fff",
   "frenteY": 831,
   "ojosY": 919,
   "ojosX": 476
@@ -10193,7 +10195,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
+  "desplazar": false,
   "separacion": 130,
   "inicio": 2.5,
   "fin": 14.2,
@@ -10210,19 +10212,20 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
+  "videoFijo": true,
+  "sinBanda": true,
   "imagen": "marryto/material/dic-26-27.jpg",
   "caja": [
-   198,
+   180,
    260,
-   684
+   720
   ],
   "imgAspecto": 0.8,
-  "textoY": 823,
+  "textoY": 725,
   "textoMargen": [
-   198,
-   198
+   60,
+   60
   ],
-  "fondoArriba": "#fff",
   "frenteY": 843,
   "ojosY": 914,
   "ojosX": 509
@@ -10238,7 +10241,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
+  "desplazar": false,
   "separacion": 130,
   "inicio": 19.0,
   "fin": 30.6,
@@ -10255,19 +10258,20 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
+  "videoFijo": true,
+  "sinBanda": true,
   "imagen": "marryto/material/dic-26-27.jpg",
   "caja": [
-   198,
+   180,
    260,
-   684
+   720
   ],
   "imgAspecto": 0.8,
-  "textoY": 823,
+  "textoY": 725,
   "textoMargen": [
-   198,
-   198
+   60,
+   60
   ],
-  "fondoArriba": "#fff",
   "frenteY": 828,
   "ojosY": 911,
   "ojosX": 540
@@ -10457,19 +10461,111 @@
    "letras": [
     {
      "t": 0,
-     "y": 1012,
+     "y": 1058,
      "x": 270,
      "texto": "Gamer",
-     "tam": 58
+     "tam": 62
     },
     {
      "t": 0,
-     "y": 1012,
-     "x": 711,
+     "y": 1058,
+     "x": 705,
      "texto": "No Gamer",
-     "tam": 58
+     "tam": 62
     }
    ]
   }
+ },
+ "d30": {
+  "estilo": "superpuesto",
+  "short": "ktB4uUw49J4",
+  "rojo": "",
+  "recorte": [
+   0,
+   0,
+   1080,
+   1920
+  ],
+  "bajar": 0,
+  "desplazar": false,
+  "separacion": 130,
+  "inicio": 14.5,
+  "fin": 25.0,
+  "duracion": 7.03,
+  "velocidad": 1.494,
+  "titulo": "Encuentra las\n3 diferencias",
+  "sinTexto": false,
+  "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
+  "audioDesde": 16.859,
+  "audioBucle": false,
+  "coco": true,
+  "caraX": 540,
+  "caraY": 900,
+  "caraAncho": 300,
+  "textoTam": 64,
+  "zoomMax": 1,
+  "videoFijo": true,
+  "sinBanda": true,
+  "imagen": "marryto/material/dif-duende.png",
+  "caja": [
+   47,
+   244,
+   986
+  ],
+  "imgAspecto": 0.6116,
+  "textoY": 736,
+  "textoMargen": [
+   60,
+   60
+  ],
+  "frenteY": 826,
+  "ojosY": 929,
+  "ojosX": 485
+ },
+ "d31": {
+  "estilo": "superpuesto",
+  "short": "ktB4uUw49J4",
+  "rojo": "",
+  "recorte": [
+   0,
+   0,
+   1080,
+   1920
+  ],
+  "bajar": 0,
+  "desplazar": false,
+  "separacion": 130,
+  "inicio": 38.5,
+  "fin": 46.6,
+  "duracion": 7.03,
+  "velocidad": 1.152,
+  "titulo": "Encuentra las\n3 diferencias",
+  "sinTexto": false,
+  "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
+  "audioDesde": 16.859,
+  "audioBucle": false,
+  "coco": true,
+  "caraX": 540,
+  "caraY": 900,
+  "caraAncho": 300,
+  "textoTam": 64,
+  "zoomMax": 1,
+  "videoFijo": true,
+  "sinBanda": true,
+  "imagen": "marryto/material/dif-playa.png",
+  "caja": [
+   47,
+   244,
+   986
+  ],
+  "imgAspecto": 0.6116,
+  "textoY": 736,
+  "textoMargen": [
+   60,
+   60
+  ],
+  "frenteY": 868,
+  "ojosY": 994,
+  "ojosX": 466
  }
 }

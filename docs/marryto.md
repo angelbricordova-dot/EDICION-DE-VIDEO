@@ -476,3 +476,22 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
     (etiquetas a y 1012, "No Gamer" centrada en x 711 para no entrar en la columna de los botones).
   - Música: los 4 Shorts de ejemplo 22-23 … 28-29 llevan el MISMO trozo de AGUA ("Porque cuando me han…", comprobado con
     whisper y correlación 0,95): por eso suena igual. Avisarlo siempre que pase, para que no parezca un descuido.
+- **Correcciones 8-dic (Alejandro): "encájalo como el video original"** (medido en cada miniatura del Short):
+  - 22–27 y 30-31: su video a pantalla completa **quieto** (`videoFijo`: sin bajarlo, sin zoom, sin desenfoque y **sin fondo
+    blanco**) y la imagen flotando encima como en el Short (22-23 790 px, 24-25 740, 26-27 720, 30-31 A|B de 986 px desde y 244);
+    el texto pisa el borde de abajo de la imagen (acaba 40 px por debajo) y queda por encima de los ojos. Tabla `ENCAJE` en
+    `diciembre19.py`. 22-23 en 2 líneas como el Short ("Toca 2 veces y / cierra los ojos al 80%", 56 px).
+  - 20-21: como su Short, la foto de los uniformes a **todo el ancho seguro** (986 px, y 244) con su borde blanco y su video
+    justo debajo; "demasiado blanco / chiquita" con 863 px. Recorte de la miniatura (`dic-20-21.jpg`; la foto en alta se perdió).
+    **Acaban antes de que se acerque a la cámara a apagarla**: 20 hasta 11,7 s, 21 hasta 22,9 s.
+  - 19: **fondo gris (56, 54, 55) del Short**, el cartel con su trozo de puerta (692 px desde y 250) encajado en el gris, raya
+    oscura debajo, mitades desde y 1000 y etiquetas a y 1058 (62 px).
+  - 30-31: imágenes de Gemini de Alejandro (duende con regalos / playa con coco) en `material/orig/dif-*-gemini2.jpg`;
+    `scripts/marryto/diferencias_dic30.py` hace B con **2 cambios** (el título dice 3): duende = cascabel dorado → plateado y cinta
+    amarilla del regalo de la derecha → morada; playa = letras "emestudios" rojas → azules y pajita blanca → rosa (la pajita con
+    máscara dibujada a mano: por color se manchaba la espuma del mar). A | B en PNG transparente, sin fondo, como el Short.
+  - `src/marryto/entrada.tsx`: entrada solo de Marryto para renderizar (si falta una fuente de otro cliente no se cae).
+- **8-dic: se reinició el servidor y se perdió `public/marryto`** (no va en git). Se recupera solo: brutos y Docs de Drive,
+  miniaturas de YouTube, fuente Cocogoose (dafont, Pro Regular trial), Montserrat (@fontsource), zona segura e imágenes del chat
+  (se pueden sacar del historial de la conversación, .jsonl). **No** se recupera: canciones que mandó él (agua.mp3,
+  grandpas-cell-phone.mp3…) ni los Shorts del .rar (YouTube bloquea la descarga) → pedírselos otra vez.
