@@ -91,11 +91,13 @@ def main():
         lineas = titulo.count("\n") + 1
         fin = texto_y + lineas * TAM * 1.18 + 8
         v.update({"imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, ARRIBA, ancho], "imgAspecto": round(asp, 4),
-                  "textoY": texto_y, "textoMargen": [198, 198], "sinBanda": True})
+                  "textoY": texto_y, "textoMargen": [198, 198],
+                  # 7-dic (Alejandro): nada de video bajado con desenfoque arriba: la imagen rodeada de BLANCO arriba y a
+                  # los lados (banda blanca de y 0 al final de la imagen); su video sigue debajo, con el pelo libre
+                  "desplazar": True, "fondoArriba": "#fff"})
         frente = previos[clave].get("frenteY")
         if frente:
             v.update(frenteY=frente, ojosY=previos[clave]["ojosY"], ojosX=previos[clave]["ojosX"])
-            v["bajarVideo"] = max(0, round(fin + SEP_PELO - frente))
         d[clave] = v
         print(clave, par, f"{desde}–{hasta} a {v['velocidad']}x = {dur} s", img, ancho, "fin texto", round(fin), "bajar", v.get("bajarVideo"))
     for clave, ((desde, hasta), fondo, color) in PASTILLAS.items():
@@ -113,7 +115,7 @@ def main():
                 "separacion": 40, "caraX": 540, "caraY": 900, "caraAncho": 300, "sinTexto": True, "sinImagen": True, "coco": True,
                 "inicio": 0.6, "fin": 8.43, "duracion": 7.83, "titulo": "",
                 "outro": {"desde": 0, "dur": 7.83, "video": "marryto/material/m19-comp.mp4", "audioTodo": "marryto/audio/md19.mp3",
-                          "letras": [{"t": 0, "y": 742, "x": 270, "texto": "Gamer", "tam": 62}, {"t": 0, "y": 742, "x": 810, "texto": "No Gamer", "tam": 62}]}}
+                          "letras": [{"t": 0, "y": 1012, "x": 270, "texto": "Gamer", "tam": 58}, {"t": 0, "y": 1012, "x": 711, "texto": "No Gamer", "tam": 58}]}}
     ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))
 
 

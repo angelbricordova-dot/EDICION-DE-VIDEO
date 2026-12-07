@@ -9923,7 +9923,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
+  "desplazar": true,
   "separacion": 130,
   "inicio": 1.5,
   "fin": 12.4,
@@ -9952,11 +9952,10 @@
    198,
    198
   ],
-  "sinBanda": true,
+  "fondoArriba": "#fff",
   "frenteY": 814,
   "ojosY": 916,
-  "ojosX": 534,
-  "bajarVideo": 269
+  "ojosX": 534
  },
  "d21": {
   "estilo": "superpuesto",
@@ -9969,7 +9968,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
+  "desplazar": true,
   "separacion": 130,
   "inicio": 14.0,
   "fin": 24.4,
@@ -9998,11 +9997,10 @@
    198,
    198
   ],
-  "sinBanda": true,
+  "fondoArriba": "#fff",
   "frenteY": 859,
   "ojosY": 947,
-  "ojosX": 538,
-  "bajarVideo": 224
+  "ojosX": 538
  },
  "d22": {
   "estilo": "superpuesto",
@@ -10015,7 +10013,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
+  "desplazar": true,
   "separacion": 130,
   "inicio": 3.5,
   "fin": 12.6,
@@ -10044,11 +10042,10 @@
    198,
    198
   ],
-  "sinBanda": true,
+  "fondoArriba": "#fff",
   "frenteY": 836,
   "ojosY": 954,
-  "ojosX": 495,
-  "bajarVideo": 323
+  "ojosX": 495
  },
  "d23": {
   "estilo": "superpuesto",
@@ -10061,7 +10058,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
+  "desplazar": true,
   "separacion": 130,
   "inicio": 16.0,
   "fin": 26.0,
@@ -10090,11 +10087,10 @@
    198,
    198
   ],
-  "sinBanda": true,
+  "fondoArriba": "#fff",
   "frenteY": 875,
   "ojosY": 989,
-  "ojosX": 511,
-  "bajarVideo": 284
+  "ojosX": 511
  },
  "d24": {
   "estilo": "superpuesto",
@@ -10107,7 +10103,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
+  "desplazar": true,
   "separacion": 130,
   "inicio": 1.0,
   "fin": 12.3,
@@ -10136,11 +10132,10 @@
    198,
    198
   ],
-  "sinBanda": true,
+  "fondoArriba": "#fff",
   "frenteY": 813,
   "ojosY": 888,
-  "ojosX": 476,
-  "bajarVideo": 270
+  "ojosX": 476
  },
  "d25": {
   "estilo": "superpuesto",
@@ -10153,7 +10148,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
+  "desplazar": true,
   "separacion": 130,
   "inicio": 13.0,
   "fin": 24.5,
@@ -10182,11 +10177,10 @@
    198,
    198
   ],
-  "sinBanda": true,
+  "fondoArriba": "#fff",
   "frenteY": 831,
   "ojosY": 919,
-  "ojosX": 476,
-  "bajarVideo": 252
+  "ojosX": 476
  },
  "d26": {
   "estilo": "superpuesto",
@@ -10199,7 +10193,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
+  "desplazar": true,
   "separacion": 130,
   "inicio": 2.5,
   "fin": 14.2,
@@ -10228,11 +10222,10 @@
    198,
    198
   ],
-  "sinBanda": true,
+  "fondoArriba": "#fff",
   "frenteY": 843,
   "ojosY": 914,
-  "ojosX": 509,
-  "bajarVideo": 269
+  "ojosX": 509
  },
  "d27": {
   "estilo": "superpuesto",
@@ -10245,7 +10238,7 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
+  "desplazar": true,
   "separacion": 130,
   "inicio": 19.0,
   "fin": 30.6,
@@ -10274,11 +10267,10 @@
    198,
    198
   ],
-  "sinBanda": true,
+  "fondoArriba": "#fff",
   "frenteY": 828,
   "ojosY": 911,
-  "ojosX": 540,
-  "bajarVideo": 284
+  "ojosX": 540
  },
  "d28": {
   "estilo": "superpuesto",
@@ -10465,17 +10457,17 @@
    "letras": [
     {
      "t": 0,
-     "y": 742,
+     "y": 1012,
      "x": 270,
      "texto": "Gamer",
-     "tam": 62
+     "tam": 58
     },
     {
      "t": 0,
-     "y": 742,
-     "x": 810,
+     "y": 1012,
+     "x": 711,
      "texto": "No Gamer",
-     "tam": 62
+     "tam": 58
     }
    ]
   }

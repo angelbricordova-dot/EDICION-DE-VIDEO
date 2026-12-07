@@ -468,3 +468,11 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   198–882; su video bajado para dejar libre el pelo), `scripts/marryto/render_dic.sh` (→ `enviar/diciembre/N-diciembre.mp4`).
   `fichas` en `Reaccion.tsx`: pastillas sueltas colocadas a mano en la zona segura (a la derecha solo por encima de 778 o
   por debajo de la barbilla). Comprobado con la plantilla encima de un cuadro de cada video.
+- **Correcciones 7-dic (Alejandro, "todos los videos están mal en una cosa"):**
+  - **Nunca más el relleno desenfocado arriba** (su video bajado con blur encima): la imagen va rodeada de **fondo blanco**
+    arriba y a los lados (banda blanca de y 0 al final de la imagen, `desplazar: true` + `fondoArriba: "#fff"`); su video
+    sigue debajo con el pelo libre. `sinBanda` con blur queda prohibido.
+  - 19: el cartel era "enano" → 684 px (lo máximo en la zona segura), sobre blanco; mitades Gamer / No Gamer debajo
+    (etiquetas a y 1012, "No Gamer" centrada en x 711 para no entrar en la columna de los botones).
+  - Música: los 4 Shorts de ejemplo 22-23 … 28-29 llevan el MISMO trozo de AGUA ("Porque cuando me han…", comprobado con
+    whisper y correlación 0,95): por eso suena igual. Avisarlo siempre que pase, para que no parezca un descuido.

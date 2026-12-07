@@ -45,25 +45,25 @@ def main():
 
 
 def composicion_19():
-    """Arriba el cartel sobre su propia foto desenfocada; abajo Gamer (Milan, se ríe) | No Gamer (amarilla,
-    frustrado), 7,83 s. Zona segura: cartel de y 250 a 715; las etiquetas (Remotion) a y≈742, por encima de 778,
-    porque "No Gamer" queda a la derecha (de 778 para abajo la derecha la tapan los botones)."""
+    """Arriba el cartel GRANDE sobre blanco (7-dic: "no veo sentido de que hayas hecho tan enana la foto"); abajo
+    Gamer (Milan, se ríe) | No Gamer (amarilla, frustrado), 7,83 s. Zona segura: cartel de 684 px centrado (198–882)
+    desde y 250; las etiquetas (Remotion) sobre lo alto de cada mitad, "No Gamer" dentro de x 882."""
     prox = P / "proxies/vd19.mp4"
     cartel = Image.open(M / "dic-19-cartel.jpg")
-    alto = 465
-    ancho = round(cartel.width * alto / cartel.height)
-    fondo = cartel.resize((1080, round(cartel.height * 1080 / cartel.width))).crop((0, 100, 1080, 885))
-    fondo = fondo.filter(ImageFilter.GaussianBlur(40)).point(lambda c: int(c * 0.45))
+    ancho = 684
+    alto = round(cartel.height * ancho / cartel.width)
+    fondo = Image.new("RGB", (1080, 250 + alto + 14), "white")
     fondo.paste(cartel.resize((ancho, alto), Image.LANCZOS), ((1080 - ancho) // 2, 250))
     fondo.save(M / "dic-19-arriba.png")
+    resto = 1920 - fondo.height
     d = 7.83
-    # su video al 72 % (en el bruto está muy cerca) y recortado a cada mitad (540 × 1135), la cara centrada
+    # su video al 72 % (en el bruto está muy cerca) y recortado a cada mitad, la cara centrada y el pelo libre
     ff("-loop", "1", "-i", str(M / "dic-19-arriba.png"),
        "-ss", "0.6", "-t", str(d), "-i", str(prox), "-ss", "16.0", "-t", str(d), "-i", str(prox), "-filter_complex",
-       "[1:v]scale=778:1382,crop=540:1135:104:247,setpts=PTS-STARTPTS[g];[2:v]scale=778:1382,crop=540:1135:133:247,setpts=PTS-STARTPTS[n];"
+       f"[1:v]scale=778:1382,crop=540:{resto}:104:300,setpts=PTS-STARTPTS[g];[2:v]scale=778:1382,crop=540:{resto}:133:300,setpts=PTS-STARTPTS[n];"
        "[g][n]hstack=2[ab];[0:v][ab]vstack=2,fps=60,format=yuv420p[v]",
        "-map", "[v]", "-t", str(d), "-an", "-c:v", "libx264", "-crf", "15", "-preset", "fast", str(M / "m19-comp.mp4"))
-    print("m19-comp.mp4")
+    print("m19-comp.mp4", "arriba", fondo.height)
 
 if __name__ == "__main__":
     main()
