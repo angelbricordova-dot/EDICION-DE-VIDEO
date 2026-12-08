@@ -50,7 +50,7 @@ def main():
 
 
 GRIS = (56, 54, 55)  # fondo gris del Short 19 (medido en su miniatura)
-ARRIBA_19 = 1000  # donde empiezan las mitades Gamer / No Gamer
+ARRIBA_19 = 1050  # donde empiezan las mitades Gamer / No Gamer
 
 
 def composicion_19():
@@ -59,7 +59,7 @@ def composicion_19():
     Zona segura: cartel de 692 px centrado desde y 250 (lo más grande que cabe sin entrar en los botones)."""
     prox = P / "proxies/vd19.mp4"
     cartel = Image.open(M / "dic-19-cartel.jpg")
-    ancho = 692
+    ancho = 750  # 8-dic (2.ª): "un pelín más grande"
     alto = round(cartel.height * ancho / cartel.width)
     fondo = Image.new("RGB", (1080, ARRIBA_19), GRIS)
     fondo.paste(cartel.resize((ancho, alto), Image.LANCZOS), ((1080 - ancho) // 2, 250))

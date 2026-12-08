@@ -500,3 +500,9 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   que-has-visto · 28-29 con-que-le-diste · 30-31 sabes-cuales-son) y `audio/canciones/` (agua.mp3, grandpas-cell-phone.mp3,
   kevin-wai.mp3). `agua-nivelada.mp3` = agua.mp3 +9,6 dB con limitador (el original suena 9,6 LUFS más bajo que el Short).
   20-21 usan ahora la canción completa de Kevin Wai desde 10,091 s (coincidencia 0,91–0,94); el 19 sigue con el audio de su Short.
+- **Correcciones 8-dic (2.ª ronda):** 19 cartel 750 px (gris hasta y 1050, etiquetas a y 1108). 20-21 la foto **igual que el
+  Short**: 1020 px con 30 px de borde blanco desde y 30 (Alejandro: "es necesario que sea igual"; esto pisa la franja de arriba de
+  la zona segura). 23 acaba en 24,9 s; 24 = 1,7–12,0 (ya apuntando arriba); 25 acaba en 23,9 (antes de ir a apagar). 26-27
+  imagen y texto 60 px más arriba (y 200; a Marryto no le gusta que le tapen tanto el pelo). 30-31: A | B grandes (519 px cada
+  una) juntas arriba con **marco azul** de 14 px (`dif-*-marco.png`, como el Short de 13-14) y su video bajado lo justo.
+  28-29 re-renderizados con el material recuperado.

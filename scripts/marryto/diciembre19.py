@@ -30,13 +30,13 @@ VIDEOS = {
     "d20": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (1.5, 11.7), 6.85, KEVIN),
     "d21": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (14.0, 22.9), 6.85, KEVIN),
     "d22": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (3.5, 12.6), 5.99, AGUA),
-    "d23": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (16.35, 26.0), 7.31, AGUA),  # 8-dic: en 16,0 aún tiene la mano delante de la cámara
-    "d24": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (1.0, 12.3), 7.31, AGUA),  # 12,5: ya sale la toma del Milan
-    "d25": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (13.0, 24.5), 7.31, AGUA),
+    "d23": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (16.35, 24.9), 7.31, AGUA),  # 8-dic: en 16,0 aún tiene la mano delante; al final mira abajo y va a apagar
+    "d24": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (1.7, 12.0), 7.31, AGUA),  # 8-dic: ya apuntando arriba; antes de ir a apagar  # 12,5: ya sale la toma del Milan
+    "d25": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (13.0, 23.9), 7.31, AGUA),  # 8-dic: antes de ir a apagar
     "d26": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (2.5, 14.2), 7.31, AGUA),
     "d27": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (19.0, 30.6), 7.31, AGUA),
-    "d30": ("30-31", "dif-duende.png", "Encuentra las\n3 diferencias", (14.5, 25.0), 7.03, VOVO),
-    "d31": ("30-31", "dif-playa.png", "Encuentra las\n3 diferencias", (38.5, 46.6), 7.03, VOVO),
+    "d30": ("30-31", "dif-duende-marco.png", "Encuentra las\n3 diferencias", (14.5, 25.0), 7.03, VOVO),
+    "d31": ("30-31", "dif-playa-marco.png", "Encuentra las\n3 diferencias", (38.5, 46.6), 7.03, VOVO),
 }
 SHORT = {"19": "g7qiBD_AeLg", "20-21": "zwbJX78eHpk", "22-23": "T4kOGRNheys", "24-25": "JGxWlSuSC1k", "26-27": "O_UPB4IIowY",
          "28-29": "y3qSBbqqluI", "30-31": "ktB4uUw49J4"}
@@ -44,8 +44,11 @@ SHORT = {"19": "g7qiBD_AeLg", "20-21": "zwbJX78eHpk", "22-23": "T4kOGRNheys", "2
 #   "ancha": como el Short 20-21, la foto casi a todo el ancho con su borde blanco y su video debajo (sin hueco)
 #   ancho en px: como 22-27, su video a pantalla completa SIN moverlo y la imagen flotando encima, sin fondo; el
 #   texto pisa el borde de abajo de la imagen (como en el Short) y nunca le llega a los ojos
-ENCAJE = {"20-21": "ancha", "22-23": (790, 260), "24-25": (740, 260), "26-27": (720, 260), "30-31": (986, 244)}  # (ancho, arriba)
-ARRIBA_ANCHA, ANCHO_ANCHA, SEP_ANCHA = 244, 986, 70  # 8-dic: "la imagen se sigue viendo chiquita" → todo el ancho seguro (48–1034)
+ENCAJE = {"20-21": "ancha", "22-23": (790, 260), "24-25": (740, 260), "26-27": (720, 200), "30-31": "marco"}  # (ancho, arriba)
+# 8-dic (2.ª): 26-27 un pelín más arriba (a Marryto no le gusta que le tapen tanto el pelo); 30-31 "marco": A | B grandes
+# juntas arriba con borde azul (como el Short de 13-14) y su video bajado lo justo para no taparle el pelo ni la cara
+AZUL = "#5DC8F5"
+ARRIBA_ANCHA, ANCHO_ANCHA, SEP_ANCHA = 30, 1020, 70  # 8-dic (2.ª): "apenas tiene borde blanco, es necesario que sea igual" → como el Short: 30 px de borde
 SOBRE_TEXTO = 40  # el texto acaba 40 px por debajo de la imagen (en el Short 20-50 px)
 TAM_PAR = {"22-23": 56}  # "cierra los ojos al 80%" en una línea sin entrar en los botones de la derecha
 # 28-29: pastillas del color de su camiseta (Doc: "pon los colores dependiendo el color de la camiseta")
@@ -97,7 +100,12 @@ def main():
         tam = TAM_PAR.get(par, TAM)
         lineas = titulo.count("\n") + 1
         alto_texto = lineas * tam * 1.18
-        if ENCAJE[par] == "ancha":
+        if ENCAJE[par] == "marco":
+            ancho, arriba = 1080, 0
+            alto = round(ancho * asp)
+            texto_y = alto + 16
+            v.update({"desplazar": True, "fondoArriba": AZUL, "separacion": SEP_ANCHA})
+        elif ENCAJE[par] == "ancha":
             ancho, arriba = ANCHO_ANCHA, ARRIBA_ANCHA
             alto = round(ancho * asp)
             texto_y = arriba + alto + 12
@@ -132,7 +140,7 @@ def main():
                 "separacion": 40, "caraX": 540, "caraY": 900, "caraAncho": 300, "sinTexto": True, "sinImagen": True, "coco": True,
                 "inicio": 0.6, "fin": 8.43, "duracion": 7.83, "titulo": "",
                 "outro": {"desde": 0, "dur": 7.83, "video": "marryto/material/m19-comp.mp4", "audioTodo": "marryto/audio/md19.mp3",
-                          "letras": [{"t": 0, "y": 1058, "x": 270, "texto": "Gamer", "tam": 62}, {"t": 0, "y": 1058, "x": 705, "texto": "No Gamer", "tam": 62}]}}
+                          "letras": [{"t": 0, "y": 1108, "x": 270, "texto": "Gamer", "tam": 62}, {"t": 0, "y": 1108, "x": 705, "texto": "No Gamer", "tam": 62}]}}
     ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))
 
 

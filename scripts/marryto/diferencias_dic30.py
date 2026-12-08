@@ -55,6 +55,14 @@ def main():
         for k, im in enumerate((A, B)):
             tira.paste(im.resize((PANEL, alto), Image.LANCZOS), (k * (PANEL + HUECO), 0))
         tira.save(M / f"dif-{nombre}.png")
+        # 8-dic (2.ª): "más grandes y juntas arriba con un borde azul" (como el Short de 13-14): marco azul de 14 px
+        b = 14
+        w = (1080 - 3 * b) // 2
+        h = round(A.height * w / A.width)
+        marco = Image.new("RGB", (1080, h + 2 * b), (93, 200, 245))
+        for k, im in enumerate((A, B)):
+            marco.paste(im.resize((w, h), Image.LANCZOS), (b + k * (w + b), b))
+        marco.save(M / f"dif-{nombre}-marco.png")
         print(nombre, tira.size)
 
 

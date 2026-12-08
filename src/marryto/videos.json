@@ -9943,12 +9943,12 @@
   "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-20-21.jpg",
   "caja": [
-   47,
-   244,
-   986
+   30,
+   30,
+   1020
   ],
   "imgAspecto": 0.6451,
-  "textoY": 892,
+  "textoY": 700,
   "textoMargen": [
    60,
    60
@@ -9988,12 +9988,12 @@
   "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-20-21.jpg",
   "caja": [
-   47,
-   244,
-   986
+   30,
+   30,
+   1020
   ],
   "imgAspecto": 0.6451,
-  "textoY": 892,
+  "textoY": 700,
   "textoMargen": [
    60,
    60
@@ -10062,9 +10062,9 @@
   "desplazar": false,
   "separacion": 130,
   "inicio": 16.35,
-  "fin": 26.0,
+  "fin": 24.9,
   "duracion": 7.31,
-  "velocidad": 1.32,
+  "velocidad": 1.17,
   "titulo": "Toca 2 veces y\ncierra los ojos al 80%",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10107,10 +10107,10 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 1.0,
-  "fin": 12.3,
+  "inicio": 1.7,
+  "fin": 12.0,
   "duracion": 7.31,
-  "velocidad": 1.546,
+  "velocidad": 1.409,
   "titulo": "Toca 2 veces\nen el más listo",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10154,9 +10154,9 @@
   "desplazar": false,
   "separacion": 130,
   "inicio": 13.0,
-  "fin": 24.5,
+  "fin": 23.9,
   "duracion": 7.31,
-  "velocidad": 1.573,
+  "velocidad": 1.491,
   "titulo": "Toca 2 veces\nen el más listo",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10219,11 +10219,11 @@
   "imagen": "marryto/material/dic-26-27.jpg",
   "caja": [
    180,
-   260,
+   200,
    720
   ],
   "imgAspecto": 0.8,
-  "textoY": 725,
+  "textoY": 665,
   "textoMargen": [
    60,
    60
@@ -10265,11 +10265,11 @@
   "imagen": "marryto/material/dic-26-27.jpg",
   "caja": [
    180,
-   260,
+   200,
    720
   ],
   "imgAspecto": 0.8,
-  "textoY": 725,
+  "textoY": 665,
   "textoMargen": [
    60,
    60
@@ -10463,14 +10463,14 @@
    "letras": [
     {
      "t": 0,
-     "y": 1058,
+     "y": 1108,
      "x": 270,
      "texto": "Gamer",
      "tam": 62
     },
     {
      "t": 0,
-     "y": 1058,
+     "y": 1108,
      "x": 705,
      "texto": "No Gamer",
      "tam": 62
@@ -10489,8 +10489,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
-  "separacion": 130,
+  "desplazar": true,
+  "separacion": 70,
   "inicio": 14.5,
   "fin": 25.0,
   "duracion": 7.03,
@@ -10506,16 +10506,15 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "videoFijo": true,
-  "sinBanda": true,
-  "imagen": "marryto/material/dif-duende.png",
+  "fondoArriba": "#5DC8F5",
+  "imagen": "marryto/material/dif-duende-marco.png",
   "caja": [
-   47,
-   244,
-   986
+   0,
+   0,
+   1080
   ],
-  "imgAspecto": 0.6116,
-  "textoY": 736,
+  "imgAspecto": 0.6222,
+  "textoY": 688,
   "textoMargen": [
    60,
    60
@@ -10535,8 +10534,8 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": false,
-  "separacion": 130,
+  "desplazar": true,
+  "separacion": 70,
   "inicio": 38.5,
   "fin": 46.6,
   "duracion": 7.03,
@@ -10552,16 +10551,15 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "videoFijo": true,
-  "sinBanda": true,
-  "imagen": "marryto/material/dif-playa.png",
+  "fondoArriba": "#5DC8F5",
+  "imagen": "marryto/material/dif-playa-marco.png",
   "caja": [
-   47,
-   244,
-   986
+   0,
+   0,
+   1080
   ],
-  "imgAspecto": 0.6116,
-  "textoY": 736,
+  "imgAspecto": 0.6222,
+  "textoY": 688,
   "textoMargen": [
    60,
    60
