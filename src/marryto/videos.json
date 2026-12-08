@@ -9931,8 +9931,8 @@
   "velocidad": 1.489,
   "titulo": "Toca doble en\nel mejor",
   "sinTexto": false,
-  "audio": "marryto/audio/md19.mp3",
-  "audioDesde": 0.0,
+  "audio": "marryto/audio/canciones/kevin-wai.mp3",
+  "audioDesde": 10.091,
   "audioBucle": false,
   "coco": true,
   "caraX": 540,
@@ -9976,8 +9976,8 @@
   "velocidad": 1.299,
   "titulo": "Toca doble en\nel mejor",
   "sinTexto": false,
-  "audio": "marryto/audio/md19.mp3",
-  "audioDesde": 0.0,
+  "audio": "marryto/audio/canciones/kevin-wai.mp3",
+  "audioDesde": 10.091,
   "audioBucle": false,
   "coco": true,
   "caraX": 540,
@@ -10013,13 +10013,13 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
+  "desplazar": false,
   "separacion": 130,
   "inicio": 3.5,
   "fin": 12.6,
   "duracion": 5.99,
   "velocidad": 1.519,
-  "titulo": "Toca 2 veces y\ncierra los ojos\nal 80%",
+  "titulo": "Toca 2 veces y\ncierra los ojos al 80%",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
   "audioDesde": 30.126,
@@ -10028,21 +10028,22 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "textoTam": 64,
+  "textoTam": 56,
   "zoomMax": 1,
+  "videoFijo": true,
+  "sinBanda": true,
   "imagen": "marryto/material/dic-22-23.mp4",
   "caja": [
-   146,
+   145,
    260,
-   788
+   790
   ],
   "imgAspecto": 0.6574,
-  "textoY": 794,
+  "textoY": 687,
   "textoMargen": [
-   198,
-   198
+   60,
+   60
   ],
-  "fondoArriba": "#fff",
   "frenteY": 836,
   "ojosY": 954,
   "ojosX": 495
@@ -10058,13 +10059,13 @@
    1920
   ],
   "bajar": 0,
-  "desplazar": true,
+  "desplazar": false,
   "separacion": 130,
   "inicio": 16.0,
   "fin": 26.0,
   "duracion": 7.31,
   "velocidad": 1.368,
-  "titulo": "Toca 2 veces y\ncierra los ojos\nal 80%",
+  "titulo": "Toca 2 veces y\ncierra los ojos al 80%",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
   "audioDesde": 30.126,
@@ -10073,21 +10074,22 @@
   "caraX": 540,
   "caraY": 900,
   "caraAncho": 300,
-  "textoTam": 64,
+  "textoTam": 56,
   "zoomMax": 1,
+  "videoFijo": true,
+  "sinBanda": true,
   "imagen": "marryto/material/dic-22-23.mp4",
   "caja": [
-   146,
+   145,
    260,
-   788
+   790
   ],
   "imgAspecto": 0.6574,
-  "textoY": 794,
+  "textoY": 687,
   "textoMargen": [
-   198,
-   198
+   60,
+   60
   ],
-  "fondoArriba": "#fff",
   "frenteY": 875,
   "ojosY": 989,
   "ojosX": 511
