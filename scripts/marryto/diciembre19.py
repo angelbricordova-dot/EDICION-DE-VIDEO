@@ -30,7 +30,7 @@ VIDEOS = {
     "d20": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (1.5, 11.7), 6.85, KEVIN),
     "d21": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (14.0, 22.9), 6.85, KEVIN),
     "d22": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (3.5, 12.6), 5.99, AGUA),
-    "d23": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (16.0, 26.0), 7.31, AGUA),
+    "d23": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (16.35, 26.0), 7.31, AGUA),  # 8-dic: en 16,0 aún tiene la mano delante de la cámara
     "d24": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (1.0, 12.3), 7.31, AGUA),  # 12,5: ya sale la toma del Milan
     "d25": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (13.0, 24.5), 7.31, AGUA),
     "d26": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (2.5, 14.2), 7.31, AGUA),
