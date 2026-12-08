@@ -27,14 +27,14 @@ VOVO = ("marryto/audio/canciones/grandpas-cell-phone.mp3", 16.859)
 KEVIN = ("marryto/audio/canciones/kevin-wai.mp3", 10.091)  # 8-dic: la canción completa que mandó (= audio del Short 19, coincidencia 0,94)
 # clave: (par, imagen, título, (desde, hasta) del bruto, duración = pausa de la canción, canción)
 VIDEOS = {
-    "d20": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (1.5, 11.7), 6.85, KEVIN),
-    "d21": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (14.0, 22.9), 6.85, KEVIN),
+    "d20": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (2.5, 11.7), 6.85, KEVIN),  # 9-dic: empieza ya tocándose la sien (sin el cambio de cara)
+    "d21": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (14.45, 22.9), 6.85, KEVIN),  # 9-dic: ya con la mano en la barbilla
     "d22": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (3.5, 12.6), 5.99, AGUA),
     "d23": ("22-23", "dic-22-23.mp4", "Toca 2 veces y\ncierra los ojos al 80%", (16.35, 24.9), 7.31, AGUA),  # 8-dic: en 16,0 aún tiene la mano delante; al final mira abajo y va a apagar
     "d24": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (1.7, 12.0), 7.31, AGUA),  # 8-dic: ya apuntando arriba; antes de ir a apagar  # 12,5: ya sale la toma del Milan
-    "d25": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (13.0, 23.9), 7.31, AGUA),  # 8-dic: antes de ir a apagar
-    "d26": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (2.5, 14.2), 7.31, AGUA),
-    "d27": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (19.0, 30.6), 7.31, AGUA),
+    "d25": ("24-25", "dic-24-25.jpg", "Toca 2 veces\nen el más listo", (13.2, 23.9), 7.31, AGUA),  # 8-dic: antes de ir a apagar; 9-dic: empieza más tarde
+    "d26": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (2.7, 14.2), 7.31, AGUA),
+    "d27": ("26-27", "dic-26-27.jpg", "Toca 2 veces\ny gira el móvil", (19.6, 30.6), 7.31, AGUA),  # 9-dic: ya con la cara de sorpresa
     "d30": ("30-31", "dif-duende-marco.png", "Encuentra las\n3 diferencias", (14.5, 25.0), 7.03, VOVO),
     "d31": ("30-31", "dif-playa-marco.png", "Encuentra las\n3 diferencias", (38.5, 46.6), 7.03, VOVO),
 }
@@ -44,11 +44,15 @@ SHORT = {"19": "g7qiBD_AeLg", "20-21": "zwbJX78eHpk", "22-23": "T4kOGRNheys", "2
 #   "ancha": como el Short 20-21, la foto casi a todo el ancho con su borde blanco y su video debajo (sin hueco)
 #   ancho en px: como 22-27, su video a pantalla completa SIN moverlo y la imagen flotando encima, sin fondo; el
 #   texto pisa el borde de abajo de la imagen (como en el Short) y nunca le llega a los ojos
-ENCAJE = {"20-21": "ancha", "22-23": (790, 260), "24-25": (740, 260), "26-27": (720, 200), "30-31": "marco"}  # (ancho, arriba)
+ENCAJE = {"20-21": "ancha", "22-23": (790, 260), "24-25": (720, 180, 0), "26-27": (700, 190, 25), "30-31": "marco"}  # (ancho, arriba[, solape])
+# 9-dic (Marryto, grabación del chat): márgenes reales ≈ 100 px a los lados y ≈ 190 arriba ("NO esto" al recuadro estrecho de
+# 135 / 270); el texto NO pisa la imagen (24-25: debajo, "no se ve la mano del 4"; 26-27: solo 25 px) y no se achica
+# ("más pequeño no"): la imagen sube. solape = px que el texto pisa la imagen (sin él, el texto acaba 40 px por debajo)
 # 8-dic (2.ª): 26-27 un pelín más arriba (a Marryto no le gusta que le tapen tanto el pelo); 30-31 "marco": A | B grandes
 # juntas arriba con borde azul (como el Short de 13-14) y su video bajado lo justo para no taparle el pelo ni la cara
 AZUL = "#5DC8F5"
-ARRIBA_ANCHA, ANCHO_ANCHA, SEP_ANCHA = 30, 1020, 70  # 8-dic (2.ª): "apenas tiene borde blanco, es necesario que sea igual" → como el Short: 30 px de borde
+ARRIBA_ANCHA, ANCHO_ANCHA, SEP_ANCHA = 200, 900, 70  # 9-dic (Marryto): "un toque más de espacio de izquierda a derecha, que no esté al
+# límite; no pasa nada si se ve el fondo blanco" (la de 30 px de borde se salía de la zona segura)
 SOBRE_TEXTO = 40  # el texto acaba 40 px por debajo de la imagen (en el Short 20-50 px)
 TAM_PAR = {"22-23": 56}  # "cierra los ojos al 80%" en una línea sin entrar en los botones de la derecha
 # 28-29: pastillas del color de su camiseta (Doc: "pon los colores dependiendo el color de la camiseta")
@@ -114,9 +118,9 @@ def main():
             # banda blanca (el borde blanco de la foto, como en el Short) y su video justo debajo de la foto
             v.update({"desplazar": True, "fondoArriba": "#fff", "separacion": SEP_ANCHA})
         else:
-            ancho, arriba = ENCAJE[par]
+            ancho, arriba, *solape = ENCAJE[par]
             alto = round(ancho * asp)
-            texto_y = round(arriba + alto + SOBRE_TEXTO - alto_texto)
+            texto_y = round(arriba + alto + SOBRE_TEXTO - alto_texto) if not solape else arriba + alto - solape[0] + (8 if solape[0] == 0 else 0)
             v.update({"videoFijo": True, "sinBanda": True})
         v.update({"imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, arriba, ancho], "imgAspecto": round(asp, 4),
                   "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})

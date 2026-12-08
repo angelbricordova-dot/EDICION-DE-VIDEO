@@ -9925,10 +9925,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 1.5,
+  "inicio": 2.5,
   "fin": 11.7,
   "duracion": 6.85,
-  "velocidad": 1.489,
+  "velocidad": 1.343,
   "titulo": "Toca doble en\nel mejor",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/kevin-wai.mp3",
@@ -9943,19 +9943,19 @@
   "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-20-21.jpg",
   "caja": [
-   30,
-   30,
-   1020
+   90,
+   200,
+   900
   ],
   "imgAspecto": 0.6451,
-  "textoY": 700,
+  "textoY": 793,
   "textoMargen": [
    60,
    60
   ],
-  "frenteY": 814,
-  "ojosY": 916,
-  "ojosX": 534
+  "frenteY": 813,
+  "ojosY": 915,
+  "ojosX": 533
  },
  "d21": {
   "estilo": "superpuesto",
@@ -9970,10 +9970,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 14.0,
+  "inicio": 14.45,
   "fin": 22.9,
   "duracion": 6.85,
-  "velocidad": 1.299,
+  "velocidad": 1.234,
   "titulo": "Toca doble en\nel mejor",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/kevin-wai.mp3",
@@ -9988,19 +9988,19 @@
   "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-20-21.jpg",
   "caja": [
-   30,
-   30,
-   1020
+   90,
+   200,
+   900
   ],
   "imgAspecto": 0.6451,
-  "textoY": 700,
+  "textoY": 793,
   "textoMargen": [
    60,
    60
   ],
-  "frenteY": 859,
-  "ojosY": 947,
-  "ojosX": 538
+  "frenteY": 858,
+  "ojosY": 960,
+  "ojosX": 545
  },
  "d22": {
   "estilo": "superpuesto",
@@ -10126,19 +10126,19 @@
   "sinBanda": true,
   "imagen": "marryto/material/dic-24-25.jpg",
   "caja": [
-   170,
-   260,
-   740
+   180,
+   180,
+   720
   ],
   "imgAspecto": 0.718,
-  "textoY": 680,
+  "textoY": 705,
   "textoMargen": [
    60,
    60
   ],
-  "frenteY": 813,
-  "ojosY": 888,
-  "ojosX": 476
+  "frenteY": 811,
+  "ojosY": 885,
+  "ojosX": 477
  },
  "d25": {
   "estilo": "superpuesto",
@@ -10153,10 +10153,10 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 13.0,
+  "inicio": 13.2,
   "fin": 23.9,
   "duracion": 7.31,
-  "velocidad": 1.491,
+  "velocidad": 1.464,
   "titulo": "Toca 2 veces\nen el más listo",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10172,19 +10172,19 @@
   "sinBanda": true,
   "imagen": "marryto/material/dic-24-25.jpg",
   "caja": [
-   170,
-   260,
-   740
+   180,
+   180,
+   720
   ],
   "imgAspecto": 0.718,
-  "textoY": 680,
+  "textoY": 705,
   "textoMargen": [
    60,
    60
   ],
-  "frenteY": 831,
-  "ojosY": 919,
-  "ojosX": 476
+  "frenteY": 830,
+  "ojosY": 921,
+  "ojosX": 471
  },
  "d26": {
   "estilo": "superpuesto",
@@ -10199,10 +10199,10 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 2.5,
+  "inicio": 2.7,
   "fin": 14.2,
   "duracion": 7.31,
-  "velocidad": 1.601,
+  "velocidad": 1.573,
   "titulo": "Toca 2 veces\ny gira el móvil",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10218,18 +10218,18 @@
   "sinBanda": true,
   "imagen": "marryto/material/dic-26-27.jpg",
   "caja": [
-   180,
-   200,
-   720
+   190,
+   190,
+   700
   ],
   "imgAspecto": 0.8,
-  "textoY": 665,
+  "textoY": 725,
   "textoMargen": [
    60,
    60
   ],
-  "frenteY": 843,
-  "ojosY": 914,
+  "frenteY": 842,
+  "ojosY": 915,
   "ojosX": 509
  },
  "d27": {
@@ -10245,10 +10245,10 @@
   "bajar": 0,
   "desplazar": false,
   "separacion": 130,
-  "inicio": 19.0,
+  "inicio": 19.6,
   "fin": 30.6,
   "duracion": 7.31,
-  "velocidad": 1.587,
+  "velocidad": 1.505,
   "titulo": "Toca 2 veces\ny gira el móvil",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10264,19 +10264,19 @@
   "sinBanda": true,
   "imagen": "marryto/material/dic-26-27.jpg",
   "caja": [
-   180,
-   200,
-   720
+   190,
+   190,
+   700
   ],
   "imgAspecto": 0.8,
-  "textoY": 665,
+  "textoY": 725,
   "textoMargen": [
    60,
    60
   ],
-  "frenteY": 828,
-  "ojosY": 911,
-  "ojosX": 540
+  "frenteY": 827,
+  "ojosY": 910,
+  "ojosX": 537
  },
  "d28": {
   "estilo": "superpuesto",

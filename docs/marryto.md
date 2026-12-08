@@ -507,3 +507,10 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   una) juntas arriba con **marco azul** de 14 px (`dif-*-marco.png`, como el Short de 13-14) y su video bajado lo justo.
   28-29 re-renderizados con el material recuperado.
 - 9-dic: 28 acaba en 9,1 s (en 9,3 ya se inclina para apagar la cámara) y sus pastillas amarillas llevan la letra negra con **borde blanco** (`pastillasBorde`).
+- **9-dic (Marryto, grabación del chat en Drive): MÁRGENES REALES.** El recuadro estrecho de la plantilla (≈135 px a los lados,
+  ≈270 arriba) es "NO esto"; los márgenes son **≈100 px a los lados y ≈190 arriba**. "Toque más de espacio de izquierda a derecha,
+  que no esté al límite; no pasa nada si se ve el fondo blanco" (20-21: foto de 900 px desde y 200 sobre blanco). **El texto no
+  pisa la imagen** (24-25 debajo: "no se ve la mano del 4"; 26-27 solo 25 px) y **no se achica**: si falta sitio, la imagen sube
+  (24-25 720 px desde y 180; 26-27 700 px desde y 190). Le gusta el 19 porque arriba no se ve el techo de su cuarto.
+  **Empezar más tarde: que no se vea el cambio de cara normal a cara de video** (20 desde 2,5; 21 14,45; 25 13,2; 26 2,7; 27 19,6).
+  Aprobados: 19, 22, 23, 28, 29, 30, 31.
