@@ -53,6 +53,8 @@ ENCAJE = {"20-21": "ancha", "22-23": (790, 260), "24-25": (720, 180, 0), "26-27"
 AZUL = "#5DC8F5"
 ARRIBA_ANCHA, ANCHO_ANCHA, SEP_ANCHA = 200, 900, 70  # 9-dic (Marryto): "un toque más de espacio de izquierda a derecha, que no esté al
 # límite; no pasa nada si se ve el fondo blanco" (la de 30 px de borde se salía de la zona segura)
+# 10-dic (Alejandro): 24-27 mejor con el fondo gris oscuro / negro en vez de blanco
+FONDO_PAR = {"24-25": "#262526", "26-27": "#262526"}
 SOBRE_TEXTO = 40  # el texto acaba 40 px por debajo de la imagen (en el Short 20-50 px)
 TAM_PAR = {"22-23": 56}  # "cierra los ojos al 80%" en una línea sin entrar en los botones de la derecha
 # 28-29: pastillas del color de su camiseta (Doc: "pon los colores dependiendo el color de la camiseta")
@@ -123,7 +125,7 @@ def main():
             texto_y = round(arriba + alto + SOBRE_TEXTO - alto_texto) if not solape else arriba + alto - solape[0] + (8 if solape[0] == 0 else 0)
             # 10-dic (Marryto: "prefiero que pongas el fondo en blanco o en negro, para que se vea mejor el vídeo… con todos
             # en general"): banda blanca hasta el final de la imagen, como el 20 aprobado, y su video bajado debajo
-            v.update({"desplazar": True, "fondoArriba": "#fff", "separacion": SEP_ANCHA})
+            v.update({"desplazar": True, "fondoArriba": FONDO_PAR.get(par, "#fff"), "separacion": SEP_ANCHA})
         v.update({"imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, arriba, ancho], "imgAspecto": round(asp, 4),
                   "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
         fin = texto_y + alto_texto

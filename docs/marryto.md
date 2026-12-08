@@ -523,3 +523,5 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - Aplicado a 22–27. Los títulos de 26 le gustaron ("así mejor los títulos"): se mantienen el tamaño y la posición.
 - 19 (gris), 28-29 (pastillas sin imagen) y 30-31 (marco azul) ya tenían fondo propio y no se tocaron.
 - Las versiones anteriores están en `out/marryto/enviar/diciembre/versiones-anteriores/9dic/`.
+- Luego Alejandro: 24-25-26-27 "mejor con el fondo gris / negro" → `FONDO_PAR` = #262526 (gris casi negro); 22-23 siguen en blanco.
+  Versiones blancas en `versiones-anteriores/10dic-blanco/`.
