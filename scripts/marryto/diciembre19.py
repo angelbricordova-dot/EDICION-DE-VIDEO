@@ -24,7 +24,7 @@ SEP_PELO = 130
 TAM = 64
 AGUA = ("marryto/audio/canciones/agua-nivelada.mp3", 30.126)
 VOVO = ("marryto/audio/canciones/grandpas-cell-phone.mp3", 16.859)
-KEVIN = ("marryto/audio/md19.mp3", 0.0)
+KEVIN = ("marryto/audio/canciones/kevin-wai.mp3", 10.091)  # 8-dic: la canción completa que mandó (= audio del Short 19, coincidencia 0,94)
 # clave: (par, imagen, título, (desde, hasta) del bruto, duración = pausa de la canción, canción)
 VIDEOS = {
     "d20": ("20-21", "dic-20-21.jpg", "Toca doble en\nel mejor", (1.5, 11.7), 6.85, KEVIN),

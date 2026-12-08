@@ -495,3 +495,8 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   miniaturas de YouTube, fuente Cocogoose (dafont, Pro Regular trial), Montserrat (@fontsource), zona segura e imágenes del chat
   (se pueden sacar del historial de la conversación, .jsonl). **No** se recupera: canciones que mandó él (agua.mp3,
   grandpas-cell-phone.mp3…) ni los Shorts del .rar (YouTube bloquea la descarga) → pedírselos otra vez.
+- 8-dic (2.ª): Alejandro reenvió el .rar de Shorts (se abre con `unar`, `apt-get install unar`) y las canciones. Colocados en
+  `shorts/dic/ej<par>.mp4` (19 el-que-puede-leerlo · 20-21 cual-es-el-mejor · 22-23 sabes-que-pone · 24-25 quien-es · 26-27
+  que-has-visto · 28-29 con-que-le-diste · 30-31 sabes-cuales-son) y `audio/canciones/` (agua.mp3, grandpas-cell-phone.mp3,
+  kevin-wai.mp3). `agua-nivelada.mp3` = agua.mp3 +9,6 dB con limitador (el original suena 9,6 LUFS más bajo que el Short).
+  20-21 usan ahora la canción completa de Kevin Wai desde 10,091 s (coincidencia 0,91–0,94); el 19 sigue con el audio de su Short.
