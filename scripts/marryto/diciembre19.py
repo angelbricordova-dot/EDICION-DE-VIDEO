@@ -121,7 +121,9 @@ def main():
             ancho, arriba, *solape = ENCAJE[par]
             alto = round(ancho * asp)
             texto_y = round(arriba + alto + SOBRE_TEXTO - alto_texto) if not solape else arriba + alto - solape[0] + (8 if solape[0] == 0 else 0)
-            v.update({"videoFijo": True, "sinBanda": True})
+            # 10-dic (Marryto: "prefiero que pongas el fondo en blanco o en negro, para que se vea mejor el vídeo… con todos
+            # en general"): banda blanca hasta el final de la imagen, como el 20 aprobado, y su video bajado debajo
+            v.update({"desplazar": True, "fondoArriba": "#fff", "separacion": SEP_ANCHA})
         v.update({"imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, arriba, ancho], "imgAspecto": round(asp, 4),
                   "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
         fin = texto_y + alto_texto

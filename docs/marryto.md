@@ -514,3 +514,12 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   (24-25 720 px desde y 180; 26-27 700 px desde y 190). Le gusta el 19 porque arriba no se ve el techo de su cuarto.
   **Empezar más tarde: que no se vea el cambio de cara normal a cara de video** (20 desde 2,5; 21 14,45; 25 13,2; 26 2,7; 27 19,6).
   Aprobados: 19, 22, 23, 28, 29, 30, 31.
+
+### 10-dic: fondo blanco en todos
+- Marryto vio el 24 y el 26: "Está bien, pero prefiero que pongas el fondo en blanco o en negro, para que se vea mejor el vídeo".
+  A la pregunta "¿con ese o con los que te mandé?" respondió "con todos en general" (con el fondo como el 20, que aprobó: "Así sí").
+- Regla nueva: **la imagen va sobre una banda blanca** que llega hasta el final de la imagen, y su video baja debajo
+  (`desplazar` + `fondoArriba "#fff"`, separación de 70 px de la frente). Ya no se pone la imagen flotando sobre el video.
+- Aplicado a 22–27. Los títulos de 26 le gustaron ("así mejor los títulos"): se mantienen el tamaño y la posición.
+- 19 (gris), 28-29 (pastillas sin imagen) y 30-31 (marco azul) ya tenían fondo propio y no se tocaron.
+- Las versiones anteriores están en `out/marryto/enviar/diciembre/versiones-anteriores/9dic/`.
