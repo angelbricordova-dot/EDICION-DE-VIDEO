@@ -52,7 +52,9 @@ ARRIBA_ANCHA, ANCHO_ANCHA, SEP_ANCHA = 30, 1020, 70  # 8-dic (2.ª): "apenas tie
 SOBRE_TEXTO = 40  # el texto acaba 40 px por debajo de la imagen (en el Short 20-50 px)
 TAM_PAR = {"22-23": 56}  # "cierra los ojos al 80%" en una línea sin entrar en los botones de la derecha
 # 28-29: pastillas del color de su camiseta (Doc: "pon los colores dependiendo el color de la camiseta")
-PASTILLAS = {"d28": ((1.5, 10.0), "#FFD21F", "#111"), "d29": ((12.0, 20.6), "#D7191F", "#fff")}
+# 9-dic: 28 acaba en 9,1 (en 9,3 ya se acerca a apagar la cámara) y su letra negra lleva borde blanco
+PASTILLAS = {"d28": ((1.5, 9.1), "#FFD21F", "#111"), "d29": ((12.0, 20.6), "#D7191F", "#fff")}
+BORDE = {"d28": "#fff"}
 
 
 # como el Short (Mano/Pie arriba … Frente), cada una en la zona segura y sin taparle la cara (frente ≈ 820–835,
@@ -129,6 +131,8 @@ def main():
         enlazar(clave, "28-29")
         v = base("28-29", desde, hasta, 7.31, AGUA, "Dale like a este\nvídeo sin usar:")
         v.update({"sinImagen": True, "textoY": 262, "textoMargen": [80, 80], "pastillasFondo": fondo, "pastillasColor": color, "fichas": FICHAS})
+        if clave in BORDE:
+            v["pastillasBorde"] = BORDE[clave]
         for k in ("frenteY", "ojosY", "ojosX"):
             if k in previos[clave]:
                 v[k] = previos[clave][k]

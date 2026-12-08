@@ -10292,9 +10292,9 @@
   "desplazar": false,
   "separacion": 130,
   "inicio": 1.5,
-  "fin": 10.0,
+  "fin": 9.1,
   "duracion": 7.31,
-  "velocidad": 1.163,
+  "velocidad": 1.04,
   "titulo": "Dale like a este\nvídeo sin usar:",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10351,6 +10351,7 @@
     "der": 220
    }
   ],
+  "pastillasBorde": "#fff",
   "frenteY": 834,
   "ojosY": 929,
   "ojosX": 548

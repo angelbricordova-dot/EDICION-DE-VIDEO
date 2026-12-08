@@ -506,3 +506,4 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   imagen y texto 60 px más arriba (y 200; a Marryto no le gusta que le tapen tanto el pelo). 30-31: A | B grandes (519 px cada
   una) juntas arriba con **marco azul** de 14 px (`dif-*-marco.png`, como el Short de 13-14) y su video bajado lo justo.
   28-29 re-renderizados con el material recuperado.
+- 9-dic: 28 acaba en 9,1 s (en 9,3 ya se inclina para apagar la cámara) y sus pastillas amarillas llevan la letra negra con **borde blanco** (`pastillasBorde`).

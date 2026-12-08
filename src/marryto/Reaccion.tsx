@@ -65,6 +65,7 @@ export type Video = {
   // 8-dic ("encájalo como el video original, sin ese fondo blanco"): su video a pantalla completa, quieto (sin bajarlo,
   // sin zoom, sin relleno) y la imagen flotando encima a su tamaño, con el texto sobre el borde de abajo de la imagen
   videoFijo?: boolean;
+  pastillasBorde?: string; // 9-dic: borde de las letras de las pastillas (28: letra negra con borde blanco)
 };
 export const VIDEOS = videos as unknown as Record<string, Video>;
 
@@ -406,7 +407,7 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
           )
         : null}
       {(v.fichas ?? []).map((f, i) => (
-        <div key={`f${i}`} style={{ position: "absolute", top: f.y, left: f.izq, right: f.der, background: v.pastillasFondo ?? "#E0262E", color: v.pastillasColor ?? "#fff", fontFamily: FUENTE, fontWeight: 800, fontSize: v.pastillasTam ?? 56, lineHeight: 1.2, padding: "8px 26px 10px", borderRadius: 18, boxShadow: "0 6px 14px rgba(0,0,0,0.35)" }}>
+        <div key={`f${i}`} style={{ position: "absolute", top: f.y, left: f.izq, right: f.der, background: v.pastillasFondo ?? "#E0262E", color: v.pastillasColor ?? "#fff", fontFamily: FUENTE, fontWeight: 800, fontSize: v.pastillasTam ?? 56, lineHeight: 1.2, padding: "8px 26px 10px", borderRadius: 18, boxShadow: "0 6px 14px rgba(0,0,0,0.35)", ...(v.pastillasBorde ? { WebkitTextStroke: `8px ${v.pastillasBorde}`, paintOrder: "stroke fill" } : {}) }}>
           {f.texto}
         </div>
       ))}
