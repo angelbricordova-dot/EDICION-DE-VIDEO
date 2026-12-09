@@ -11071,10 +11071,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 16.0,
+  "inicio": 16.2,
   "fin": 24.7,
   "duracion": 7.31,
-  "velocidad": 1.19,
+  "velocidad": 1.163,
   "titulo": "Toca 2 veces\nsi ves 2 personas",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -11099,8 +11099,8 @@
    60,
    60
   ],
-  "frenteY": 869,
-  "ojosY": 994,
+  "frenteY": 878,
+  "ojosY": 1001,
   "ojosX": 491
  },
  "d44": {

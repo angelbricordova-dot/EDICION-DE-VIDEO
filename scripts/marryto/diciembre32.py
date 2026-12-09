@@ -45,7 +45,7 @@ VIDEOS = {
     "d40": ("40-41", OJOS_UN, (1.0, 11.8), 7.31, AGUA),    # amarilla
     "d41": ("40-41", OJOS_UN, (13.0, 24.6), 7.31, AGUA),   # Milan: mano en la barbilla
     "d42": ("42-43", DOS, (2.0, 13.6), 7.31, AGUA),        # Milan: mirando arriba
-    "d43": ("42-43", DOS, (16.0, 24.7), 7.31, AGUA),       # amarilla: ya sorprendido
+    "d43": ("42-43", DOS, (16.2, 24.7), 7.31, AGUA),       # amarilla: ya sorprendido (16,0 aún se está girando)
     "d44": ("44-45", "Toca 2 veces\nen el más listo", (1.0, 10.4), 7.31, AGUA),   # amarilla: mano en la cabeza, cuenta 1-2-3-4
     "d45": ("44-45", "Toca 2 veces\nen el más listo", (12.5, 23.9), 7.31, AGUA),  # Milan: barbilla, mira arriba
     "d46": ("46-47", OJOS_UN, (0.5, 12.1), 7.31, AGUA),    # Milan
