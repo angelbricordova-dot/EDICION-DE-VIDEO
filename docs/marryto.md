@@ -525,3 +525,22 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - Las versiones anteriores están en `out/marryto/enviar/diciembre/versiones-anteriores/9dic/`.
 - Luego Alejandro: 24-25-26-27 "mejor con el fondo gris / negro" → `FONDO_PAR` = #262526 (gris casi negro); 22-23 siguen en blanco.
   Versiones blancas en `versiones-anteriores/10dic-blanco/`.
+
+## Diciembre 32–50 (9-dic)
+- Drive (misma carpeta): Video 32-33 … 48-49 y 50 (hay más hasta el 66). Brutos sin voz (el 50 dice "no, no, no" muy bajo).
+  Alejandro mandó los 10 Shorts en .rar (`shorts/dic/ej<par>.mp4`).
+- Ejemplos: 32-33 moto blanca / 36-37 cara / 42-43 moto Harley "Toca 2 veces si ves 2 personas" · 34-35 pueblo nevado
+  (esconde "ERES MI PERSONA FAVORITA") / 48-49 "SI LEES ESTO HAS PERDIDO" (esconde "¡ERES UN GENIO!") "…cierra los ojos al 80%" ·
+  40-41 gatos en la playa ("YOU'RE SEXY") / 46-47 chicas de blanco "…cierra los ojos un 80%" · 38-39 gelatina "agita el móvil" ·
+  44-45 árbol "en el más listo" · 50 sketch "Lo que hacen mis primos pequeños cuando me ven en lugar de saludar" (corte a un clip
+  de un hipopótamo y un cocodrilo bailando; su Doc: "que la canción rompa en la transición, ponlo con letras que se vean bien").
+- Imágenes (`scripts/marryto/material_dic32.py`): el título del Short está quemado sobre la imagen desde el primer cuadro;
+  como son ilusiones no se recorta por encima: se detecta (blanco con borde negro) y se rellena con inpainting (OpenCV).
+  48-49 se redibuja entero en alta (Bebas Neue con 3 contornos + Anton desenfocado debajo; fuentes en `public/marryto/fuentes/`).
+- Música (`buscar_cancion.py`): 32-33, 36-37, 40–47 AGUA desde 30,126 s · 34-35 y 38-39 Celular do vovô desde 16,859 s ·
+  48-49 y 50 canción desconocida → su propio audio (48-49 en bucle, 5,4 s). Si Alejandro tiene esas canciones, cambiarlas.
+- `scripts/marryto/diciembre32.py`: fondo gris #262526 detrás de la imagen (regla del 10-dic), imagen desde y 190,
+  680–880 px de ancho, título 20 px sobre su borde, su video bajado con 70 px de aire. Reacciones completas ≤ 1,6x.
+- 50: su parte (se da la vuelta, "no, no", se encoge de hombros) desde 2,6 s hasta el golpe de 3,8 s de la música y ahí el
+  clip del Short (`material/d50-clip.mp4`, con sus franjas negras como en el Short) con su título tapado y el nuestro en
+  Cocogoose encima; la música va con paso bajo (apagada) hasta el corte y "rompe" entera en él (`audio/md50-rompe.mp3`).
