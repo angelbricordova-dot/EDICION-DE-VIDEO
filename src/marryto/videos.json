@@ -10846,10 +10846,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 1.0,
+  "inicio": 2.6,
   "fin": 12.2,
   "duracion": 7.03,
-  "velocidad": 1.593,
+  "velocidad": 1.366,
   "titulo": "Toca 2 veces y\nagita el móvil",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
@@ -10861,7 +10861,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-38-39.jpg",
   "caja": [
    190,
@@ -10874,8 +10874,8 @@
    60,
    60
   ],
-  "frenteY": 867,
-  "ojosY": 953,
+  "frenteY": 865,
+  "ojosY": 951,
   "ojosX": 489
  },
  "d39": {
@@ -10891,10 +10891,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 16.4,
-  "fin": 27.6,
+  "inicio": 17.4,
+  "fin": 27.3,
   "duracion": 7.03,
-  "velocidad": 1.593,
+  "velocidad": 1.408,
   "titulo": "Toca 2 veces y\nagita el móvil",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
@@ -10906,7 +10906,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-38-39.jpg",
   "caja": [
    190,
@@ -10919,9 +10919,9 @@
    60,
    60
   ],
-  "frenteY": 907,
-  "ojosY": 996,
-  "ojosX": 536
+  "frenteY": 906,
+  "ojosY": 994,
+  "ojosX": 547
  },
  "d40": {
   "estilo": "superpuesto",

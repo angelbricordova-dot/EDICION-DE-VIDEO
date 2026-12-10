@@ -549,3 +549,15 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   41 empieza ya tocando la cámara (15,2 s). 46-47 con la foto en alta que mandó (`material/orig/dic-46-47-alta.jpg`).
   48-49 con Super Funk completa (`audio/canciones/super-funk.mp3` desde 26,084 s, la del Short). 50: en el clip se colaba
   un cuadro del chico del Short (su corte es en 3,483 s) → el clip empieza en 3,52 s.
+
+## 11-dic: revisión de Marryto (20–45) y arreglo de 38-39
+
+- Aprobados: 20, 21, 24–27, 32–37, 40–45 (algunos "por válidos porque los necesita ya").
+- **Regla más estricta (la repite desde el día 1):** no se puede ver NUNCA cómo empieza a
+  reaccionar (cara normal → cara de video) ni el final (cambia la cara / va a apagar la cámara).
+  Avisó en 26, 33 (final), 36 y 40 (inicio). Desde ahora: el primer cuadro ya con la reacción
+  en marcha (mejor medio segundo tarde que temprano) y cortar antes de que relaje la cara.
+  Revisar a 2 fps el bruto y elegir inicio/fin con la cara en pleno gesto.
+- 38: tramo 1,0 → **2,6** s (ya riéndose con el móvil). 39: 16,4–27,6 → **17,4–27,3** s.
+- 38-39 con **fondo blanco** arriba (`FONDO_PAR` en `diciembre32.py`); el resto de 32-49 sigue gris #262526.
+- Versiones anteriores en `out/marryto/enviar/diciembre/versiones-anteriores/10dic-38-39-negro/`.

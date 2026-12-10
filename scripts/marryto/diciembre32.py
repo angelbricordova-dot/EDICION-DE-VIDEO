@@ -42,8 +42,8 @@ VIDEOS = {
     "d35": ("34-35", OJOS80, (14.0, 25.2), 7.03, VOVO),    # amarilla: ya sentado de frente (12–13,5 se da la vuelta)
     "d36": ("36-37", DOS, (2.0, 10.3), 7.31, AGUA),        # amarilla: ya con la cara de "oh"
     "d37": ("36-37", DOS, (11.5, 22.3), 7.31, AGUA),       # Milan: manos juntas → manos en la cabeza
-    "d38": ("38-39", "Toca 2 veces y\nagita el móvil", (1.0, 12.2), 7.03, VOVO),   # Milan: con el móvil ya en la mano
-    "d39": ("38-39", "Toca 2 veces y\nagita el móvil", (16.4, 27.6), 7.03, VOVO),  # amarilla: coge el móvil
+    "d38": ("38-39", "Toca 2 veces y\nagita el móvil", (2.6, 12.2), 7.03, VOVO),   # Milan: empieza ya riéndose con el móvil (11-dic: antes se veía empezar la reacción)
+    "d39": ("38-39", "Toca 2 veces y\nagita el móvil", (17.4, 27.3), 7.03, VOVO),  # amarilla: empieza con la cara de sorpresa ya puesta (11-dic)
     "d40": ("40-41", OJOS_UN, (1.0, 11.1), 7.31, AGUA),    # amarilla
     "d41": ("40-41", OJOS_UN, (15.2, 24.6), 7.31, AGUA),   # Milan: mano en la barbilla
     "d42": ("42-43", DOS, (2.0, 12.6), 7.31, AGUA),        # Milan: mirando arriba
@@ -62,6 +62,7 @@ SOLAPE = 20
 TAM = 64
 TAM_PAR = {"34-35": 56, "40-41": 56, "46-47": 56, "48-49": 56}  # "cierra los ojos al 80%" en una línea
 FONDO = "#262526"  # gris casi negro (10-dic, Alejandro)
+FONDO_PAR = {"38-39": "#fff"}  # 11-dic, Marryto: blanco para más contraste
 SEP = 70
 TITULO50 = "Lo que hacen mis\nprimos pequeños\ncuando me ven en\nlugar de saludar"
 CORTE50 = 3.8  # golpe fuerte de la música del Short (3,8 s): ahí entra el clip
@@ -106,7 +107,7 @@ def main():
         ancho = ANCHO[par]
         alto = round(ancho * asp)
         texto_y = ARRIBA + alto - SOLAPE
-        v.update({"desplazar": True, "fondoArriba": FONDO, "separacion": SEP, "imagen": f"marryto/material/dic-{par}.jpg",
+        v.update({"desplazar": True, "fondoArriba": FONDO_PAR.get(par, FONDO), "separacion": SEP, "imagen": f"marryto/material/dic-{par}.jpg",
                   "caja": [(1080 - ancho) // 2, ARRIBA, ancho], "imgAspecto": round(asp, 4), "textoY": texto_y, "textoTam": tam,
                   "textoMargen": [60, 60]})
         if previos[clave].get("frenteY") and previos[clave].get("inicio") == desde:
