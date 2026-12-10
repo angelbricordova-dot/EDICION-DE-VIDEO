@@ -62,6 +62,11 @@ def main():
         out.save(M / f"dic-{par}.jpg", quality=95)
         print(par, out.size)
     genio()
+    # 10-dic: 46-47 con la foto en alta que mandó Alejandro (1206×832), en vez del recorte de la miniatura
+    alta = M / "orig/dic-46-47-alta.jpg"
+    if alta.exists():
+        Image.open(alta).convert("RGB").save(M / "dic-46-47.jpg", quality=95)
+        print("46-47 alta")
 
 
 CREMA = (241, 239, 233)

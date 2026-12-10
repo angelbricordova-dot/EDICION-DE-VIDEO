@@ -6,6 +6,7 @@ Reglas de la tanda anterior (docs/marryto.md, 9-dic y 10-dic) que se aplican des
 - Márgenes de Marryto: ≥ 100 px a los lados y la imagen desde y 190; el título apenas pisa el borde de la imagen
   (como el 26, "así mejor los títulos") y nunca se achica.
 - Empieza ya con la cara de video y acaba antes de que vaya a apagar la cámara o cambie de camiseta.
+  10-dic: 34, 37, 40, 42–48 acababan aún con el gesto de ir a la cámara → 0,5–1 s antes; 41 empieza ya tocando la cámara.
 - Reacción completa con cámara rápida (≤ 1,6x) dentro de la canción del Short: 32-33, 36-37, 40–47 AGUA limpia desde
   30,126 s (coincidencia 0,94–0,95); 34-35 y 38-39 Celular do vovô desde 16,859 s (0,96); 48-49 y 50 llevan una canción
   que no tenemos: su propio audio (48-49 en bucle, dura 5,4 s).
@@ -29,6 +30,7 @@ P = RAIZ / "public/marryto"
 SHORT = {"32-33": "CmM4Ylrg7wk", "34-35": "SC6CQiSp_G4", "36-37": "gH3i50JfbPI", "38-39": "wGDJaYP7TCw", "40-41": "rxcz2EQForI",
          "42-43": "Hjv5TqMAEyY", "44-45": "JbOqHcz1k3Q", "46-47": "0Gr-1iJXdSw", "48-49": "KIy-Y5M-_eM", "50": "8KvNgcVfT9Y"}
 PROPIO48 = ("marryto/audio/md48-49.mp3", 0.0)
+SUPER = ("marryto/audio/canciones/super-funk.mp3", 26.084)  # 10-dic: la canción completa que mandó (= Short 48-49, coincidencia 0,94)
 DOS = "Toca 2 veces\nsi ves 2 personas"
 OJOS80 = "Toca 2 veces y\ncierra los ojos al 80%"
 OJOS_UN = "Toca 2 veces y\ncierra los ojos un 80%"
@@ -36,22 +38,22 @@ OJOS_UN = "Toca 2 veces y\ncierra los ojos un 80%"
 VIDEOS = {
     "d32": ("32-33", DOS, (0.5, 11.0), 7.31, AGUA),        # amarilla: mano en la barbilla → sorpresa → sonríe
     "d33": ("32-33", DOS, (13.5, 24.2), 7.31, AGUA),       # Milan: ya inclinado; acaba antes de levantarse (24,5)
-    "d34": ("34-35", OJOS80, (1.0, 11.6), 7.03, VOVO),     # Milan: ya sonriendo; corazón con las manos
+    "d34": ("34-35", OJOS80, (1.0, 10.6), 7.03, VOVO),     # Milan: ya sonriendo; corazón con las manos
     "d35": ("34-35", OJOS80, (14.0, 25.2), 7.03, VOVO),    # amarilla: ya sentado de frente (12–13,5 se da la vuelta)
     "d36": ("36-37", DOS, (2.0, 10.3), 7.31, AGUA),        # amarilla: ya con la cara de "oh"
-    "d37": ("36-37", DOS, (11.5, 22.9), 7.31, AGUA),       # Milan: manos juntas → manos en la cabeza
+    "d37": ("36-37", DOS, (11.5, 22.3), 7.31, AGUA),       # Milan: manos juntas → manos en la cabeza
     "d38": ("38-39", "Toca 2 veces y\nagita el móvil", (1.0, 12.2), 7.03, VOVO),   # Milan: con el móvil ya en la mano
     "d39": ("38-39", "Toca 2 veces y\nagita el móvil", (16.4, 27.6), 7.03, VOVO),  # amarilla: coge el móvil
-    "d40": ("40-41", OJOS_UN, (1.0, 11.8), 7.31, AGUA),    # amarilla
-    "d41": ("40-41", OJOS_UN, (13.0, 24.6), 7.31, AGUA),   # Milan: mano en la barbilla
-    "d42": ("42-43", DOS, (2.0, 13.6), 7.31, AGUA),        # Milan: mirando arriba
-    "d43": ("42-43", DOS, (16.2, 24.7), 7.31, AGUA),       # amarilla: ya sorprendido (16,0 aún se está girando)
-    "d44": ("44-45", "Toca 2 veces\nen el más listo", (1.0, 10.4), 7.31, AGUA),   # amarilla: mano en la cabeza, cuenta 1-2-3-4
-    "d45": ("44-45", "Toca 2 veces\nen el más listo", (12.5, 23.9), 7.31, AGUA),  # Milan: barbilla, mira arriba
-    "d46": ("46-47", OJOS_UN, (0.5, 12.1), 7.31, AGUA),    # Milan
-    "d47": ("46-47", OJOS_UN, (13.0, 24.0), 7.31, AGUA),   # amarilla
-    "d48": ("48-49", OJOS80, (0.5, 12.0), 7.31, PROPIO48),  # amarilla: con el móvil
-    "d49": ("48-49", OJOS80, (13.6, 25.2), 7.31, PROPIO48),  # Milan
+    "d40": ("40-41", OJOS_UN, (1.0, 11.1), 7.31, AGUA),    # amarilla
+    "d41": ("40-41", OJOS_UN, (15.2, 24.6), 7.31, AGUA),   # Milan: mano en la barbilla
+    "d42": ("42-43", DOS, (2.0, 12.6), 7.31, AGUA),        # Milan: mirando arriba
+    "d43": ("42-43", DOS, (16.2, 24.1), 7.31, AGUA),       # amarilla: ya sorprendido (16,0 aún se está girando)
+    "d44": ("44-45", "Toca 2 veces\nen el más listo", (1.0, 9.9), 7.31, AGUA),   # amarilla: mano en la cabeza, cuenta 1-2-3-4
+    "d45": ("44-45", "Toca 2 veces\nen el más listo", (12.5, 23.3), 7.31, AGUA),  # Milan: barbilla, mira arriba
+    "d46": ("46-47", OJOS_UN, (0.5, 11.5), 7.31, AGUA),    # Milan
+    "d47": ("46-47", OJOS_UN, (13.0, 23.4), 7.31, AGUA),   # amarilla
+    "d48": ("48-49", OJOS80, (0.5, 11.4), 7.31, SUPER),  # amarilla: con el móvil
+    "d49": ("48-49", OJOS80, (13.6, 25.2), 7.31, SUPER),  # Milan
 }
 # ancho de la imagen (px): grande como en 24–27 (~600–670 px de alto); desde y 190, centrada; el título pisa SOLAPE px su borde
 ANCHO = {"32-33": 700, "34-35": 680, "36-37": 680, "38-39": 700, "40-41": 760, "42-43": 860, "44-45": 720, "46-47": 820, "48-49": 880}
@@ -76,9 +78,9 @@ def aspecto(par):
 
 
 def material50():
-    """Clip del Short (desde su corte, 3,45 s) a 60 fps y su música apagada hasta el corte nuestro y entera después."""
+    """Clip del Short (su corte es en 3,483 s; desde 3,52 para que no se cuele ni un cuadro del chico, 10-dic) a 60 fps y su música apagada hasta el corte nuestro y entera después."""
     ej = P / "shorts/dic/ej50.mp4"
-    ff("-ss", "3.45", "-i", str(ej), "-t", "3.7", "-an", "-vf", "scale=1080:1920,fps=60", "-c:v", "libx264", "-crf", "15",
+    ff("-ss", "3.52", "-i", str(ej), "-t", "3.7", "-an", "-vf", "scale=1080:1920,fps=60", "-c:v", "libx264", "-crf", "15",
        "-preset", "fast", "-pix_fmt", "yuv420p", str(P / "material/d50-clip.mp4"))
     c = CORTE50
     ff("-i", str(ej), "-filter_complex",

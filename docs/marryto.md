@@ -544,3 +544,8 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - 50: su parte (se da la vuelta, "no, no", se encoge de hombros) desde 2,6 s hasta el golpe de 3,8 s de la música y ahí el
   clip del Short (`material/d50-clip.mp4`, con sus franjas negras como en el Short) con su título tapado y el nuestro en
   Cocogoose encima; la música va con paso bajo (apagada) hasta el corte y "rompe" entera en él (`audio/md50-rompe.mp3`).
+- **Correcciones 10-dic (Alejandro):** 34, 37, 40, 42–48 se veía el gesto de acercarse a apagar la cámara → acaban 0,5–1 s
+  antes (medido a 6 cuadros/s: cortar ANTES de que baje las manos o se incline, no solo antes del cambio de camiseta).
+  41 empieza ya tocando la cámara (15,2 s). 46-47 con la foto en alta que mandó (`material/orig/dic-46-47-alta.jpg`).
+  48-49 con Super Funk completa (`audio/canciones/super-funk.mp3` desde 26,084 s, la del Short). 50: en el clip se colaba
+  un cuadro del chico del Short (su corte es en 3,483 s) → el clip empieza en 3,52 s.

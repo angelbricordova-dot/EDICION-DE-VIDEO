@@ -10667,9 +10667,9 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 1.0,
-  "fin": 11.6,
+  "fin": 10.6,
   "duracion": 7.03,
-  "velocidad": 1.508,
+  "velocidad": 1.366,
   "titulo": "Toca 2 veces y\ncierra los ojos al 80%",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
@@ -10694,9 +10694,9 @@
    60,
    60
   ],
-  "frenteY": 780,
-  "ojosY": 896,
-  "ojosX": 481
+  "frenteY": 807,
+  "ojosY": 911,
+  "ojosX": 480
  },
  "d35": {
   "estilo": "superpuesto",
@@ -10802,9 +10802,9 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 11.5,
-  "fin": 22.9,
+  "fin": 22.3,
   "duracion": 7.31,
-  "velocidad": 1.56,
+  "velocidad": 1.477,
   "titulo": "Toca 2 veces\nsi ves 2 personas",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10829,9 +10829,9 @@
    60,
    60
   ],
-  "frenteY": 919,
-  "ojosY": 1025,
-  "ojosX": 504
+  "frenteY": 933,
+  "ojosY": 1026,
+  "ojosX": 503
  },
  "d38": {
   "estilo": "superpuesto",
@@ -10937,9 +10937,9 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 1.0,
-  "fin": 11.8,
+  "fin": 11.1,
   "duracion": 7.31,
-  "velocidad": 1.477,
+  "velocidad": 1.382,
   "titulo": "Toca 2 veces y\ncierra los ojos un 80%",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -10964,9 +10964,9 @@
    60,
    60
   ],
-  "frenteY": 776,
+  "frenteY": 778,
   "ojosY": 878,
-  "ojosX": 546
+  "ojosX": 544
  },
  "d41": {
   "estilo": "superpuesto",
@@ -10981,10 +10981,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 13.0,
+  "inicio": 15.2,
   "fin": 24.6,
   "duracion": 7.31,
-  "velocidad": 1.587,
+  "velocidad": 1.286,
   "titulo": "Toca 2 veces y\ncierra los ojos un 80%",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -11009,8 +11009,8 @@
    60,
    60
   ],
-  "frenteY": 840,
-  "ojosY": 929,
+  "frenteY": 839,
+  "ojosY": 928,
   "ojosX": 498
  },
  "d42": {
@@ -11027,9 +11027,9 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 2.0,
-  "fin": 13.6,
+  "fin": 12.6,
   "duracion": 7.31,
-  "velocidad": 1.587,
+  "velocidad": 1.45,
   "titulo": "Toca 2 veces\nsi ves 2 personas",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -11054,9 +11054,9 @@
    60,
    60
   ],
-  "frenteY": 799,
-  "ojosY": 891,
-  "ojosX": 524
+  "frenteY": 790,
+  "ojosY": 884,
+  "ojosX": 530
  },
  "d43": {
   "estilo": "superpuesto",
@@ -11072,9 +11072,9 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 16.2,
-  "fin": 24.7,
+  "fin": 24.1,
   "duracion": 7.31,
-  "velocidad": 1.163,
+  "velocidad": 1.081,
   "titulo": "Toca 2 veces\nsi ves 2 personas",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -11099,9 +11099,9 @@
    60,
    60
   ],
-  "frenteY": 878,
-  "ojosY": 1001,
-  "ojosX": 491
+  "frenteY": 886,
+  "ojosY": 1005,
+  "ojosX": 490
  },
  "d44": {
   "estilo": "superpuesto",
@@ -11117,9 +11117,9 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 1.0,
-  "fin": 10.4,
+  "fin": 9.9,
   "duracion": 7.31,
-  "velocidad": 1.286,
+  "velocidad": 1.218,
   "titulo": "Toca 2 veces\nen el más listo",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -11144,9 +11144,9 @@
    60,
    60
   ],
-  "frenteY": 821,
+  "frenteY": 820,
   "ojosY": 909,
-  "ojosX": 480
+  "ojosX": 478
  },
  "d45": {
   "estilo": "superpuesto",
@@ -11162,9 +11162,9 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 12.5,
-  "fin": 23.9,
+  "fin": 23.3,
   "duracion": 7.31,
-  "velocidad": 1.56,
+  "velocidad": 1.477,
   "titulo": "Toca 2 veces\nen el más listo",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/agua-nivelada.mp3",
@@ -11189,9 +11189,9 @@
    60,
    60
   ],
-  "frenteY": 825,
+  "frenteY": 824,
   "ojosY": 968,
-  "ojosX": 503
+  "ojosX": 502
  },
  "d46": {
   "estilo": "superpuesto",
@@ -11207,52 +11207,7 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 0.5,
-  "fin": 12.1,
-  "duracion": 7.31,
-  "velocidad": 1.587,
-  "titulo": "Toca 2 veces y\ncierra los ojos un 80%",
-  "sinTexto": false,
-  "audio": "marryto/audio/canciones/agua-nivelada.mp3",
-  "audioDesde": 30.126,
-  "audioBucle": false,
-  "coco": true,
-  "caraX": 540,
-  "caraY": 900,
-  "caraAncho": 300,
-  "textoTam": 56,
-  "zoomMax": 1,
-  "fondoArriba": "#262526",
-  "imagen": "marryto/material/dic-46-47.jpg",
-  "caja": [
-   130,
-   190,
-   820
-  ],
-  "imgAspecto": 0.725,
-  "textoY": 764,
-  "textoMargen": [
-   60,
-   60
-  ],
-  "frenteY": 878,
-  "ojosY": 952,
-  "ojosX": 507
- },
- "d47": {
-  "estilo": "superpuesto",
-  "short": "0Gr-1iJXdSw",
-  "rojo": "",
-  "recorte": [
-   0,
-   0,
-   1080,
-   1920
-  ],
-  "bajar": 0,
-  "desplazar": true,
-  "separacion": 70,
-  "inicio": 13.0,
-  "fin": 24.0,
+  "fin": 11.5,
   "duracion": 7.31,
   "velocidad": 1.505,
   "titulo": "Toca 2 veces y\ncierra los ojos un 80%",
@@ -11273,15 +11228,60 @@
    190,
    820
   ],
-  "imgAspecto": 0.725,
-  "textoY": 764,
+  "imgAspecto": 0.6899,
+  "textoY": 736,
   "textoMargen": [
    60,
    60
   ],
-  "frenteY": 835,
-  "ojosY": 934,
-  "ojosX": 511
+  "frenteY": 877,
+  "ojosY": 951,
+  "ojosX": 509
+ },
+ "d47": {
+  "estilo": "superpuesto",
+  "short": "0Gr-1iJXdSw",
+  "rojo": "",
+  "recorte": [
+   0,
+   0,
+   1080,
+   1920
+  ],
+  "bajar": 0,
+  "desplazar": true,
+  "separacion": 70,
+  "inicio": 13.0,
+  "fin": 23.4,
+  "duracion": 7.31,
+  "velocidad": 1.423,
+  "titulo": "Toca 2 veces y\ncierra los ojos un 80%",
+  "sinTexto": false,
+  "audio": "marryto/audio/canciones/agua-nivelada.mp3",
+  "audioDesde": 30.126,
+  "audioBucle": false,
+  "coco": true,
+  "caraX": 540,
+  "caraY": 900,
+  "caraAncho": 300,
+  "textoTam": 56,
+  "zoomMax": 1,
+  "fondoArriba": "#262526",
+  "imagen": "marryto/material/dic-46-47.jpg",
+  "caja": [
+   130,
+   190,
+   820
+  ],
+  "imgAspecto": 0.6899,
+  "textoY": 736,
+  "textoMargen": [
+   60,
+   60
+  ],
+  "frenteY": 834,
+  "ojosY": 933,
+  "ojosX": 508
  },
  "d48": {
   "estilo": "superpuesto",
@@ -11297,14 +11297,14 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 0.5,
-  "fin": 12.0,
+  "fin": 11.4,
   "duracion": 7.31,
-  "velocidad": 1.573,
+  "velocidad": 1.491,
   "titulo": "Toca 2 veces y\ncierra los ojos al 80%",
   "sinTexto": false,
-  "audio": "marryto/audio/md48-49.mp3",
-  "audioDesde": 0.0,
-  "audioBucle": true,
+  "audio": "marryto/audio/canciones/super-funk.mp3",
+  "audioDesde": 26.084,
+  "audioBucle": false,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
@@ -11324,9 +11324,9 @@
    60,
    60
   ],
-  "frenteY": 853,
+  "frenteY": 856,
   "ojosY": 940,
-  "ojosX": 509
+  "ojosX": 510
  },
  "d49": {
   "estilo": "superpuesto",
@@ -11347,9 +11347,9 @@
   "velocidad": 1.587,
   "titulo": "Toca 2 veces y\ncierra los ojos al 80%",
   "sinTexto": false,
-  "audio": "marryto/audio/md48-49.mp3",
-  "audioDesde": 0.0,
-  "audioBucle": true,
+  "audio": "marryto/audio/canciones/super-funk.mp3",
+  "audioDesde": 26.084,
+  "audioBucle": false,
   "coco": true,
   "caraX": 540,
   "caraY": 900,
