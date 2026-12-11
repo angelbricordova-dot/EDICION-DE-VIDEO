@@ -561,3 +561,15 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - 38: tramo 1,0 → **2,6** s (ya riéndose con el móvil). 39: 16,4–27,6 → **17,4–27,3** s.
 - 38-39 con **fondo blanco** arriba (`FONDO_PAR` en `diciembre32.py`); el resto de 32-49 sigue gris #262526.
 - Versiones anteriores en `out/marryto/enviar/diciembre/versiones-anteriores/10dic-38-39-negro/`.
+
+## Diciembre 51–66 (11-dic)
+- Drive (misma carpeta): Video 51-52 … 65-66 (hay más hasta el 79-80). Brutos en `public/marryto/proxies/vd<par>.mp4`.
+- Ejemplos (Doc = enlace): 51-52 LgDrdzHpzMk "Lee esto" (Short del propio Marryto; Doc: "en el 1. Mamá ponga PAPÁ y las letras
+  de otro color") · 53-54 dTRoYpQkG7w "El profesor:" (Verdadero o Falso; Doc: "Atento al zoom") · 55-56 yyozLR8WzZo
+  "¿Cuántos 3 ves?" + "Yo viendo 3:" · 57-58 CJWBhchq9g0 ladrillo de LEGO "¿Dónde lo esconderías?" · 59-60 iV3YcuwPEVw
+  "VALES MAS DE LO QUE TE IMAGINAS" estirado, "Toca 2 veces y mira por el agujero del cargador" · 61-62 _4d2AUzfYiA Luffy
+  "agita el móvil" · 63-64 2Zhp_aQWDz4 "encuentra el último objetivo" · 65-66 kwQbUsQMJlQ "Encuentra las 4 diferencias".
+- Imágenes: `scripts/marryto/material_dic51.py` (51-52 y 59-60 redibujadas en alta; el resto recortes de la miniatura,
+  65-66 con el marco azul cerrado por abajo). Config: `scripts/marryto/diciembre51.py` (fondo gris; 61-62 blanco por ser oscura).
+- Tramos con la regla estricta del 11-dic (medidos a 5 cuadros/s). 65-66 trae 4 tomas: se usan las 2.ª de cada camiseta.
+- Canciones: pendientes de los Shorts (.rar de Alejandro); mientras, AGUA provisional.

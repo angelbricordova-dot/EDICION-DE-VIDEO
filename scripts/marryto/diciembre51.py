@@ -1,0 +1,102 @@
+"""Marryto diciembre 51–66 (11-dic): config en videos.json (claves d51…d66).
+
+Mismo formato que 32–49 (diciembre32.py): imagen sobre una banda de color desde y 190, márgenes ≥ 100 px, título
+en Cocogoose pisando 20 px su borde y su video bajado debajo. Reglas que se aplican desde el principio:
+- **No se ve NUNCA cómo empieza a reaccionar ni el final** (11-dic, Marryto, lo repite desde el día 1): cada tramo
+  empieza con la cara ya en pleno gesto y acaba antes de que relaje la cara o vaya a apagar la cámara (medido a 5 cuadros/s).
+- Fondo de la banda: gris #262526 detrás de imágenes claras; blanco detrás de las oscuras (38-39, 11-dic: "ponlo en
+  blanco para que haga más contraste").
+- Reacción completa con cámara rápida (≤ 1,6x) dentro de la canción del Short.
+- 51-52: el ejemplo es un Short del propio Marryto ("Lee esto"); Doc: en el 1. "Mamá" → PAPÁ y letras de otro color.
+- 65-66: el bruto trae 4 tomas; se usan las que cuentan las diferencias (2.ª morada y 2.ª roja).
+
+    python3 scripts/marryto/material_dic51.py && python3 scripts/marryto/diciembre51.py
+"""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from diciembre19 import AGUA, VOVO, base, enlazar  # noqa: E402,F401
+
+RAIZ = Path(__file__).resolve().parents[2]
+P = RAIZ / "public/marryto"
+SHORT = {"51-52": "LgDrdzHpzMk", "53-54": "dTRoYpQkG7w", "55-56": "yyozLR8WzZo", "57-58": "CJWBhchq9g0",
+         "59-60": "iV3YcuwPEVw", "61-62": "_4d2AUzfYiA", "63-64": "2Zhp_aQWDz4", "65-66": "kwQbUsQMJlQ"}
+# canción y duración de cada Short (se miden con buscar_cancion.py cuando llegan los Shorts)
+CANCION = {}
+DUR = {}
+CARGADOR = "Toca 2 veces y mira\npor el agujero del cargador"
+AGITA = "Toca 2 veces y\nagita el móvil"
+OBJETIVO = "Toca 2 veces y encuentra\nel último objetivo"
+DIF = "Encuentra las\n4 diferencias"
+# clave: (par, título, (desde, hasta) del bruto). Primera toma = morada (Vikings) salvo 55-56/59-60/63-64 (roja primero).
+VIDEOS = {
+    "d51": ("51-52", "", (1.2, 8.2)),             # morada: mano en la barbilla, cuenta, sorpresa, señala
+    "d52": ("51-52", "", (11.6, 22.6)),           # roja: barbilla → sorpresa → corazón → manos juntas
+    "d53": ("53-54", "El profesor:", (1.6, 10.0)),     # morada: cara de "oh", manos a la cabeza
+    "d54": ("53-54", "El profesor:", (13.4, 22.9)),    # roja: desde que sube las manos
+    "d55": ("55-56", "Yo viendo 3:", (2.4, 10.6)),     # roja: ya contando con los dedos
+    "d56": ("55-56", "Yo viendo 3:", (14.4, 23.7)),    # morada: cabeza ladeada, cuenta, mueca
+    "d57": ("57-58", "", (0.4, 8.6)),             # morada: con la gorra, se la quita (lo esconde en el pelo)
+    "d58": ("57-58", "", (10.8, 19.5)),           # roja: cara de pillo, "shh", se encoge de hombros
+    "d59": ("59-60", CARGADOR, (4.0, 12.4)),      # roja: ya mirando por el agujero
+    "d60": ("59-60", CARGADOR, (18.0, 27.9)),     # morada: mirando → sorpresa → grito
+    "d61": ("61-62", AGITA, (1.4, 9.8)),          # morada: ya sonriendo al móvil, lo agita
+    "d62": ("61-62", AGITA, (12.6, 21.5)),        # roja: desde la cara de sorpresa
+    "d63": ("63-64", OBJETIVO, (1.2, 9.7)),       # roja: barbilla, cuenta 1-2-3-4
+    "d64": ("63-64", OBJETIVO, (13.6, 23.3)),     # morada: desde el grito
+    "d65": ("65-66", DIF, (10.2, 18.7)),          # morada (2.ª toma): cuenta 1-2-3-4
+    "d66": ("65-66", DIF, (37.8, 45.8)),          # roja (2.ª toma): cuenta y manos a la cabeza
+}
+ANCHO = {"51-52": 580, "53-54": 880, "55-56": 760, "57-58": 640, "59-60": 700, "61-62": 660, "63-64": 760, "65-66": 880}
+ARRIBA = 190
+SOLAPE = 20
+TAM = 64
+TAM_PAR = {"59-60": 56}
+FONDO = "#262526"
+FONDO_PAR = {"61-62": "#fff"}  # imagen oscura (Luffy): banda blanca para que contraste
+SEP = 70
+VEL_MAX = 1.6
+
+
+def aspecto(par):
+    from PIL import Image
+    im = Image.open(P / f"material/dic-{par}.jpg")
+    return im.height / im.width
+
+
+def main():
+    ruta = RAIZ / "src/marryto/videos.json"
+    d = json.loads(ruta.read_text())
+    for clave, (par, titulo, (desde, hasta)) in VIDEOS.items():
+        if enlazar(clave, par) is False or not (P / f"material/dic-{par}.jpg").exists():
+            print(clave, "falta material")
+            continue
+        cancion = CANCION.get(par, AGUA)
+        dur = DUR.get(par, 7.31)
+        if par not in CANCION:
+            print(clave, "AVISO: canción provisional (AGUA) hasta tener el Short")
+        v = base("19", desde, hasta, dur, cancion, titulo)
+        v["short"] = SHORT[par]
+        if v["velocidad"] > VEL_MAX:
+            print(clave, "AVISO velocidad", v["velocidad"])
+        tam = TAM_PAR.get(par, TAM)
+        asp = aspecto(par)
+        ancho = ANCHO[par]
+        alto = round(ancho * asp)
+        texto_y = ARRIBA + alto - SOLAPE
+        v.update({"desplazar": True, "fondoArriba": FONDO_PAR.get(par, FONDO), "separacion": SEP,
+                  "imagen": f"marryto/material/dic-{par}.jpg", "caja": [(1080 - ancho) // 2, ARRIBA, ancho],
+                  "imgAspecto": round(asp, 4), "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
+        previo = d.get(clave, {})
+        if previo.get("frenteY") and previo.get("inicio") == desde:
+            v.update({k: previo[k] for k in ("frenteY", "ojosY", "ojosX")})
+        d[clave] = v
+        print(clave, f"{desde}–{hasta} a {v['velocidad']}x = {dur} s", "imagen", ancho, "→", ARRIBA + alto,
+              "frente", v.get("frenteY"))
+    ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
