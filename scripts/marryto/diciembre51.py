@@ -39,7 +39,7 @@ DIF = "Encuentra las\n4 diferencias"
 # clave: (par, título, (desde, hasta) del bruto). Primera toma = morada (Vikings) salvo 55-56/59-60/63-64 (roja primero).
 VIDEOS = {
     "d51": ("51-52", "", (1.2, 8.2)),             # morada: mano en la barbilla, cuenta, sorpresa, señala
-    "d52": ("51-52", "", (11.6, 22.6)),           # roja: barbilla → sorpresa → corazón → manos juntas
+    "d52": ("51-52", "", (12.6, 22.6)),           # roja: ya con la sorpresa (hasta 12,4 cara normal) → corazón → manos juntas
     "d53": ("53-54", "El profesor:", (1.6, 10.0)),     # morada: cara de "oh", manos a la cabeza
     "d54": ("53-54", "El profesor:", (14.0, 22.6)),    # roja: ya con las manos en la cabeza (cabe a 1,6x en 5,38 s)
     "d55": ("55-56", "Yo viendo 3:", (2.4, 10.6)),     # roja: ya contando con los dedos

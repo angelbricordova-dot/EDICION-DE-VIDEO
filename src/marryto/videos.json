@@ -11490,10 +11490,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 11.6,
+  "inicio": 12.6,
   "fin": 22.6,
   "duracion": 7.03,
-  "velocidad": 1.565,
+  "velocidad": 1.422,
   "titulo": "",
   "sinTexto": true,
   "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
@@ -11519,8 +11519,8 @@
    60
   ],
   "frenteY": 849,
-  "ojosY": 950,
-  "ojosX": 528
+  "ojosY": 949,
+  "ojosX": 526
  },
  "d53": {
   "estilo": "superpuesto",

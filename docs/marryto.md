@@ -572,4 +572,10 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - Imágenes: `scripts/marryto/material_dic51.py` (51-52 y 59-60 redibujadas en alta; el resto recortes de la miniatura,
   65-66 con el marco azul cerrado por abajo). Config: `scripts/marryto/diciembre51.py` (fondo gris; 61-62 blanco por ser oscura).
 - Tramos con la regla estricta del 11-dic (medidos a 5 cuadros/s). 65-66 trae 4 tomas: se usan las 2.ª de cada camiseta.
-- Canciones: pendientes de los Shorts (.rar de Alejandro); mientras, AGUA provisional.
+- Shorts en .rar (11-dic) → `shorts/dic/ej<par>.mp4` (nombres por título). Canciones: 51-52 y 61-62 Celular do vovô
+  (7,03 s), 59-60 AGUA (7,31 s); el resto su propio audio (solo música): 53-54 5,38 s, 55-56 6,24 s, 57-58 5,15 s (subido
+  de −16 a −11 LUFS, `md57-58-nivel.mp3`), 63-64 y 65-66 la misma canción ("uno, dos, tres… soba que soba", 6,73 s).
+  54 y 58 recortados lo justo para caber a 1,6x. 52 empieza en 12,6 s (hasta 12,4 tenía la cara normal: revisado en el render).
+- 53-54 "Atento al zoom": en el Short la cara del profesor sale grande (fijo, no animado) → su video a 1,5x
+  (`escalaVideo` > 1 en `Reaccion.tsx`: frente justo bajo el título, centrado en los ojos) con proxy 1620×2880 del 4K
+  (`vd53-54-hd.mp4`, `proxyHD`).
