@@ -287,6 +287,11 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
     y = Math.min(finImg, Math.max(0, finTodo + SEP - v.frenteY * s) + (v.bajarVideo ?? 0));
     if (s < 1) y = Math.max(y, 1920 - 1920 * s); // pegado abajo: nunca queda hueco debajo
     x = (1080 - 1080 * s) / 2;
+    if (s > 1) {
+      // 11-dic, 53-54 ("atento al zoom"): cara grande como el Short; la frente justo bajo el título y centrado en sus ojos
+      y = Math.max(1920 - 1920 * s, Math.min(finImg, finTodo + SEP - v.frenteY * s + (v.bajarVideo ?? 0)));
+      x = Math.min(0, Math.max(1080 - 1080 * s, 540 - (v.ojosX ?? 540) * s));
+    }
   } else if (v.frenteY) {
     // 9-nov: nunca tapar ojos y SEPARACIÓN con la frente, medido cuadro a cuadro (lo más alto que llega)
     const SEP = v.separacion ?? 60;

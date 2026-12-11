@@ -23,9 +23,15 @@ RAIZ = Path(__file__).resolve().parents[2]
 P = RAIZ / "public/marryto"
 SHORT = {"51-52": "LgDrdzHpzMk", "53-54": "dTRoYpQkG7w", "55-56": "yyozLR8WzZo", "57-58": "CJWBhchq9g0",
          "59-60": "iV3YcuwPEVw", "61-62": "_4d2AUzfYiA", "63-64": "2Zhp_aQWDz4", "65-66": "kwQbUsQMJlQ"}
-# canción y duración de cada Short (se miden con buscar_cancion.py cuando llegan los Shorts)
-CANCION = {}
-DUR = {}
+# canción de cada Short (buscar_cancion.py, 11-dic con el .rar de Alejandro): 51-52 y 61-62 Celular do vovô (0,96),
+# 59-60 AGUA (0,94); el resto son canciones que no tenemos → el audio del propio Short (es solo música).
+# 63-64 y 65-66 llevan la misma ("uno, dos, tres… soba que soba"): la del 65-66, que es más larga.
+PROPIO = {par: (f"marryto/audio/md{par}.mp3", 0.0) for par in ("53-54", "55-56", "65-66")}
+CANCION = {"51-52": VOVO, "61-62": VOVO, "59-60": AGUA, **PROPIO, "63-64": PROPIO["65-66"],
+           "57-58": ("marryto/audio/md57-58-nivel.mp3", 0.0)}  # 57-58 venía bajo (−16 LUFS): subido a −11
+DUR = {"51-52": 7.03, "61-62": 7.03, "59-60": 7.31, "53-54": 5.38, "55-56": 6.24, "57-58": 5.15, "63-64": 6.73, "65-66": 6.73}
+# 53-54, Doc "Atento al zoom": en el Short la cara del profesor sale grande → su video ampliado 1,5x (proxy 1620×2880 del 4K)
+ZOOM = {"53-54": 1.5}
 CARGADOR = "Toca 2 veces y mira\npor el agujero del cargador"
 AGITA = "Toca 2 veces y\nagita el móvil"
 OBJETIVO = "Toca 2 veces y encuentra\nel último objetivo"
@@ -35,11 +41,11 @@ VIDEOS = {
     "d51": ("51-52", "", (1.2, 8.2)),             # morada: mano en la barbilla, cuenta, sorpresa, señala
     "d52": ("51-52", "", (11.6, 22.6)),           # roja: barbilla → sorpresa → corazón → manos juntas
     "d53": ("53-54", "El profesor:", (1.6, 10.0)),     # morada: cara de "oh", manos a la cabeza
-    "d54": ("53-54", "El profesor:", (13.4, 22.9)),    # roja: desde que sube las manos
+    "d54": ("53-54", "El profesor:", (14.0, 22.6)),    # roja: ya con las manos en la cabeza (cabe a 1,6x en 5,38 s)
     "d55": ("55-56", "Yo viendo 3:", (2.4, 10.6)),     # roja: ya contando con los dedos
     "d56": ("55-56", "Yo viendo 3:", (14.4, 23.7)),    # morada: cabeza ladeada, cuenta, mueca
     "d57": ("57-58", "", (0.4, 8.6)),             # morada: con la gorra, se la quita (lo esconde en el pelo)
-    "d58": ("57-58", "", (10.8, 19.5)),           # roja: cara de pillo, "shh", se encoge de hombros
+    "d58": ("57-58", "", (11.0, 19.2)),           # roja: cara de pillo, "shh", se encoge de hombros
     "d59": ("59-60", CARGADOR, (4.0, 12.4)),      # roja: ya mirando por el agujero
     "d60": ("59-60", CARGADOR, (18.0, 27.9)),     # morada: mirando → sorpresa → grito
     "d61": ("61-62", AGITA, (1.4, 9.8)),          # morada: ya sonriendo al móvil, lo agita
@@ -89,6 +95,8 @@ def main():
         v.update({"desplazar": True, "fondoArriba": FONDO_PAR.get(par, FONDO), "separacion": SEP,
                   "imagen": f"marryto/material/dic-{par}.jpg", "caja": [(1080 - ancho) // 2, ARRIBA, ancho],
                   "imgAspecto": round(asp, 4), "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
+        if par in ZOOM:
+            v.update({"escalaVideo": ZOOM[par], "proxyHD": True})
         previo = d.get(clave, {})
         if previo.get("frenteY") and previo.get("inicio") == desde:
             v.update({k: previo[k] for k in ("frenteY", "ojosY", "ojosX")})
