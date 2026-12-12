@@ -12175,10 +12175,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 1.6,
+  "inicio": 2.0,
   "fin": 9.3,
   "duracion": 5.48,
-  "velocidad": 1.405,
+  "velocidad": 1.332,
   "titulo": "Si eres un jugador de\nMinecraft de verdad,\nencuentra el error.\nSolo 1% puede",
   "sinTexto": false,
   "audio": "marryto/audio/md67-68-nivel.mp3",
@@ -12203,9 +12203,9 @@
    60,
    60
   ],
-  "frenteY": 906,
+  "frenteY": 905,
   "ojosY": 1008,
-  "ojosX": 559
+  "ojosX": 562
  },
  "d68": {
   "estilo": "superpuesto",
@@ -12265,10 +12265,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 0.4,
+  "inicio": 0.9,
   "fin": 8.6,
   "duracion": 5.17,
-  "velocidad": 1.586,
+  "velocidad": 1.489,
   "titulo": "Yo: 100%",
   "sinTexto": false,
   "audio": "marryto/audio/md69-70-nivel.mp3",
@@ -12293,9 +12293,9 @@
    60,
    60
   ],
-  "frenteY": 858,
-  "ojosY": 971,
-  "ojosX": 527
+  "frenteY": 905,
+  "ojosY": 987,
+  "ojosX": 529
  },
  "d70": {
   "estilo": "superpuesto",

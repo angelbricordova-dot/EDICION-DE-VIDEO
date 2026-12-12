@@ -36,9 +36,9 @@ DINERO = "X: Quieres dinero??\nYo:"
 ULTIMO = "Toca 2 veces y encuentra\nel último objeto"
 # primera toma: roja en 67-68/73-74/77-78; amarilla en 69-70/71-72/75-76/79-80
 VIDEOS = {
-    "d67": ("67-68", MINE, (1.6, 9.3)),       # roja: mano en la barbilla, cara de listo, cuenta con las manos
+    "d67": ("67-68", MINE, (2.0, 9.3)),       # roja: ya con los ojos cerrados de listo, cara de listo, cuenta con las manos
     "d68": ("67-68", MINE, (12.0, 18.0)),     # amarilla: dedos en la sien, señala, se ríe
-    "d69": ("69-70", CIEN, (0.4, 8.6)),       # amarilla: se señala la cabeza, presume
+    "d69": ("69-70", CIEN, (0.9, 8.6)),       # amarilla: se señala la cabeza, presume
     "d70": ("69-70", CIEN, (10.4, 17.4)),     # roja: dedos en las sienes, presume
     "d71": ("71-72", GIRA, (2.6, 10.6)),      # amarilla: ya girando el móvil → 😮 mano en la cara
     "d72": ("71-72", GIRA, (13.0, 23.7)),     # roja: gira el móvil, se tapa la cara, grita
