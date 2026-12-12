@@ -34,7 +34,7 @@ export type Video = {
   proxyHD?: boolean; // con mucho zoom: proxy 1440×2560 (v<n>-hd.mp4) para que no se vea borroso
   // 13-nov (referencia del 43): SIN zoom, el video se DESPLAZA hacia abajo y la imagen va grande a todo
   // el ancho arriba (tapa la parte de arriba del video); su frente queda debajo del texto con separación
-  desplazar?: boolean; escalaVideo?: number;
+  desplazar?: boolean; escalaVideo?: number; zoomProg?: [number, number]; // zoom progresivo de su video (53-54)
   velocidad?: number; // con duracion: cámara rápida (p. ej. 1.5)
   audioBucle?: boolean; // 2-dic: la canción del Short dura menos que la reacción → se repite como el Short en bucle
   sinBanda?: boolean; // 2-dic: imagen flotando sobre su video a pantalla completa, como el Short (sin banda blanca/negra)
@@ -287,7 +287,18 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
     y = Math.min(finImg, Math.max(0, finTodo + SEP - v.frenteY * s) + (v.bajarVideo ?? 0));
     if (s < 1) y = Math.max(y, 1920 - 1920 * s); // pegado abajo: nunca queda hueco debajo
     x = (1080 - 1080 * s) / 2;
-    if (s > 1) {
+    if (v.zoomProg) {
+      // 12-dic, 53-54 ("zoom in smooth progresivo" como el Short): de s0 a s1 durante todo el video, anclado en sus
+      // ojos (no se mueven en pantalla); al empezar, la frente justo bajo el título
+      const [s0, s1] = v.zoomProg;
+      const u = clamp01(t / v.duracion);
+      const k = 0.5 * (u + (0.5 - 0.5 * Math.cos(Math.PI * u))); // casi lineal, suave al arrancar y al parar
+      s = lerp(s0, s1, k);
+      const ojosY = v.ojosY ?? v.frenteY + 90;
+      const y0 = Math.min(finImg, finTodo + SEP - v.frenteY * s0 + (v.bajarVideo ?? 0));
+      y = Math.max(1920 - 1920 * s, y0 + ojosY * s0 - ojosY * s);
+      x = Math.min(0, Math.max(1080 - 1080 * s, 540 - (v.ojosX ?? 540) * s));
+    } else if (s > 1) {
       // 11-dic, 53-54 ("atento al zoom"): cara grande como el Short; la frente justo bajo el título y centrado en sus ojos
       y = Math.max(1920 - 1920 * s, Math.min(finImg, finTodo + SEP - v.frenteY * s + (v.bajarVideo ?? 0)));
       x = Math.min(0, Math.max(1080 - 1080 * s, 540 - (v.ojosX ?? 540) * s));

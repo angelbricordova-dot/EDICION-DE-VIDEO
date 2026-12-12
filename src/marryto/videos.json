@@ -11535,10 +11535,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 1.6,
+  "inicio": 2.9,
   "fin": 10.0,
   "duracion": 5.38,
-  "velocidad": 1.561,
+  "velocidad": 1.32,
   "titulo": "El profesor:",
   "sinTexto": false,
   "audio": "marryto/audio/md53-54.mp3",
@@ -11563,11 +11563,14 @@
    60,
    60
   ],
-  "escalaVideo": 1.5,
+  "zoomProg": [
+   1.15,
+   1.6
+  ],
   "proxyHD": true,
-  "frenteY": 897,
-  "ojosY": 987,
-  "ojosX": 537
+  "frenteY": 907,
+  "ojosY": 992,
+  "ojosX": 539
  },
  "d54": {
   "estilo": "superpuesto",
@@ -11610,7 +11613,10 @@
    60,
    60
   ],
-  "escalaVideo": 1.5,
+  "zoomProg": [
+   1.15,
+   1.6
+  ],
   "proxyHD": true,
   "frenteY": 936,
   "ojosY": 1023,

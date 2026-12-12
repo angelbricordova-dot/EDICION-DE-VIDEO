@@ -579,3 +579,9 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - 53-54 "Atento al zoom": en el Short la cara del profesor sale grande (fijo, no animado) → su video a 1,5x
   (`escalaVideo` > 1 en `Reaccion.tsx`: frente justo bajo el título, centrado en los ojos) con proxy 1620×2880 del 4K
   (`vd53-54-hd.mp4`, `proxyHD`).
+- **12-dic (Alejandro): 53-54 el zoom es progresivo**, no fijo ("va haciendo un zoom in smooth progresivo, solo hiciste un
+  zoom y ya"). Medido en el Short con ORB sobre la pared: ×1,0 → ×1,3–1,4 en 5 s. Ahora `zoomProg: [1.15, 1.6]` en
+  `Reaccion.tsx` (de s0 a s1 en todo el video, casi lineal y suave, anclado en los ojos; proxy 1800×3200 del 4K).
+  Lección: cuando el Doc dice "atento al zoom", medir si la cámara se mueve en el Short (no solo el encuadre).
+- 53 empieza en 2,9 s: "cuando ya tiene esta cara 😯 con las dos manos a su lado" (manos a los lados de la cabeza).
+  Versiones con zoom fijo en `versiones-anteriores/11dic-53-54-zoom-fijo/`.

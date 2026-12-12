@@ -30,8 +30,10 @@ PROPIO = {par: (f"marryto/audio/md{par}.mp3", 0.0) for par in ("53-54", "55-56",
 CANCION = {"51-52": VOVO, "61-62": VOVO, "59-60": AGUA, **PROPIO, "63-64": PROPIO["65-66"],
            "57-58": ("marryto/audio/md57-58-nivel.mp3", 0.0)}  # 57-58 venía bajo (−16 LUFS): subido a −11
 DUR = {"51-52": 7.03, "61-62": 7.03, "59-60": 7.31, "53-54": 5.38, "55-56": 6.24, "57-58": 5.15, "63-64": 6.73, "65-66": 6.73}
-# 53-54, Doc "Atento al zoom": en el Short la cara del profesor sale grande → su video ampliado 1,5x (proxy 1620×2880 del 4K)
-ZOOM = {"53-54": 1.5}
+# 53-54, Doc "Atento al zoom": en el Short la cámara hace un zoom in suave y progresivo (medido con ORB sobre la pared:
+# ×1,0 → ×1,3–1,4 en 5 s). 12-dic, Alejandro: "va haciendo un zoom in smooth progresivo, solo hiciste un zoom y ya" →
+# su video de ×1,15 a ×1,6 durante todo el video, anclado en los ojos (proxy 1800×3200 del 4K para que no pierda nitidez)
+ZOOM = {"53-54": (1.15, 1.6)}
 CARGADOR = "Toca 2 veces y mira\npor el agujero del cargador"
 AGITA = "Toca 2 veces y\nagita el móvil"
 OBJETIVO = "Toca 2 veces y encuentra\nel último objetivo"
@@ -40,7 +42,7 @@ DIF = "Encuentra las\n4 diferencias"
 VIDEOS = {
     "d51": ("51-52", "", (1.2, 8.2)),             # morada: mano en la barbilla, cuenta, sorpresa, señala
     "d52": ("51-52", "", (12.6, 22.6)),           # roja: ya con la sorpresa (hasta 12,4 cara normal) → corazón → manos juntas
-    "d53": ("53-54", "El profesor:", (1.6, 10.0)),     # morada: cara de "oh", manos a la cabeza
+    "d53": ("53-54", "El profesor:", (2.9, 10.0)),     # morada: 12-dic, ya con la cara 😯 y las dos manos a los lados de la cabeza
     "d54": ("53-54", "El profesor:", (14.0, 22.6)),    # roja: ya con las manos en la cabeza (cabe a 1,6x en 5,38 s)
     "d55": ("55-56", "Yo viendo 3:", (2.4, 10.6)),     # roja: ya contando con los dedos
     "d56": ("55-56", "Yo viendo 3:", (14.4, 23.7)),    # morada: cabeza ladeada, cuenta, mueca
@@ -96,7 +98,7 @@ def main():
                   "imagen": f"marryto/material/dic-{par}.jpg", "caja": [(1080 - ancho) // 2, ARRIBA, ancho],
                   "imgAspecto": round(asp, 4), "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
         if par in ZOOM:
-            v.update({"escalaVideo": ZOOM[par], "proxyHD": True})
+            v.update({"zoomProg": list(ZOOM[par]), "proxyHD": True})
         previo = d.get(clave, {})
         if previo.get("frenteY") and previo.get("inicio") == desde:
             v.update({k: previo[k] for k in ("frenteY", "ojosY", "ojosX")})
