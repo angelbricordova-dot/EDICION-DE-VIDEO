@@ -585,3 +585,15 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   Lección: cuando el Doc dice "atento al zoom", medir si la cámara se mueve en el Short (no solo el encuadre).
 - 53 empieza en 2,9 s: "cuando ya tiene esta cara 😯 con las dos manos a su lado" (manos a los lados de la cabeza).
   Versiones con zoom fijo en `versiones-anteriores/11dic-53-54-zoom-fijo/`.
+
+## Diciembre 67–80 (12-dic)
+
+- Scripts: `scripts/marryto/material_dic67.py` (recortes, tabla del cerebro, imagen del 73-74) y `diciembre67.py` (config).
+- 69-70, Doc "YO: 100%": tabla redibujada en alta con círculo rojo en "M = 100%"; título "Yo: 100%".
+- 73-74, Doc "NO HAGAS LA MISMA IMAGEN, pero parecida": Canva sin créditos y Adobe sin generación → escena propia en
+  vectores (`scripts/marryto/escena_seis_73.html`, captura con Playwright a 1000×1090 →
+  `public/marryto/material/orig/dic-73-74-base.jpg`): chico con cartel 3×3 de 6 en un paseo de playa y 6 escondidos.
+- Margen extra abajo (`RELLENO`) en 69-70, 77-78 y en la escena del 73-74 para que el título (que pisa 20 px la imagen)
+  no tape la última fila / "si, claro.".
+- Canciones: 73-74 y 75-76 Celular do vovô (7,03 s); 71-72, 77-78, 79-80 "soba que soba" (audio del 65-66, 6,73 s);
+  67-68 (5,48 s) y 69-70 (5,17 s) audio propio del Short subido a −11 LUFS (`md<par>-nivel.mp3`).

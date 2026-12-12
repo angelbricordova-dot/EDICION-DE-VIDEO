@@ -19,9 +19,13 @@ RAIZ = Path(__file__).resolve().parents[2]
 P = RAIZ / "public/marryto"
 SHORT = {"67-68": "T0hC0gYi8aU", "69-70": "5xyUCDh7crU", "71-72": "3m0fCt11na0", "73-74": "AZOP7cxRkJg",
          "75-76": "L0vS_A7XSe4", "77-78": "ZCM_gpSH-j8", "79-80": "ObC-cJLWQ3A"}
-# canciones: pendientes del .rar de Alejandro (buscar_cancion.py); mientras, AGUA provisional
-CANCION = {}
-DUR = {}
+# canciones (buscar_cancion.py + whisper, 12-dic, .rar de Alejandro): 73-74 y 75-76 Celular do vovô (0,96);
+# 71-72, 77-78 y 79-80 la de "uno, dos, tres… soba que soba" (la misma del 65-66, que es la más larga);
+# 67-68 y 69-70 canciones que no tenemos → audio del propio Short (solo música), subido a −11 LUFS (venían a −14/−16)
+SOBA = ("marryto/audio/md65-66.mp3", 0.0)
+CANCION = {"73-74": VOVO, "75-76": VOVO, "71-72": SOBA, "77-78": SOBA, "79-80": SOBA,
+           "67-68": ("marryto/audio/md67-68-nivel.mp3", 0.0), "69-70": ("marryto/audio/md69-70-nivel.mp3", 0.0)}
+DUR = {"73-74": 7.03, "75-76": 7.03, "71-72": 6.73, "77-78": 6.73, "79-80": 6.73, "67-68": 5.48, "69-70": 5.17}
 ZOOM = {}
 MINE = "Si eres un jugador de\nMinecraft de verdad,\nencuentra el error.\nSolo 1% puede"
 CIEN = "Yo: 100%"
@@ -34,10 +38,10 @@ ULTIMO = "Toca 2 veces y encuentra\nel último objeto"
 VIDEOS = {
     "d67": ("67-68", MINE, (1.6, 9.3)),       # roja: mano en la barbilla, cara de listo, cuenta con las manos
     "d68": ("67-68", MINE, (12.0, 18.0)),     # amarilla: dedos en la sien, señala, se ríe
-    "d69": ("69-70", CIEN, (0.4, 9.2)),       # amarilla: se señala la cabeza, presume
+    "d69": ("69-70", CIEN, (0.4, 8.6)),       # amarilla: se señala la cabeza, presume
     "d70": ("69-70", CIEN, (10.4, 17.4)),     # roja: dedos en las sienes, presume
     "d71": ("71-72", GIRA, (2.6, 10.6)),      # amarilla: ya girando el móvil → 😮 mano en la cara
-    "d72": ("71-72", GIRA, (13.0, 23.8)),     # roja: gira el móvil, se tapa la cara, grita
+    "d72": ("71-72", GIRA, (13.0, 23.7)),     # roja: gira el móvil, se tapa la cara, grita
     "d73": ("73-74", SEIS, (1.5, 9.6)),       # roja: manos abiertas, cuenta, sonríe
     "d74": ("73-74", SEIS, (11.4, 19.8)),     # amarilla: dedos arriba, cuenta con los dedos
     "d75": ("75-76", OJOS, (0.6, 10.4)),      # amarilla: mano en la barbilla, entrecierra, 😮, señala
