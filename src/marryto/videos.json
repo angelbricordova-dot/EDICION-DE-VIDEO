@@ -11995,11 +11995,11 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 1.2,
-  "fin": 9.7,
+  "inicio": 2.9,
+  "fin": 9.63,
   "duracion": 6.73,
-  "velocidad": 1.263,
-  "titulo": "Toca 2 veces y encuentra\nel último objetivo",
+  "velocidad": 1.0,
+  "titulo": "Toca 2 veces y\nencuentra el\núltimo objetivo",
   "sinTexto": false,
   "audio": "marryto/audio/md65-66.mp3",
   "audioDesde": 0.0,
@@ -12024,8 +12024,8 @@
    60
   ],
   "frenteY": 922,
-  "ojosY": 1023,
-  "ojosX": 499
+  "ojosY": 1024,
+  "ojosX": 490
  },
  "d64": {
   "estilo": "superpuesto",
@@ -12041,10 +12041,10 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 13.6,
-  "fin": 23.3,
+  "fin": 20.33,
   "duracion": 6.73,
-  "velocidad": 1.441,
-  "titulo": "Toca 2 veces y encuentra\nel último objetivo",
+  "velocidad": 1.0,
+  "titulo": "Toca 2 veces y\nencuentra el\núltimo objetivo",
   "sinTexto": false,
   "audio": "marryto/audio/md65-66.mp3",
   "audioDesde": 0.0,
@@ -12068,9 +12068,9 @@
    60,
    60
   ],
-  "frenteY": 901,
-  "ojosY": 1010,
-  "ojosX": 513
+  "frenteY": 911,
+  "ojosY": 1029,
+  "ojosX": 527
  },
  "d65": {
   "estilo": "superpuesto",
@@ -12400,10 +12400,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 13.0,
-  "fin": 23.7,
+  "inicio": 12.5,
+  "fin": 19.23,
   "duracion": 6.73,
-  "velocidad": 1.59,
+  "velocidad": 1.0,
   "titulo": "Toca 2 veces y\ngira tu teléfono",
   "sinTexto": false,
   "audio": "marryto/audio/md65-66.mp3",
@@ -12428,9 +12428,9 @@
    60,
    60
   ],
-  "frenteY": 997,
-  "ojosY": 1075,
-  "ojosX": 505
+  "frenteY": 999,
+  "ojosY": 1071,
+  "ojosX": 504
  },
  "d73": {
   "estilo": "superpuesto",

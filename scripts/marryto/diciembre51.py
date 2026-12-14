@@ -36,7 +36,7 @@ DUR = {"51-52": 7.03, "61-62": 7.03, "59-60": 7.31, "53-54": 5.38, "55-56": 6.24
 ZOOM = {"53-54": (1.15, 1.6)}
 CARGADOR = "Toca 2 veces y mira\npor el agujero del cargador"
 AGITA = "Toca 2 veces y\nagita el móvil"
-OBJETIVO = "Toca 2 veces y encuentra\nel último objetivo"
+OBJETIVO = "Toca 2 veces y\nencuentra el\núltimo objetivo"  # 14-dic: en 2 líneas largas se cortaba al subirlo a YT
 DIF = "Encuentra las\n4 diferencias"
 # clave: (par, título, (desde, hasta) del bruto). Primera toma = morada (Vikings) salvo 55-56/59-60/63-64 (roja primero).
 VIDEOS = {
@@ -52,8 +52,8 @@ VIDEOS = {
     "d60": ("59-60", CARGADOR, (18.0, 27.9)),     # morada: mirando → sorpresa → grito
     "d61": ("61-62", AGITA, (1.4, 9.8)),          # morada: ya sonriendo al móvil, lo agita
     "d62": ("61-62", AGITA, (12.6, 21.5)),        # roja: desde la cara de sorpresa
-    "d63": ("63-64", OBJETIVO, (1.2, 9.7)),       # roja: barbilla, cuenta 1-2-3-4
-    "d64": ("63-64", OBJETIVO, (13.6, 23.3)),     # morada: desde el grito
+    "d63": ("63-64", OBJETIVO, (2.9, 9.63)),      # roja: ya contando con los dedos (14-dic: SIN cámara rápida, 1x)
+    "d64": ("63-64", OBJETIVO, (13.6, 20.33)),    # morada: desde el grito, cuenta (14-dic: 1x)
     "d65": ("65-66", DIF, (10.2, 18.7)),          # morada (2.ª toma): cuenta 1-2-3-4
     "d66": ("65-66", DIF, (37.8, 45.8)),          # roja (2.ª toma): cuenta y manos a la cabeza
 }

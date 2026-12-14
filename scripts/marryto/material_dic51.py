@@ -8,6 +8,8 @@ Salida: public/marryto/material/dic-<par>.jpg
 """
 import sys
 from pathlib import Path
+
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 RAIZ = Path(__file__).resolve().parents[2]
@@ -50,6 +52,35 @@ def recortes():
             im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
         im.save(MAT / f"dic-{par}.jpg", quality=95)
         print(par, im.size)
+
+
+def objetivo():
+    """63-64 (14-dic, Alejandro: "tapas el último objeto"): en el Short el título tapa la etiqueta de la cámara instantánea
+    (el último objeto de la lista). Se rehace la columna de la derecha: los 4 objetos un poco más pequeños y la etiqueta
+    "cámara instantánea" entera debajo, con aire abajo para que el título (que pisa 20 px) no la toque."""
+    src = Image.open(PUB / "shorts" / "2Zhp_aQWDz4-oardefault.jpg").convert("RGB")
+    x0, x1, y0, y1 = 229, 852, 42, 573
+    col_x = 694  # borde izquierdo de la columna blanca
+    im = src.crop((x0, y0, x1, y1))
+    col = src.crop((col_x, y0, x1, 548))  # globo … cámara (sin su etiqueta)
+    blanco = tuple(int(c) for c in np.median(np.array(src.crop((col_x + 6, 530, col_x + 14, 570))).reshape(-1, 3), 0))
+    hueco = 92  # sitio para las dos líneas de la etiqueta + aire para el título
+    f = (y1 - y0 - hueco) / col.height
+    col2 = col.resize((round(col.width * f), round(col.height * f)), Image.LANCZOS)
+    d = ImageDraw.Draw(im)
+    d.rectangle((col_x - x0, 0, x1 - x0, y1 - y0), fill=blanco)
+    im.paste(col2, (col_x - x0 + (x1 - col_x - col2.width) // 2, 0))
+    # color de las etiquetas: lo más oscuro de "claqueta"
+    eti = np.array(src.crop((col_x, 512, x1, 545))).reshape(-1, 3)
+    tinta = tuple(int(c) for c in eti[eti.sum(1).argsort()[:400]].mean(0))
+    fuente = ImageFont.truetype(str(PUB / "fuentes" / "baloo800.ttf"), 20)
+    cx = (col_x - x0 + x1 - x0) / 2
+    yb = col2.height + 2
+    for i, linea in enumerate(("cámara", "instantánea")):
+        d.text((cx, yb + i * 20), linea, font=fuente, fill=tinta, anchor="mt")
+    im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
+    im.save(MAT / "dic-63-64.jpg", quality=95)
+    print("63-64 (rehecha la columna)", im.size)
 
 
 def lee_esto():
@@ -104,5 +135,6 @@ def vales_mas():
 if __name__ == "__main__":
     MAT.mkdir(parents=True, exist_ok=True)
     recortes()
+    objetivo()
     lee_esto()
     vales_mas()

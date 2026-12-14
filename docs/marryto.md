@@ -612,3 +612,11 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
     cartel 9 + señal + buzón + valla; borra con inpainting los de la casa, la torre y los coches y pone "VICE" en las matrículas.
   - 65 y 66, una imagen para cada uno (`IMAGEN_CLAVE` en diciembre51.py): `scripts/marryto/diferencias_dic65.py` deja
     **3** diferencias (título "4"): 65 camiseta, mando, cojín; 66 pendiente, bufanda, escudo. Fondo crema → gris de la banda.
+- **14-dic, revisión de Alejandro (65–80 ✅ salvo 72; 63, 64 corregidos):**
+  - **NADA de cámara rápida/lenta** ("ya te dije que queda muy mal y abusas mucho"): velocidad 1x y como mucho 8 s; se elige
+    el mejor tramo de la reacción que quepa en la canción (63, 64 y 72 a 1x en 6,73 s). Las reglas de ≤ 1,6x de arriba
+    quedan sustituidas por esto. (Excepción ya aprobada: 79-80, tramos para cuadrar los dedos con la canción.)
+  - 63-64 "tapas el último objeto": el título tapaba la etiqueta "cámara instantánea" → columna de la derecha rehecha
+    (`objetivo()` en material_dic51.py). Título en 3 líneas cortas ("Toca 2 veces y / encuentra el / último objetivo"):
+    en 2 líneas largas se corta al subirlo a YT.
+  - 72: empieza antes (mirando el móvil, antes de la sorpresa): 12,5–19,23.
