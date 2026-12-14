@@ -66,7 +66,7 @@ SOLAPE = 20
 TAM = 64
 TAM_PAR = {"59-60": 56}
 FONDO = "#262526"
-FONDO_PAR = {"61-62": "#fff"}  # imagen oscura (Luffy): banda blanca para que contraste
+FONDO_PAR = {"61-62": "#fff", "65-66": "#fff"}  # 61-62 imagen oscura (Luffy); 65-66 pedido por Alejandro (14-dic)
 SEP = 70
 VEL_MAX = 1.6
 

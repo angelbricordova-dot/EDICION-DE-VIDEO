@@ -6,7 +6,7 @@ se devuelven a B trozos de A (paneles alineados: B = A + 616/617 px en x).
   juegos → Nintendo Switch.
 - 66: quedan pendiente (estrella → luna), bufanda (verde → mostaza) y escudo → estrella en su camiseta; se quita
   globo → cometa (con los pájaros).
-Fuera de los marcos azules, el fondo crema se pinta del gris de la banda (#262526) para que no se vea un recuadro.
+Fuera de los marcos azules, el fondo crema se pinta del blanco de la banda para que no se vea un recuadro.
 
     python3 scripts/marryto/diferencias_dic65.py   (→ material/dic-65.jpg y dic-66.jpg)
 """
@@ -17,7 +17,7 @@ import numpy as np
 
 RAIZ = Path(__file__).resolve().parents[2]
 MAT = RAIZ / "public/marryto/material"
-FONDO = (0x26, 0x25, 0x26)  # RGB
+FONDO = (255, 255, 255)  # RGB (14-dic: banda blanca, no gris)
 # imagen, desplazamiento de B, zonas de A (x0, y0, x1, y1) que se copian a B
 DIF = {
     "65": ("dif-65-play-gemini.jpg", 616, [(40, 515, 180, 620), (40, 560, 330, 720)]),
