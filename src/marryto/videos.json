@@ -12101,14 +12101,14 @@
   "textoTam": 64,
   "zoomMax": 1,
   "fondoArriba": "#262526",
-  "imagen": "marryto/material/dic-65-66.jpg",
+  "imagen": "marryto/material/dic-65.jpg",
   "caja": [
    100,
    190,
    880
   ],
-  "imgAspecto": 0.6269,
-  "textoY": 722,
+  "imgAspecto": 0.6205,
+  "textoY": 716,
   "textoMargen": [
    60,
    60
@@ -12146,14 +12146,14 @@
   "textoTam": 64,
   "zoomMax": 1,
   "fondoArriba": "#262526",
-  "imagen": "marryto/material/dic-65-66.jpg",
+  "imagen": "marryto/material/dic-66.jpg",
   "caja": [
    100,
    190,
    880
   ],
-  "imgAspecto": 0.6269,
-  "textoY": 722,
+  "imgAspecto": 0.6184,
+  "textoY": 714,
   "textoMargen": [
    60,
    60
@@ -12467,8 +12467,8 @@
    190,
    640
   ],
-  "imgAspecto": 1.09,
-  "textoY": 868,
+  "imgAspecto": 1.2514,
+  "textoY": 971,
   "textoMargen": [
    60,
    60
@@ -12512,8 +12512,8 @@
    190,
    640
   ],
-  "imgAspecto": 1.09,
-  "textoY": 868,
+  "imgAspecto": 1.2514,
+  "textoY": 971,
   "textoMargen": [
    60,
    60

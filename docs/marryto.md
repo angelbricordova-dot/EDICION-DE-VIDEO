@@ -607,3 +607,8 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   - 65-66: Marryto dice al principio de cada toma cómo quiere la foto de las diferencias (65 morada: él jugando a la
     Play sentado en un sofá; 66 roja: él muy abrazado, sin beso, a una chica pelirroja). Capturas en `out/marryto/gemini/`;
     Alejandro la genera en Gemini. **Escuchar siempre el bruto entero: las indicaciones también vienen en su voz.**
+- 14-dic (2.ª): imágenes de Gemini de Alejandro.
+  - 73-74 Jason (`orig/dic-73-74-jason.jpg`): `scripts/marryto/seises_jason.py` deja **12** seises (título "Yo veo 13"):
+    cartel 9 + señal + buzón + valla; borra con inpainting los de la casa, la torre y los coches y pone "VICE" en las matrículas.
+  - 65 y 66, una imagen para cada uno (`IMAGEN_CLAVE` en diciembre51.py): `scripts/marryto/diferencias_dic65.py` deja
+    **3** diferencias (título "4"): 65 camiseta, mando, cojín; 66 pendiente, bufanda, escudo. Fondo crema → gris de la banda.

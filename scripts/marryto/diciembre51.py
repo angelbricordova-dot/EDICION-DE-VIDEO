@@ -58,6 +58,9 @@ VIDEOS = {
     "d66": ("65-66", DIF, (37.8, 45.8)),          # roja (2.ª toma): cuenta y manos a la cabeza
 }
 ANCHO = {"51-52": 580, "53-54": 880, "55-56": 760, "57-58": 640, "59-60": 700, "61-62": 660, "63-64": 760, "65-66": 880}
+# 14-dic: lo que pide Marryto en el bruto (65 jugando a la Play en un sofá / 66 abrazado a una chica pelirroja), imágenes de
+# Gemini de Alejandro con 3 diferencias (diferencias_dic65.py); una imagen distinta para cada video
+IMAGEN_CLAVE = {"d65": "dic-65.jpg", "d66": "dic-66.jpg"}
 ARRIBA = 190
 SOLAPE = 20
 TAM = 64
@@ -68,9 +71,9 @@ SEP = 70
 VEL_MAX = 1.6
 
 
-def aspecto(par):
+def aspecto(img):
     from PIL import Image
-    im = Image.open(P / f"material/dic-{par}.jpg")
+    im = Image.open(P / f"material/{img}")
     return im.height / im.width
 
 
@@ -78,7 +81,8 @@ def main():
     ruta = RAIZ / "src/marryto/videos.json"
     d = json.loads(ruta.read_text())
     for clave, (par, titulo, (desde, hasta)) in VIDEOS.items():
-        if enlazar(clave, par) is False or not (P / f"material/dic-{par}.jpg").exists():
+        img = IMAGEN_CLAVE.get(clave, f"dic-{par}.jpg")
+        if enlazar(clave, par) is False or not (P / f"material/{img}").exists():
             print(clave, "falta material")
             continue
         cancion = CANCION.get(par, AGUA)
@@ -90,12 +94,12 @@ def main():
         if v["velocidad"] > VEL_MAX:
             print(clave, "AVISO velocidad", v["velocidad"])
         tam = TAM_PAR.get(par, TAM)
-        asp = aspecto(par)
+        asp = aspecto(img)
         ancho = ANCHO[par]
         alto = round(ancho * asp)
         texto_y = ARRIBA + alto - SOLAPE
         v.update({"desplazar": True, "fondoArriba": FONDO_PAR.get(par, FONDO), "separacion": SEP,
-                  "imagen": f"marryto/material/dic-{par}.jpg", "caja": [(1080 - ancho) // 2, ARRIBA, ancho],
+                  "imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, ARRIBA, ancho],
                   "imgAspecto": round(asp, 4), "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
         if par in ZOOM:
             v.update({"zoomProg": list(ZOOM[par]), "proxyHD": True})
