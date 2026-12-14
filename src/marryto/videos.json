@@ -12535,10 +12535,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 0.6,
+  "inicio": 2.75,
   "fin": 10.4,
   "duracion": 7.03,
-  "velocidad": 1.394,
+  "velocidad": 1.088,
   "titulo": "Toca 2 veces y cierra\nlos ojos un 80%",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/grandpas-cell-phone.mp3",
@@ -12563,9 +12563,9 @@
    60,
    60
   ],
-  "frenteY": 955,
+  "frenteY": 956,
   "ojosY": 1050,
-  "ojosX": 580
+  "ojosX": 582
  },
  "d76": {
   "estilo": "superpuesto",

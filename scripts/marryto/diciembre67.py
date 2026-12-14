@@ -46,7 +46,7 @@ VIDEOS = {
     "d72": ("71-72", GIRA, (13.0, 23.7)),     # roja: gira el móvil, se tapa la cara, grita
     "d73": ("73-74", SEIS, (1.5, 9.6)),       # roja: manos abiertas, cuenta, sonríe
     "d74": ("73-74", SEIS, (11.4, 19.8)),     # amarilla: dedos arriba, cuenta con los dedos
-    "d75": ("75-76", OJOS, (0.6, 10.4)),      # amarilla: mano en la barbilla, entrecierra, 😮, señala
+    "d75": ("75-76", OJOS, (2.75, 10.4)),     # amarilla (14-dic): ya acercándose a dar los 2 toques a la pantalla, 😮, señala
     "d76": ("75-76", OJOS, (13.9, 22.4)),     # roja: barbilla, ojos entrecerrados, grita
     "d77": ("77-78", DINERO, (1.4, 9.8)),     # roja: pensando, "shh", sonrisa forzada
     "d78": ("77-78", DINERO, (12.4, 20.8)),   # amarilla (14-dic: sin la pose de antes ni el final): ojos arriba pensando, grita, sonrisa forzada
