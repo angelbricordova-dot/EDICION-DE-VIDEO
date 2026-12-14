@@ -597,3 +597,13 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   no tape la última fila / "si, claro.".
 - Canciones: 73-74 y 75-76 Celular do vovô (7,03 s); 71-72, 77-78, 79-80 "soba que soba" (audio del 65-66, 6,73 s);
   67-68 (5,48 s) y 69-70 (5,17 s) audio propio del Short subido a −11 LUFS (`md<par>-nivel.mp3`).
+- 14-dic, correcciones de Alejandro:
+  - 67-68: nunca el audio del Short si hay canción → C418 "Minecraft" (la mandó él), desde el 63,27 s.
+  - 75-76: la foto de las manzanas que mandó él (más calidad) en vez del recorte del Short (`PROPIAS`).
+  - 78: empezaba con la pose de preparación → 12,4–20,8.
+  - 79 y 80: sus dedos "1, 2, 3" a la par con el "uno, dos, tres" de la canción → `tomas` con `vel` (cámara rápida
+    por tramos, `SINCRO` en diciembre67.py; `Reaccion.tsx` acepta `vel` en cada toma).
+  - 73-74: la imagen debe ser parecida pero con JASON (GTA VI) en vez de Lucia → Alejandro la genera en Gemini con el prompt.
+  - 65-66: Marryto dice al principio de cada toma cómo quiere la foto de las diferencias (65 morada: él jugando a la
+    Play sentado en un sofá; 66 roja: él muy abrazado, sin beso, a una chica pelirroja). Capturas en `out/marryto/gemini/`;
+    Alejandro la genera en Gemini. **Escuchar siempre el bruto entero: las indicaciones también vienen en su voz.**

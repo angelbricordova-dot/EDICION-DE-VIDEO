@@ -12181,7 +12181,7 @@
   "velocidad": 1.332,
   "titulo": "Si eres un jugador de\nMinecraft de verdad,\nencuentra el error.\nSolo 1% puede",
   "sinTexto": false,
-  "audio": "marryto/audio/md67-68-nivel.mp3",
+  "audio": "marryto/audio/md67-68-minecraft.mp3",
   "audioDesde": 0.0,
   "audioBucle": false,
   "coco": true,
@@ -12226,7 +12226,7 @@
   "velocidad": 1.095,
   "titulo": "Si eres un jugador de\nMinecraft de verdad,\nencuentra el error.\nSolo 1% puede",
   "sinTexto": false,
-  "audio": "marryto/audio/md67-68-nivel.mp3",
+  "audio": "marryto/audio/md67-68-minecraft.mp3",
   "audioDesde": 0.0,
   "audioBucle": false,
   "coco": true,
@@ -12557,8 +12557,8 @@
    190,
    760
   ],
-  "imgAspecto": 0.793,
-  "textoY": 773,
+  "imgAspecto": 0.757,
+  "textoY": 745,
   "textoMargen": [
    60,
    60
@@ -12602,8 +12602,8 @@
    190,
    760
   ],
-  "imgAspecto": 0.793,
-  "textoY": 773,
+  "imgAspecto": 0.757,
+  "textoY": 745,
   "textoMargen": [
    60,
    60
@@ -12670,10 +12670,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 11.0,
-  "fin": 21.2,
+  "inicio": 12.4,
+  "fin": 20.8,
   "duracion": 6.73,
-  "velocidad": 1.516,
+  "velocidad": 1.248,
   "titulo": "X: Quieres dinero??\nYo:",
   "sinTexto": false,
   "audio": "marryto/audio/md65-66.mp3",
@@ -12698,9 +12698,9 @@
    60,
    60
   ],
-  "frenteY": 927,
-  "ojosY": 1012,
-  "ojosX": 545
+  "frenteY": 924,
+  "ojosY": 1011,
+  "ojosX": 542
  },
  "d79": {
   "estilo": "superpuesto",
@@ -12715,10 +12715,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 0.6,
+  "inicio": 1.6,
   "fin": 9.8,
   "duracion": 6.73,
-  "velocidad": 1.367,
+  "velocidad": 1.218,
   "titulo": "Toca 2 veces y encuentra\nel último objeto",
   "sinTexto": false,
   "audio": "marryto/audio/md65-66.mp3",
@@ -12743,9 +12743,26 @@
    60,
    60
   ],
-  "frenteY": 920,
-  "ojosY": 994,
-  "ojosX": 534
+  "tomas": [
+   {
+    "desde": 1.6,
+    "dur": 0.6833,
+    "vel": 1.45
+   },
+   {
+    "desde": 2.586,
+    "dur": 0.6,
+    "vel": 1.6
+   },
+   {
+    "desde": 3.546,
+    "dur": 5.45,
+    "vel": 1.148
+   }
+  ],
+  "frenteY": 917,
+  "ojosY": 991,
+  "ojosX": 533
  },
  "d80": {
   "estilo": "superpuesto",
@@ -12760,10 +12777,10 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 11.0,
+  "inicio": 12.69,
   "fin": 20.8,
   "duracion": 6.73,
-  "velocidad": 1.456,
+  "velocidad": 1.205,
   "titulo": "Toca 2 veces y encuentra\nel último objeto",
   "sinTexto": false,
   "audio": "marryto/audio/md65-66.mp3",
@@ -12788,8 +12805,20 @@
    60,
    60
   ],
-  "frenteY": 963,
-  "ojosY": 1063,
-  "ojosX": 540
+  "tomas": [
+   {
+    "desde": 12.69,
+    "dur": 0.6833,
+    "vel": 1.603
+   },
+   {
+    "desde": 13.78,
+    "dur": 6.05,
+    "vel": 1.16
+   }
+  ],
+  "frenteY": 966,
+  "ojosY": 1066,
+  "ojosX": 537
  }
 }

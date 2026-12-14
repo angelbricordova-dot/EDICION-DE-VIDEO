@@ -21,10 +21,12 @@ SHORT = {"67-68": "T0hC0gYi8aU", "69-70": "5xyUCDh7crU", "71-72": "3m0fCt11na0",
          "75-76": "L0vS_A7XSe4", "77-78": "ZCM_gpSH-j8", "79-80": "ObC-cJLWQ3A"}
 # canciones (buscar_cancion.py + whisper, 12-dic, .rar de Alejandro): 73-74 y 75-76 Celular do vovô (0,96);
 # 71-72, 77-78 y 79-80 la de "uno, dos, tres… soba que soba" (la misma del 65-66, que es la más larga);
-# 67-68 y 69-70 canciones que no tenemos → audio del propio Short (solo música), subido a −11 LUFS (venían a −14/−16)
+# 69-70: canción que no tenemos → audio del propio Short (solo música), subido a −11 LUFS (venía a −16).
+# 67-68, 14-dic, Alejandro: "usaste el audio original del video y eso no se hace" → la música original (C418 - Minecraft,
+# la mandó él): en el Short suena desde el 63,27 s (medido por espectro, 0,92) → recorte nivelado md67-68-minecraft.mp3
 SOBA = ("marryto/audio/md65-66.mp3", 0.0)
 CANCION = {"73-74": VOVO, "75-76": VOVO, "71-72": SOBA, "77-78": SOBA, "79-80": SOBA,
-           "67-68": ("marryto/audio/md67-68-nivel.mp3", 0.0), "69-70": ("marryto/audio/md69-70-nivel.mp3", 0.0)}
+           "67-68": ("marryto/audio/md67-68-minecraft.mp3", 0.0), "69-70": ("marryto/audio/md69-70-nivel.mp3", 0.0)}
 DUR = {"73-74": 7.03, "75-76": 7.03, "71-72": 6.73, "77-78": 6.73, "79-80": 6.73, "67-68": 5.48, "69-70": 5.17}
 ZOOM = {}
 MINE = "Si eres un jugador de\nMinecraft de verdad,\nencuentra el error.\nSolo 1% puede"
@@ -47,10 +49,15 @@ VIDEOS = {
     "d75": ("75-76", OJOS, (0.6, 10.4)),      # amarilla: mano en la barbilla, entrecierra, 😮, señala
     "d76": ("75-76", OJOS, (13.9, 22.4)),     # roja: barbilla, ojos entrecerrados, grita
     "d77": ("77-78", DINERO, (1.4, 9.8)),     # roja: pensando, "shh", sonrisa forzada
-    "d78": ("77-78", DINERO, (11.0, 21.2)),   # amarilla: pensando, grita, piensa, sonrisa forzada
-    "d79": ("79-80", ULTIMO, (0.6, 9.8)),     # amarilla: barbilla, cuenta con los dedos, puños
-    "d80": ("79-80", ULTIMO, (11.0, 20.8)),   # roja: barbilla, dedos en la cara, cuenta, sonríe
+    "d78": ("77-78", DINERO, (12.4, 20.8)),   # amarilla (14-dic: sin la pose de antes ni el final): ojos arriba pensando, grita, sonrisa forzada
+    "d79": ("79-80", ULTIMO, (1.6, 9.8)),     # amarilla: barbilla, cuenta con los dedos, puños
+    "d80": ("79-80", ULTIMO, (12.69, 20.8)),  # roja: barbilla, dedos en la cara, cuenta, sonríe
 }
+# 14-dic, Alejandro: "el 79 que vaya a la par con la canción a medida que va poniendo con sus dedos 1, 2, 3" (y el 80
+# igual, que empiece antes). La canción dice "uno" 0,07 s, "dos" 0,68 s, "tres" 1,28 s (whisper + energía); sus dedos
+# salen en el bruto: 79 → 1 dedo 1,7 s, 2 dedos 2,5 s, 3 dedos 3,6 s; 80 → 1 dedo 12,8 s, 2 dedos 14,0 s.
+# Cámara rápida por tramos (máx. 1,6x) con los puntos de paso (segundo del video → segundo del bruto).
+SINCRO = {"d79": [(0.0, 1.6), (0.68, 2.586), (1.28, 3.546)], "d80": [(0.0, 12.69), (0.68, 13.78)]}
 ANCHO = {"67-68": 600, "69-70": 640, "71-72": 880, "73-74": 640, "75-76": 760, "77-78": 880, "79-80": 720}
 ARRIBA = 190
 SOLAPE = 20
@@ -93,6 +100,14 @@ def main():
                   "imgAspecto": round(asp, 4), "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
         if par in ZOOM:
             v.update({"zoomProg": list(ZOOM[par]), "proxyHD": True})
+        if clave in SINCRO:
+            pts = SINCRO[clave] + [(dur, hasta)]
+            tomas = []
+            for (t0, b0), (t1, b1) in zip(pts, pts[1:]):
+                f0, f1 = round(t0 * 60), round(t1 * 60)
+                tomas.append({"desde": b0, "dur": round((f1 - f0) / 60, 4), "vel": round((b1 - b0) / (t1 - t0), 3)})
+            v["tomas"] = tomas
+            print(clave, "tramos", [(x["desde"], x["dur"], x["vel"]) for x in tomas])
         previo = d.get(clave, {})
         if previo.get("frenteY") and previo.get("inicio") == desde:
             v.update({k: previo[k] for k in ("frenteY", "ojosY", "ojosX")})

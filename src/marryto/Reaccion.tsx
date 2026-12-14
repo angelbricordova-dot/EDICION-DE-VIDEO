@@ -27,7 +27,7 @@ export type Video = {
   // Varias tomas seguidas con corte seco (como el Short original, 47 y 52): cada una desde `desde` del
   // bruto durante `dur` s, con su texto. `fundido` (48): a partir de `t` la escena se funde en `dur` s
   // con la habitación vacía (el plano del bruto en `desde`), "para que desaparezca".
-  tomas?: { desde: number; dur: number; titulo?: string }[];
+  tomas?: { desde: number; dur: number; titulo?: string; vel?: number }[]; // vel (14-dic, 79-80): cámara rápida por tramos para cuadrar sus dedos con el "uno, dos, tres" de la canción
   fundido?: { desde: number; t: number; dur: number };
   duracion?: number; // fija la duración (p. ej. la de la canción)
   zoomMax?: number; separacion?: number; // 11-nov: imagen grande como la referencia → su cara más abajo y con más zoom
@@ -345,7 +345,7 @@ const Superpuesto: React.FC<{ n: string; v: Video }> = ({ n, v }) => {
           const desde = v.tomas!.slice(0, i).reduce((a, b) => a + b.dur, 0);
           return (
             <Sequence key={i} from={Math.round(desde * fps)} durationInFrames={Math.round(tm.dur * fps)} layout="none">
-              <OffthreadVideo src={staticFile(`marryto/proxies/v${n}${v.proxyHD ? "-hd" : ""}.mp4`)} startFrom={Math.round(tm.desde * fps)} muted style={{ position: "absolute", left: x, top: y, width: vw, height: vh }} />
+              <OffthreadVideo src={staticFile(`marryto/proxies/v${n}${v.proxyHD ? "-hd" : ""}.mp4`)} startFrom={Math.round(tm.desde * fps)} playbackRate={tm.vel ?? 1} muted style={{ position: "absolute", left: x, top: y, width: vw, height: vh }} />
             </Sequence>
           );
         })

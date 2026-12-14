@@ -18,7 +18,6 @@ SERIF = "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
 RECORTES = {
     "67-68": ("T0hC0gYi8aU", (300, 175, 780, 660)),
     "71-72": ("3m0fCt11na0", (55, 80, 1080, 675)),
-    "75-76": ("L0vS_A7XSe4", (128, 55, 948, 705)),
     "77-78": ("ZCM_gpSH-j8", (130, 82, 948, 554)),
     "79-80": ("ObC-cJLWQ3A", (232, 68, 855, 608)),
 }
@@ -36,6 +35,18 @@ def relleno(im, par):
     nueva = Image.new("RGB", (im.width, im.height + px), fila)
     nueva.paste(im, (0, 0))
     return nueva
+
+
+# 14-dic, Alejandro: "para el 75 y 76 usa mejor la imagen que te pasé que tiene mejor calidad"
+PROPIAS = {"75-76": "dic-75-76-manzanas.jpg"}
+
+
+def propias():
+    for par, nombre in PROPIAS.items():
+        im = Image.open(MAT / "orig" / nombre).convert("RGB")
+        im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS) if im.width > 1000 else im
+        im.save(MAT / f"dic-{par}.jpg", quality=95)
+        print(par, im.size)
 
 
 def recortes():
@@ -116,5 +127,6 @@ def seises():
 if __name__ == "__main__":
     MAT.mkdir(parents=True, exist_ok=True)
     recortes()
+    propias()
     cerebro()
     seises()
