@@ -620,3 +620,16 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
     (`objetivo()` en material_dic51.py). Título en 3 líneas cortas ("Toca 2 veces y / encuentra el / último objetivo"):
     en 2 líneas largas se corta al subirlo a YT.
   - 72: empieza antes (mirando el móvil, antes de la sorpresa): 12,5–19,23.
+
+## Diciembre 81–94 (15-dic)
+- Shorts (Doc solo con enlaces): 81-82 IQ0F3rRvPbg "Toca 2 veces en el más listo" (árbol de futbolistas) · 83-84
+  EyMAYXDRbLg gatitos "Toca 2 veces y cierra los ojos al 80%" · 85-86 4V0KKAuapfQ Lamine "Cuántos 6 hay?" · 87-88
+  4vcTq1Ht0so el mismo cartel "Responde sin usar" del 77-78 · 89-90 0FAH60goB4A TE AMO con palmeras (ojos al 80%) ·
+  91-92 rZJ1THPLevU "¿Puedes encontrar el ERROR?" · 93-94 qO7cuGQTfTk "¿Cuántos triángulos hay?" (sin título encima:
+  va dentro de la imagen).
+- Imágenes: `scripts/marryto/material_dic81.py` (recortes de la miniatura; 93-94 redibujada en HD con Pillow, los
+  triángulos de "cuero" =1, =5, =?). Config: `scripts/marryto/diciembre81.py`.
+- Brutos sin voz (whisper): no hay instrucciones habladas en este lote.
+- Música (whisper + espectro de los Shorts del .rar): "uno, dos, tres… soba que soba" en 81-82 y 85-86 (versión larga
+  `md65-66.mp3`, 6,73 s) y 93-94 (su propio audio, 5,77 s, empieza 0,66 s más tarde); "y entiende, entiende corazón" en
+  83-84, 87-88, 89-90, 91-92 (`md89-90-nivel.mp3`, 6,32 s, bajada 2,1 dB a −11 LUFS). Todo a 1x, sin cámara rápida/lenta.
