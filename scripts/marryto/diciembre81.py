@@ -39,7 +39,7 @@ VIDEOS = {
     "d82": ("81-82", LISTO, (14.2, 20.93)),   # azul: mano en la barbilla pensando, se encoge, habla (antes de ir a la cámara)
     "d83": ("83-84", OJOS, (2.3, 8.62)),      # azul: va a dar los toques, entrecierra los ojos, grita, se ríe
     "d84": ("83-84", OJOS, (12.5, 18.82)),    # negra: toques, entrecierra, grita, se gira riendo
-    "d85": ("85-86", SEIS, (2.2, 8.93)),      # negra: dedos a la cara contando, 😮
+    "d85": ("85-86", SEIS, (1.9, 8.63)),      # negra: dedos a la cara contando, 😮 (acaba antes de la mueca de relajarse)
     "d86": ("85-86", SEIS, (12.6, 19.33)),    # azul: cuenta con los dedos, mueca, cara de susto
     "d87": ("87-88", DINERO, (2.8, 9.12)),    # azul: tras el primer grito, barbilla, grita, sonrisa forzada
     "d88": ("87-88", DINERO, (12.9, 19.22)),  # negra: barbilla, grita señalando, se acerca con cara de susto

@@ -13014,8 +13014,8 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 2.2,
-  "fin": 8.93,
+  "inicio": 1.9,
+  "fin": 8.63,
   "duracion": 6.73,
   "velocidad": 1.0,
   "titulo": "Cuántos 6 hay?",
@@ -13042,9 +13042,9 @@
    60,
    60
   ],
-  "frenteY": 943,
+  "frenteY": 948,
   "ojosY": 1029,
-  "ojosX": 446
+  "ojosX": 445
  },
  "d86": {
   "estilo": "superpuesto",
