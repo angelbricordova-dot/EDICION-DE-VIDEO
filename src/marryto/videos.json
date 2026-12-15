@@ -12939,7 +12939,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-83-84.jpg",
   "caja": [
    100,
@@ -12984,7 +12984,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-83-84.jpg",
   "caja": [
    100,
@@ -13029,7 +13029,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-85-86.jpg",
   "caja": [
    140,
@@ -13074,7 +13074,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-85-86.jpg",
   "caja": [
    140,
@@ -13374,13 +13374,13 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 1.2,
-  "fin": 6.97,
-  "duracion": 5.77,
+  "inicio": 0.8,
+  "fin": 7.53,
+  "duracion": 6.73,
   "velocidad": 1.0,
   "titulo": "",
   "sinTexto": true,
-  "audio": "marryto/audio/md93-94.mp3",
+  "audio": "marryto/audio/md65-66.mp3",
   "audioDesde": 0.0,
   "audioBucle": false,
   "coco": true,
@@ -13402,9 +13402,9 @@
    60,
    60
   ],
-  "frenteY": 897,
-  "ojosY": 997,
-  "ojosX": 556
+  "frenteY": 898,
+  "ojosY": 1000,
+  "ojosX": 554
  },
  "d94": {
   "estilo": "superpuesto",

@@ -633,3 +633,5 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - Música (whisper + espectro de los Shorts del .rar): "uno, dos, tres… soba que soba" en 81-82 y 85-86 (versión larga
   `md65-66.mp3`, 6,73 s) y 93-94 (su propio audio, 5,77 s, empieza 0,66 s más tarde); "y entiende, entiende corazón" en
   83-84, 87-88, 89-90, 91-92 (`md89-90-nivel.mp3`, 6,32 s, bajada 2,1 dB a −11 LUFS). Todo a 1x, sin cámara rápida/lenta.
+- 15-dic (correcciones): 83–86 con **fondo blanco** (`FONDO_PAR`); 93 duraba poco (5,77 s con el audio de su Short) →
+  versión larga de la canción (6,73 s) y toma 0,8–7,53 s (`CANCION_CLAVE` en `diciembre81.py`).

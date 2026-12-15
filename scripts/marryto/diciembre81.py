@@ -29,6 +29,9 @@ CORAZON = ("marryto/audio/md89-90-nivel.mp3", 0.0)  # bajada 2,1 dB (venía a �
 CANCION = {"81-82": SOBA, "85-86": SOBA, "93-94": ("marryto/audio/md93-94.mp3", 0.0),
            "83-84": CORAZON, "87-88": CORAZON, "89-90": CORAZON, "91-92": CORAZON}
 DUR = {"81-82": 6.73, "85-86": 6.73, "93-94": 5.77, "83-84": 6.32, "87-88": 6.32, "89-90": 6.32, "91-92": 6.32}
+# 15-dic, Alejandro: "el 93 termina antes, haz que dure un poquito más" → la versión larga de su canción (6,73 s)
+# y la toma desde 0,8 s (ya mirando arriba con la mano en la cara) hasta 7,53 s (la sonrisa de después de hablar).
+CANCION_CLAVE = {"d93": (SOBA, 6.73)}
 ZOOM = {}
 LISTO = "Toca 2 veces\nen el más listo"
 OJOS = "Toca 2 veces y cierra\nlos ojos al 80%"
@@ -47,7 +50,7 @@ VIDEOS = {
     "d90": ("89-90", OJOS, (12.0, 18.32)),    # azul: toque, se acerca entrecerrando, grita, se ríe
     "d91": ("91-92", "", (1.2, 7.52)),        # azul: barbilla mirando arriba, señala, mueca
     "d92": ("91-92", "", (10.0, 16.32)),      # negra: dedo arriba, manos a la cabeza, mueca
-    "d93": ("93-94", "", (1.2, 6.97)),        # negra: mira arriba contando, manos, se encoge
+    "d93": ("93-94", "", (0.8, 7.53)),        # negra: mira arriba contando, manos, se encoge, habla, sonrisa
     "d94": ("93-94", "", (12.2, 17.97)),      # azul: dedos en la boca contando, mueca de nervios
 }
 SINCRO = {}
@@ -57,7 +60,7 @@ SOLAPE = 20
 TAM = 64
 TAM_PAR = {}
 FONDO = "#262526"
-FONDO_PAR = {}
+FONDO_PAR = {"83-84": "#fff", "85-86": "#fff"}  # 15-dic, Alejandro: fondo blanco en 83–86
 SEP = 70
 VEL_MAX = 1.6
 
@@ -77,6 +80,8 @@ def main():
             continue
         cancion = CANCION.get(par, AGUA)
         dur = DUR.get(par, 7.31)
+        if clave in CANCION_CLAVE:
+            cancion, dur = CANCION_CLAVE[clave]
         if par not in CANCION:
             print(clave, "AVISO: canción provisional (AGUA) hasta tener el Short")
         v = base("19", desde, hasta, dur, cancion, titulo)
