@@ -635,3 +635,7 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   83-84, 87-88, 89-90, 91-92 (`md89-90-nivel.mp3`, 6,32 s, bajada 2,1 dB a −11 LUFS). Todo a 1x, sin cámara rápida/lenta.
 - 15-dic (correcciones): 83–86 con **fondo blanco** (`FONDO_PAR`); 93 duraba poco (5,77 s con el audio de su Short) →
   versión larga de la canción (6,73 s) y toma 0,8–7,53 s (`CANCION_CLAVE` en `diciembre81.py`).
+- 16-dic: 72 empieza cuando se acerca el teléfono a la cara (16,8 s del bruto; los ojos saltan en 18,0 s) → 16,8–23,53 a 1x.
+  63-64 "que dure 8 segundos máximo… no la respetaste": quiere ~8 s de reacción seguida a 1x (antes metíamos 8,5–9,7 s
+  acelerados en 6,73 s). La canción "uno, dos, tres… soba que soba" solo la tenemos en 6,77 s (audio del Short 65-66) y
+  no se repite ni se empalma → pedida la canción completa a Alejandro.

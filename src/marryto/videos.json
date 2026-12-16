@@ -12400,8 +12400,8 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 12.5,
-  "fin": 19.23,
+  "inicio": 16.8,
+  "fin": 23.53,
   "duracion": 6.73,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces y\ngira tu teléfono",
@@ -12428,9 +12428,9 @@
    60,
    60
   ],
-  "frenteY": 999,
+  "frenteY": 997,
   "ojosY": 1071,
-  "ojosX": 504
+  "ojosX": 510
  },
  "d73": {
   "estilo": "superpuesto",

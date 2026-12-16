@@ -43,7 +43,7 @@ VIDEOS = {
     "d69": ("69-70", CIEN, (0.9, 8.6)),       # amarilla: se señala la cabeza, presume
     "d70": ("69-70", CIEN, (10.4, 17.4)),     # roja: dedos en las sienes, presume
     "d71": ("71-72", GIRA, (2.6, 10.6)),      # amarilla: ya girando el móvil → 😮 mano en la cara
-    "d72": ("71-72", GIRA, (12.5, 19.23)),   # roja (14-dic: 1x, sin cámara rápida, y desde antes de la sorpresa): mira el móvil, lo gira, se tapa la cara
+    "d72": ("71-72", GIRA, (16.8, 23.53)),   # roja (16-dic, Alejandro: "que empiece cuando se acerca el teléfono a la cara y salta los ojos"): 1x, móvil a la cara, ojos 😮 18,0 s, se tapa, habla
     "d73": ("73-74", SEIS, (1.5, 9.15)),      # roja: manos abiertas, cuenta, sonríe
     "d74": ("73-74", SEIS, (11.4, 19.8)),     # amarilla: dedos arriba, cuenta con los dedos
     "d75": ("75-76", OJOS, (2.75, 10.4)),     # amarilla (14-dic): ya acercándose a dar los 2 toques a la pantalla, 😮, señala
