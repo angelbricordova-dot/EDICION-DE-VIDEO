@@ -643,3 +643,5 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   (el Short la usa desde el 0,0 s, coincidencia 0,91). 64: 13,6–21,6 s a 1x, 8,0 s (acaba en el hueco tras el 2.º "echa
   un balón"). 63: 2,25–9,65 s a 1x, 7,4 s (hueco tras el 1.er "balón"): antes de 2,2 s se ve su cara normal con los ojos
   cerrados y en 9,8 s ya relaja, así que no caben 8 s limpios.
+- 16-dic (3.ª), "el 63 sigue sin durar 8 segundos": **cuando pide 8 s, son 8 s justos**. 63: 1,65–9,65 s a 1x, desde
+  el toque a la pantalla (1,2–1,8 s, ya es reacción) → 8,0 s con la canción completa.

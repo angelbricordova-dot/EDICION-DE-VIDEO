@@ -30,8 +30,8 @@ SHORT = {"51-52": "LgDrdzHpzMk", "53-54": "dTRoYpQkG7w", "55-56": "yyozLR8WzZo",
 PROPIO = {par: (f"marryto/audio/md{par}.mp3", 0.0) for par in ("53-54", "55-56", "65-66")}
 CANCION = {"51-52": VOVO, "61-62": VOVO, "59-60": AGUA, **PROPIO, "57-58": ("marryto/audio/md57-58-nivel.mp3", 0.0)}  # 57-58 venía bajo (−16 LUFS): subido a −11
 CANCION["63-64"] = ("marryto/audio/canciones/soba-que-soba.mp3", 0.0)
-# 63: en el bruto la cara normal llega hasta 2,2 s y relaja en 9,8 s → 7,4 s (hueco de la canción tras el primer "balón")
-DUR_CLAVE = {"d63": 7.4}
+# 63 (16-dic, "sigue sin durar 8 segundos"): 8 s desde el toque a la pantalla (1,2–1,8 s, ya es reacción) hasta 9,65 s
+DUR_CLAVE = {}
 DUR = {"51-52": 7.03, "61-62": 7.03, "59-60": 7.31, "53-54": 5.38, "55-56": 6.24, "57-58": 5.15, "63-64": 8.0, "65-66": 6.73}
 # 53-54, Doc "Atento al zoom": en el Short la cámara hace un zoom in suave y progresivo (medido con ORB sobre la pared:
 # ×1,0 → ×1,3–1,4 en 5 s). 12-dic, Alejandro: "va haciendo un zoom in smooth progresivo, solo hiciste un zoom y ya" →
@@ -55,7 +55,7 @@ VIDEOS = {
     "d60": ("59-60", CARGADOR, (18.0, 27.9)),     # morada: mirando → sorpresa → grito
     "d61": ("61-62", AGITA, (1.4, 9.8)),          # morada: ya sonriendo al móvil, lo agita
     "d62": ("61-62", AGITA, (12.6, 21.5)),        # roja: desde la cara de sorpresa
-    "d63": ("63-64", OBJETIVO, (2.25, 9.65)),     # roja: mano a la barbilla, cuenta con los dedos, 😮 (16-dic: 7,4 s a 1x)
+    "d63": ("63-64", OBJETIVO, (1.65, 9.65)),     # roja: en pleno toque a la pantalla, barbilla, cuenta, 😮 (16-dic: 8 s a 1x)
     "d64": ("63-64", OBJETIVO, (13.6, 21.6)),     # morada: desde el grito, toques, cuenta, mano abierta (16-dic: 8 s a 1x)
     "d65": ("65-66", DIF, (10.2, 18.7)),          # morada (2.ª toma): cuenta 1-2-3-4
     "d66": ("65-66", DIF, (37.8, 45.8)),          # roja (2.ª toma): cuenta y manos a la cabeza

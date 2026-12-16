@@ -11995,9 +11995,9 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 2.25,
+  "inicio": 1.65,
   "fin": 9.65,
-  "duracion": 7.4,
+  "duracion": 8.0,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces y\nencuentra el\núltimo objetivo",
   "sinTexto": false,
@@ -12023,9 +12023,9 @@
    60,
    60
   ],
-  "frenteY": 925,
+  "frenteY": 926,
   "ojosY": 1024,
-  "ojosX": 490
+  "ojosX": 496
  },
  "d64": {
   "estilo": "superpuesto",
