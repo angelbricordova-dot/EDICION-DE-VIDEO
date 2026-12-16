@@ -25,11 +25,14 @@ SHORT = {"51-52": "LgDrdzHpzMk", "53-54": "dTRoYpQkG7w", "55-56": "yyozLR8WzZo",
          "59-60": "iV3YcuwPEVw", "61-62": "_4d2AUzfYiA", "63-64": "2Zhp_aQWDz4", "65-66": "kwQbUsQMJlQ"}
 # canción de cada Short (buscar_cancion.py, 11-dic con el .rar de Alejandro): 51-52 y 61-62 Celular do vovô (0,96),
 # 59-60 AGUA (0,94); el resto son canciones que no tenemos → el audio del propio Short (es solo música).
-# 63-64 y 65-66 llevan la misma ("uno, dos, tres… soba que soba"): la del 65-66, que es más larga.
+# 63-64 y 65-66 llevan la misma ("uno, dos, tres… soba que soba"). 16-dic: 63-64 con la canción completa (la mandó
+# Alejandro, empieza igual que el Short), 8,0 s: acaba en el hueco tras "echa un balón" (la regla de 8 s máximo).
 PROPIO = {par: (f"marryto/audio/md{par}.mp3", 0.0) for par in ("53-54", "55-56", "65-66")}
-CANCION = {"51-52": VOVO, "61-62": VOVO, "59-60": AGUA, **PROPIO, "63-64": PROPIO["65-66"],
-           "57-58": ("marryto/audio/md57-58-nivel.mp3", 0.0)}  # 57-58 venía bajo (−16 LUFS): subido a −11
-DUR = {"51-52": 7.03, "61-62": 7.03, "59-60": 7.31, "53-54": 5.38, "55-56": 6.24, "57-58": 5.15, "63-64": 6.73, "65-66": 6.73}
+CANCION = {"51-52": VOVO, "61-62": VOVO, "59-60": AGUA, **PROPIO, "57-58": ("marryto/audio/md57-58-nivel.mp3", 0.0)}  # 57-58 venía bajo (−16 LUFS): subido a −11
+CANCION["63-64"] = ("marryto/audio/canciones/soba-que-soba.mp3", 0.0)
+# 63: en el bruto la cara normal llega hasta 2,2 s y relaja en 9,8 s → 7,4 s (hueco de la canción tras el primer "balón")
+DUR_CLAVE = {"d63": 7.4}
+DUR = {"51-52": 7.03, "61-62": 7.03, "59-60": 7.31, "53-54": 5.38, "55-56": 6.24, "57-58": 5.15, "63-64": 8.0, "65-66": 6.73}
 # 53-54, Doc "Atento al zoom": en el Short la cámara hace un zoom in suave y progresivo (medido con ORB sobre la pared:
 # ×1,0 → ×1,3–1,4 en 5 s). 12-dic, Alejandro: "va haciendo un zoom in smooth progresivo, solo hiciste un zoom y ya" →
 # su video de ×1,15 a ×1,6 durante todo el video, anclado en los ojos (proxy 1800×3200 del 4K para que no pierda nitidez)
@@ -52,8 +55,8 @@ VIDEOS = {
     "d60": ("59-60", CARGADOR, (18.0, 27.9)),     # morada: mirando → sorpresa → grito
     "d61": ("61-62", AGITA, (1.4, 9.8)),          # morada: ya sonriendo al móvil, lo agita
     "d62": ("61-62", AGITA, (12.6, 21.5)),        # roja: desde la cara de sorpresa
-    "d63": ("63-64", OBJETIVO, (2.9, 9.63)),      # roja: ya contando con los dedos (14-dic: SIN cámara rápida, 1x)
-    "d64": ("63-64", OBJETIVO, (13.6, 20.33)),    # morada: desde el grito, cuenta (14-dic: 1x)
+    "d63": ("63-64", OBJETIVO, (2.25, 9.65)),     # roja: mano a la barbilla, cuenta con los dedos, 😮 (16-dic: 7,4 s a 1x)
+    "d64": ("63-64", OBJETIVO, (13.6, 21.6)),     # morada: desde el grito, toques, cuenta, mano abierta (16-dic: 8 s a 1x)
     "d65": ("65-66", DIF, (10.2, 18.7)),          # morada (2.ª toma): cuenta 1-2-3-4
     "d66": ("65-66", DIF, (37.8, 45.8)),          # roja (2.ª toma): cuenta y manos a la cabeza
 }
@@ -86,7 +89,7 @@ def main():
             print(clave, "falta material")
             continue
         cancion = CANCION.get(par, AGUA)
-        dur = DUR.get(par, 7.31)
+        dur = DUR_CLAVE.get(clave, DUR.get(par, 7.31))
         if par not in CANCION:
             print(clave, "AVISO: canción provisional (AGUA) hasta tener el Short")
         v = base("19", desde, hasta, dur, cancion, titulo)

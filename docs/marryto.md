@@ -639,3 +639,7 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   63-64 "que dure 8 segundos máximo… no la respetaste": quiere ~8 s de reacción seguida a 1x (antes metíamos 8,5–9,7 s
   acelerados en 6,73 s). La canción "uno, dos, tres… soba que soba" solo la tenemos en 6,77 s (audio del Short 65-66) y
   no se repite ni se empalma → pedida la canción completa a Alejandro.
+- 16-dic (2.ª): Alejandro mandó "Soba que soba" (feat. Dicky Ranking) completa → `audio/canciones/soba-que-soba.mp3`
+  (el Short la usa desde el 0,0 s, coincidencia 0,91). 64: 13,6–21,6 s a 1x, 8,0 s (acaba en el hueco tras el 2.º "echa
+  un balón"). 63: 2,25–9,65 s a 1x, 7,4 s (hueco tras el 1.er "balón"): antes de 2,2 s se ve su cara normal con los ojos
+  cerrados y en 9,8 s ya relaja, así que no caben 8 s limpios.
