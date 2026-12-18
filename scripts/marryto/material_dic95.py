@@ -19,11 +19,19 @@ RECORTES = {
     "103-104": ("DN8Ix6dHhGk", (135, 28, 585, 418)),   # chica con helado y ochos (sin "Cuantos 8 veis?")
 }
 
+RELLENO_ABAJO = {"95-96": 70}  # "Diciembre – … cariñosos" quedaba bajo el título
+
 
 def recortes():
     for par, (vid, caja) in RECORTES.items():
         im = Image.open(PUB / "shorts" / f"{vid}-oardefault.jpg").convert("RGB")
         im = im.crop(caja)
+        if par in RELLENO_ABAJO:  # margen del color del fondo para que el título no tape la última línea
+            r = RELLENO_ABAJO[par]
+            fondo = im.getpixel((im.width // 2, im.height - 3))
+            nueva = Image.new("RGB", (im.width, im.height + r), fondo)
+            nueva.paste(im, (0, 0))
+            im = nueva
         if im.width < 1000:
             im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
         im.save(MAT / f"dic-{par}.jpg", quality=95)

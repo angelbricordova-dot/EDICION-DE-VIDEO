@@ -19,14 +19,20 @@ RAIZ = Path(__file__).resolve().parents[2]
 P = RAIZ / "public/marryto"
 SHORT = {"95-96": "CpF3k0LYzdM", "97-98": "qNsGh_0QU1g", "99-100": "3Lbh-41IpOY", "101-102": "0CCzhg_kyy8",
          "103-104": "DN8Ix6dHhGk"}
-# canciones: pendientes del .rar de Shorts de Alejandro (se rellenan tras buscar_cancion.py + whisper)
-CANCION = {}
-DUR = {}
+# canciones (.rar de Alejandro, 18-dic; buscar_cancion.py + whisper + espectro):
+# - 99-100 y 101-102: "Soba que soba" desde el 0,0 s (0,94) → la completa, 8,0 s (acaba en el hueco tras "echa un balón").
+# - 103-104: "y entiende, entiende corazón" desde el inicio; su Short es la versión más larga que tenemos (6,50 s).
+# - 95-96 y 97-98: canciones instrumentales que no tenemos completas → el audio de su propio Short (solo música).
+# Los tres a −11 LUFS (-nivel). Si Alejandro manda las canciones completas, pasar a 8 s.
+SOBA8 = ("marryto/audio/canciones/soba-que-soba.mp3", 0.0)
+CANCION = {"99-100": SOBA8, "101-102": SOBA8, "95-96": ("marryto/audio/md95-96-nivel.mp3", 0.0),
+           "97-98": ("marryto/audio/md97-98-nivel.mp3", 0.0), "103-104": ("marryto/audio/md103-104-nivel.mp3", 0.0)}
+DUR = {"99-100": 8.0, "101-102": 8.0, "95-96": 6.05, "97-98": 6.1, "103-104": 6.5}
 CANCION_CLAVE = {}
 ZOOM = {}
 TUYO = "¿Cuál es el TUYO?"
-ERROR = "Toca dos veces y\nencuentra el ERROR 🙄"
-GIRA = "Toca 2 veces y gira 🔄\nel móvil"
+ERROR = "Toca dos veces\ny encuentra\nel ERROR 🙄"  # 3 líneas: cabe en la zona segura
+GIRA = "Toca 2 veces y\ngira el móvil 🔄"  # partido así para la zona segura
 LISTO = "Toca 2 veces\nen el más listo"
 OCHOS = "Cuántos 8 veis?"
 # (par, título, (desde, hasta de la reacción limpia en el bruto)); el tramo final sale de la duración de la canción
@@ -38,7 +44,7 @@ VIDEOS = {
     "d99": ("99-100", GIRA, (1.0, 9.0)),       # amarilla: ya girando el móvil, 😮, señala, se ríe
     "d100": ("99-100", GIRA, (11.0, 19.0)),    # roja: girando el móvil, ojos abiertos, lo gira otra vez, mueca, sonríe
     "d101": ("101-102", LISTO, (1.5, 9.5)),    # roja: dedo en la sien, pensando, señala, ✌️ sonriendo
-    "d102": ("101-102", LISTO, (11.2, 18.9)),  # amarilla: barbilla, ojos arriba, cuenta 3 dedos, sonríe
+    "d102": ("101-102", LISTO, (11.1, 19.1)),  # amarilla: barbilla, ojos arriba, cuenta 3 dedos, sonríe
     "d103": ("103-104", OCHOS, (0.8, 8.6)),    # amarilla: barbilla, cuenta con los dedos, 😮, sonrisa
     "d104": ("103-104", OCHOS, (10.4, 18.4)),  # roja: cuenta con los dedos, ojos abiertos, grita con las manos
 }
@@ -76,7 +82,7 @@ def main():
             continue
         if dur > hasta - desde + 0.01:
             print(clave, f"AVISO: la canción ({dur} s) es más larga que la reacción limpia ({hasta - desde:.2f} s)")
-        hasta = round(desde + dur, 3)
+        desde = round(hasta - dur, 3)  # si la canción es más corta, se queda el final de la reacción (el remate)
         v = base("19", desde, hasta, dur, cancion, titulo)
         v["short"] = SHORT[par]
         if v["velocidad"] > VEL_MAX:

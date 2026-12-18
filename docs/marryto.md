@@ -645,3 +645,18 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   cerrados y en 9,8 s ya relaja, así que no caben 8 s limpios.
 - 16-dic (3.ª), "el 63 sigue sin durar 8 segundos": **cuando pide 8 s, son 8 s justos**. 63: 1,65–9,65 s a 1x, desde
   el toque a la pantalla (1,2–1,8 s, ya es reacción) → 8,0 s con la canción completa.
+
+## Diciembre 95–104 (17/18-dic)
+- Shorts (Doc solo con enlaces): 95-96 CpF3k0LYzdM "¿Cuál es el TUYO?" (meses) · 97-98 qNsGh_0QU1g días de la semana
+  "Toca dos veces y encuentra el ERROR 🙄" · 99-100 3Lbh-41IpOY cara al revés "Toca 2 veces y gira el móvil 🔄" ·
+  101-102 0CCzhg_kyy8 árbol (Trump, chico, MrBeast, Nicki) "Toca 2 veces en el más listo" · 103-104 DN8Ix6dHhGk chica con
+  helado "Cuántos 8 veis?". Miniaturas `oardefault` vacías (120×90) en 95-96 y 97-98 → `oar2.jpg` (1080×1920).
+- Imágenes: `scripts/marryto/material_dic95.py` (recortes; 95-96 con 70 px de blanco abajo para que el título no tape
+  "Diciembre"). Config: `scripts/marryto/diciembre95.py`. Brutos sin voz.
+- Títulos partidos para la zona segura (bajo y 778 solo hasta x 882): "Toca dos veces / y encuentra / el ERROR 🙄",
+  "Toca 2 veces y / gira el móvil 🔄".
+- Música: 99-100 y 101-102 "Soba que soba" completa, **8,0 s**; 95-96, 97-98 (instrumentales que no tenemos) y 103-104
+  ("entiende corazón", la versión más larga es la de su Short) con su propio audio a −11 LUFS: 6,05 / 6,1 / 6,5 s.
+  Con canción más corta que la reacción, se queda el final de la reacción (`desde = hasta − dur`).
+- Los PNG de emojis de iPhone (`public/marryto/emoji/`, ignorado por git) se habían perdido: se reponen con
+  `npm install --no-save emoji-datasource-apple@15.1.2` y copiando `img/apple/64/*.png`.
