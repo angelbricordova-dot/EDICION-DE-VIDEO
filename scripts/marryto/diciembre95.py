@@ -56,6 +56,13 @@ TAM = 64
 TAM_PAR = {}
 FONDO = "#262526"
 FONDO_PAR = {}
+# 18-dic, Fernando (por Alejandro): "a partir de ahora haz uno con el fondo blanco y otro con el fondo negro" → en cada
+# par, el primer video (una camiseta) con la banda de arriba BLANCA y el segundo (la otra camiseta) NEGRA.
+BLANCO, NEGRO = "#fff", "#000"
+
+
+def fondo(clave, par):
+    return BLANCO if clave[1:] == par.split("-")[0] else NEGRO
 SEP = 70
 VEL_MAX = 1.6
 
@@ -92,7 +99,7 @@ def main():
         ancho = ANCHO[par]
         alto = round(ancho * asp)
         texto_y = ARRIBA + alto - SOLAPE
-        v.update({"desplazar": True, "fondoArriba": FONDO_PAR.get(par, FONDO), "separacion": SEP,
+        v.update({"desplazar": True, "fondoArriba": fondo(clave, par), "separacion": SEP,
                   "imagen": f"marryto/material/dic-{par}.jpg", "caja": [(1080 - ancho) // 2, ARRIBA, ancho],
                   "imgAspecto": round(asp, 4), "textoY": texto_y, "textoTam": tam, "textoMargen": [60, 60]})
         if par in ZOOM:

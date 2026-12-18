@@ -26,6 +26,8 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
     (lo blanco es lo seguro): **x 48–1034, y 244–1428; de y 778 hacia abajo solo hasta x 882** (botones de la derecha).
     Imagen, título, pastillas y textos SIEMPRE dentro, con margen generoso ("la línea mucho más gruesa arriba y a los
     lados"). Desde el video 19 de diciembre. Comprobar superponiendo la plantilla en un cuadro de cada video.
+12. **Fondo de la banda de arriba (18-dic, Fernando): en cada par, el PRIMER video (una camiseta) con fondo BLANCO y el
+    SEGUNDO (la otra camiseta) con fondo NEGRO.** Desde el 95 (`fondo()` en `diciembre95.py`); 63-64 y anteriores no se rehacen.
 
 ## Formato (su referencia `public/marryto/referencia/whatsapp.mp4`)
 - Franja blanca arriba con el título del Short original (la parte clave en rojo).
@@ -660,3 +662,4 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   Con canción más corta que la reacción, se queda el final de la reacción (`desde = hasta − dur`).
 - Los PNG de emojis de iPhone (`public/marryto/emoji/`, ignorado por git) se habían perdido: se reponen con
   `npm install --no-save emoji-datasource-apple@15.1.2` y copiando `img/apple/64/*.png`.
+- 18-dic: **regla nueva de fondos** (punto 12 de la lista de control): 95, 97, 99, 101, 103 blanco; 96, 98, 100, 102, 104 negro.

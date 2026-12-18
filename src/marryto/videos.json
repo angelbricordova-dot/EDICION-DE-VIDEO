@@ -13479,7 +13479,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-95-96.jpg",
   "caja": [
    130,
@@ -13524,7 +13524,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#000",
   "imagen": "marryto/material/dic-95-96.jpg",
   "caja": [
    130,
@@ -13569,7 +13569,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-97-98.jpg",
   "caja": [
    130,
@@ -13614,7 +13614,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#000",
   "imagen": "marryto/material/dic-97-98.jpg",
   "caja": [
    130,
@@ -13659,7 +13659,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-99-100.jpg",
   "caja": [
    190,
@@ -13704,7 +13704,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#000",
   "imagen": "marryto/material/dic-99-100.jpg",
   "caja": [
    190,
@@ -13749,7 +13749,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-101-102.jpg",
   "caja": [
    100,
@@ -13794,7 +13794,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#000",
   "imagen": "marryto/material/dic-101-102.jpg",
   "caja": [
    100,
@@ -13839,7 +13839,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-103-104.jpg",
   "caja": [
    160,
@@ -13884,7 +13884,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#262526",
+  "fondoArriba": "#000",
   "imagen": "marryto/material/dic-103-104.jpg",
   "caja": [
    160,
