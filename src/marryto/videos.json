@@ -13509,8 +13509,8 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 13.15,
-  "fin": 19.2,
+  "inicio": 12.95,
+  "fin": 19.0,
   "duracion": 6.05,
   "velocidad": 1.0,
   "titulo": "¿Cuál es el TUYO?",
@@ -13539,7 +13539,7 @@
   ],
   "frenteY": 879,
   "ojosY": 955,
-  "ojosX": 498
+  "ojosX": 502
  },
  "d97": {
   "estilo": "superpuesto",

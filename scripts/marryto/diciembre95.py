@@ -38,7 +38,7 @@ OCHOS = "Cuántos 8 veis?"
 # (par, título, (desde, hasta de la reacción limpia en el bruto)); el tramo final sale de la duración de la canción
 VIDEOS = {
     "d95": ("95-96", TUYO, (1.4, 9.4)),        # amarilla: dedos arriba pensando, barbilla, chasquido, sonrisa chula
-    "d96": ("95-96", TUYO, (11.8, 19.2)),      # roja: dedos arriba, manos a la cabeza, barbilla, se encoge, 😮
+    "d96": ("95-96", TUYO, (11.8, 19.0)),      # roja: dedos arriba, barbilla, se encoge, 😮, mira arriba con el dedo (19,2 ya mira a la cámara)
     "d97": ("97-98", ERROR, (1.0, 8.5)),       # roja: manos arriba pensando, dedos a la cara, 😮, sonrisa forzada
     "d98": ("97-98", ERROR, (10.3, 18.3)),     # amarilla: barbilla, cabeza ladeada, pensando, sonrisa forzada
     "d99": ("99-100", GIRA, (1.0, 9.0)),       # amarilla: ya girando el móvil, 😮, señala, se ríe
