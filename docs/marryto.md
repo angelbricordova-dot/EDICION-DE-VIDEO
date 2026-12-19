@@ -671,3 +671,4 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - 102 dura 7,35 s: antes de 11,05 s la cara está neutra y después va a apagar, así que no caben 8 s
   limpios. Corta en el hueco de "Soba que soba" (~7,4 s).
 - 99-100 usan la foto HD que mandó Alejandro (`material/orig/dic-99-100-hd.jpg`), ancho 800.
+- Alejandro aprobó 95-96 (6,05 s), 97-98 (6,1 s) y 103-104 (6,5 s) así, sin buscar las canciones completas.
