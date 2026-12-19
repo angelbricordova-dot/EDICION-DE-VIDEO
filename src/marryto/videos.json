@@ -13554,8 +13554,8 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 2.4,
-  "fin": 8.5,
+  "inicio": 1.8,
+  "fin": 7.9,
   "duracion": 6.1,
   "velocidad": 1.0,
   "titulo": "Toca dos veces\ny encuentra\nel ERROR 🙄",
@@ -13583,8 +13583,8 @@
    60
   ],
   "frenteY": 862,
-  "ojosY": 932,
-  "ojosX": 496
+  "ojosY": 931,
+  "ojosX": 494
  },
  "d98": {
   "estilo": "superpuesto",
@@ -13662,12 +13662,12 @@
   "fondoArriba": "#fff",
   "imagen": "marryto/material/dic-99-100.jpg",
   "caja": [
+   140,
    190,
-   190,
-   700
+   800
   ],
-  "imgAspecto": 0.976,
-  "textoY": 853,
+  "imgAspecto": 0.9424,
+  "textoY": 924,
   "textoMargen": [
    60,
    60
@@ -13707,12 +13707,12 @@
   "fondoArriba": "#000",
   "imagen": "marryto/material/dic-99-100.jpg",
   "caja": [
+   140,
    190,
-   190,
-   700
+   800
   ],
-  "imgAspecto": 0.976,
-  "textoY": 853,
+  "imgAspecto": 0.9424,
+  "textoY": 924,
   "textoMargen": [
    60,
    60
@@ -13779,9 +13779,9 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 11.1,
-  "fin": 19.1,
-  "duracion": 8.0,
+  "inicio": 11.05,
+  "fin": 18.4,
+  "duracion": 7.35,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces\nen el más listo",
   "sinTexto": false,
@@ -13807,9 +13807,9 @@
    60,
    60
   ],
-  "frenteY": 778,
+  "frenteY": 781,
   "ojosY": 888,
-  "ojosX": 525
+  "ojosX": 527
  },
  "d103": {
   "estilo": "superpuesto",
@@ -13824,8 +13824,8 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 2.1,
-  "fin": 8.6,
+  "inicio": 1.6,
+  "fin": 8.1,
   "duracion": 6.5,
   "velocidad": 1.0,
   "titulo": "Cuántos 8 veis?",
@@ -13852,9 +13852,9 @@
    60,
    60
   ],
-  "frenteY": 894,
-  "ojosY": 1001,
-  "ojosX": 508
+  "frenteY": 912,
+  "ojosY": 1004,
+  "ojosX": 509
  },
  "d104": {
   "estilo": "superpuesto",

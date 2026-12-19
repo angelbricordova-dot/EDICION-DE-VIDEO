@@ -28,7 +28,9 @@ SOBA8 = ("marryto/audio/canciones/soba-que-soba.mp3", 0.0)
 CANCION = {"99-100": SOBA8, "101-102": SOBA8, "95-96": ("marryto/audio/md95-96-nivel.mp3", 0.0),
            "97-98": ("marryto/audio/md97-98-nivel.mp3", 0.0), "103-104": ("marryto/audio/md103-104-nivel.mp3", 0.0)}
 DUR = {"99-100": 8.0, "101-102": 8.0, "95-96": 6.05, "97-98": 6.1, "103-104": 6.5}
-CANCION_CLAVE = {}
+# 102: su reacción limpia dura 7,35 s (antes de 11,05 cara normal, después de 18,4 va a apagar) → la canción hasta el
+# hueco tras el primer "echa un balón" (7,4 s), como el 63 en su primera versión.
+CANCION_CLAVE = {"d102": (SOBA8, 7.35)}
 ZOOM = {}
 TUYO = "¿Cuál es el TUYO?"
 ERROR = "Toca dos veces\ny encuentra\nel ERROR 🙄"  # 3 líneas: cabe en la zona segura
@@ -39,17 +41,17 @@ OCHOS = "Cuántos 8 veis?"
 VIDEOS = {
     "d95": ("95-96", TUYO, (1.4, 9.4)),        # amarilla: dedos arriba pensando, barbilla, chasquido, sonrisa chula
     "d96": ("95-96", TUYO, (11.8, 19.0)),      # roja: dedos arriba, barbilla, se encoge, 😮, mira arriba con el dedo (19,2 ya mira a la cámara)
-    "d97": ("97-98", ERROR, (1.0, 8.5)),       # roja: manos arriba pensando, dedos a la cara, 😮, sonrisa forzada
+    "d97": ("97-98", ERROR, (1.0, 7.9)),  # 19-dic: acaba en la sonrisa forzada, antes de ir a apagar       # roja: manos arriba pensando, dedos a la cara, 😮, sonrisa forzada
     "d98": ("97-98", ERROR, (10.3, 18.3)),     # amarilla: barbilla, cabeza ladeada, pensando, sonrisa forzada
     "d99": ("99-100", GIRA, (1.0, 9.0)),       # amarilla: ya girando el móvil, 😮, señala, se ríe
     "d100": ("99-100", GIRA, (11.0, 19.0)),    # roja: girando el móvil, ojos abiertos, lo gira otra vez, mueca, sonríe
     "d101": ("101-102", LISTO, (1.5, 9.5)),    # roja: dedo en la sien, pensando, señala, ✌️ sonriendo
-    "d102": ("101-102", LISTO, (11.1, 19.1)),  # amarilla: barbilla, ojos arriba, cuenta 3 dedos, sonríe
-    "d103": ("103-104", OCHOS, (0.8, 8.6)),    # amarilla: barbilla, cuenta con los dedos, 😮, sonrisa
+    "d102": ("101-102", LISTO, (11.05, 18.4)),  # 19-dic: acaba con el puño y la sonrisa, antes de ir a apagar  # amarilla: barbilla, ojos arriba, cuenta 3 dedos, sonríe
+    "d103": ("103-104", OCHOS, (0.8, 8.1)),  # 19-dic: acaba en la sonrisa, antes de ir a apagar    # amarilla: barbilla, cuenta con los dedos, 😮, sonrisa
     "d104": ("103-104", OCHOS, (10.4, 18.4)),  # roja: cuenta con los dedos, ojos abiertos, grita con las manos
 }
 SINCRO = {}
-ANCHO = {"95-96": 820, "97-98": 820, "99-100": 700, "101-102": 880, "103-104": 760}
+ANCHO = {"95-96": 820, "97-98": 820, "99-100": 800, "101-102": 880, "103-104": 760}
 ARRIBA = 190
 SOLAPE = 20
 TAM = 64

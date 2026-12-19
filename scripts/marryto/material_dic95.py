@@ -14,7 +14,6 @@ MAT = PUB / "material"
 RECORTES = {
     "95-96": ("CpF3k0LYzdM", (40, 12, 1045, 872)),     # "¿Cuál es el tuyo?" meses
     "97-98": ("qNsGh_0QU1g", (50, 80, 1058, 872)),     # "¿Puedes encontrar el error?" días
-    "99-100": ("3Lbh-41IpOY", (200, 50, 878, 712)),    # cara al revés (hasta donde empieza su título)
     "101-102": ("0CCzhg_kyy8", (132, 152, 948, 758)),  # árbol: Trump, chico, MrBeast, Nicki (sin su título)
     "103-104": ("DN8Ix6dHhGk", (135, 28, 585, 418)),   # chica con helado y ochos (sin "Cuantos 8 veis?")
 }
@@ -38,5 +37,13 @@ def recortes():
         print(par, im.size)
 
 
+def propias():
+    """99-100: la foto en alta que mandó Alejandro (19-dic) en vez del recorte de la miniatura."""
+    im = Image.open(MAT / "orig/dic-99-100-hd.jpg").convert("RGB")
+    im.save(MAT / "dic-99-100.jpg", quality=95)
+    print("99-100", im.size)
+
+
 if __name__ == "__main__":
     recortes()
+    propias()

@@ -663,3 +663,11 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - Los PNG de emojis de iPhone (`public/marryto/emoji/`, ignorado por git) se habían perdido: se reponen con
   `npm install --no-save emoji-datasource-apple@15.1.2` y copiando `img/apple/64/*.png`.
 - 18-dic: **regla nueva de fondos** (punto 12 de la lista de control): 95, 97, 99, 101, 103 blanco; 96, 98, 100, 102, 104 negro.
+
+### Correcciones 19-dic (95–104)
+
+- 97, 102 y 103 acababan cuando él ya iba a apagar la cámara: ahora terminan en la mueca sostenida
+  (97 hasta 7,9 s del bruto; 102 hasta 18,4 s; 103 hasta 8,1 s).
+- 102 dura 7,35 s: antes de 11,05 s la cara está neutra y después va a apagar, así que no caben 8 s
+  limpios. Corta en el hueco de "Soba que soba" (~7,4 s).
+- 99-100 usan la foto HD que mandó Alejandro (`material/orig/dic-99-100-hd.jpg`), ancho 800.
