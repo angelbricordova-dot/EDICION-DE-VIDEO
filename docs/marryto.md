@@ -672,3 +672,24 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   limpios. Corta en el hueco de "Soba que soba" (~7,4 s).
 - 99-100 usan la foto HD que mandó Alejandro (`material/orig/dic-99-100-hd.jpg`), ancho 800.
 - Alejandro aprobó 95-96 (6,05 s), 97-98 (6,1 s) y 103-104 (6,5 s) así, sin buscar las canciones completas.
+
+## Diciembre 105–120 (21-dic)
+- Shorts (.rar de Alejandro → `shorts/dic/ej<par>.mp4`): 105-106 RIvrcT76GzA "Lee esto" (es nuestra tarjeta del 51-52) ·
+  107-108 Yo_k8mfuE40 "Encuentra las 4 diferencias" (él y una pelirroja dibujados) · 109-110 EZXTUD-7UA4 perros "Toca 2
+  veces y cierra los ojos al 80%" · 111-112 MuvFfZSNmlw "Ingrese el código" (chico con los números 1–9 encima; **Doc: el
+  código 2247**) · 113-114 3v2bb9xuEg8 "Solo los hombres entenderán 😭" (gestos y luego aviones Invierno/Verano) ·
+  115-116 JRp1iXp-DEk "encontrar el 4º objeto" · 117-118 5My41Lf87Yk pavo "gira el móvil" · 119-120 f2sV0CNt3H4
+  tomates (**Doc: "No pongas la misma imagen, haz una de cero"**).
+- Brutos: camiseta roja del Manchester United y chaqueta blanca/azul del Inter. Solo el 107-108 trae voz: 107 (Inter)
+  "abrazado a una chica rubia"; 108 (roja) "con una chica morena, otra posición, tomando algo" → prompts de Gemini y
+  capturas en `out/marryto/gemini/` (107-chaqueta-inter.jpg, 108-camiseta-roja.jpg, prompts-107-108.txt).
+- Imágenes: `scripts/marryto/material_dic105.py` (Lee esto en azul/naranja, perros y pavo recortados, teclado, aviones) y
+  `scripts/marryto/tomates_119.mjs` (12 tomates sobre mantel azul, 2 con otro escondido detrás).
+- Config: `scripts/marryto/diciembre105.py`. Canciones: Soba que soba 8,0 s (105-106, 117-118, 119-120); "entiende
+  corazón" del Short 107-108, la más larga (6,8 s) para 107-108 y 115-116; audio propio a −11 LUFS en 109-110 (6,17 s),
+  111-112 (7,26 s) y 113-114 ("You Spin Me Round", 7,05 s).
+- 111-112: Marryto sale más abajo que el chico del Short → el teclado va **encima de su cabeza** (entre el título y su
+  frente) y él señala hacia arriba. 113-114: 3,6 s de sus gestos con el título y luego los aviones (sin la marca de agua,
+  letreros rehechos en Cocogoose, a 834 px dentro de la zona segura). En estos 4 no hay banda (formato del Short).
+- 117-118: el título del Short tapa el borde de abajo del cuadro del pavo → recortado justo encima (se pierde un poco
+  del mantel). 115-116: el título tapa los pies de la chica y la etiqueta "gafas" → pedida la imagen entera a Alejandro.

@@ -2,6 +2,9 @@
 
 - 105-106 "Lee esto": el Short es nuestra tarjeta del 51-52 → redibujada en alta con otros colores (azul/naranja).
 - 109-110 perros ("cierra los ojos al 80%"): recorte de la miniatura (sin el título quemado).
+- 111-112 "Ingrese el código": capa con los números 1–9 encima de su video (Doc: "el codigo que sea 2247", va en el título).
+- 113-114 "Solo los hombres entenderán": tras sus gestos, los aviones Invierno/Verano del Short (cuadro del .rar, sin la
+  marca de agua ni sus letreros, que se rehacen en Cocogoose) dentro de la zona segura.
 - 119-120 tomates: Doc "No pongas la misma imagen, haz una de cero" → `tomates_119.mjs` (vectores) → aquí solo se copia.
 
     G=$(npm root -g)/ node scripts/marryto/tomates_119.mjs
@@ -19,6 +22,8 @@ FUE = PUB / "fuentes"
 # par → (id del Short, caja en la miniatura 1080×1920) — solo la imagen, sin títulos
 RECORTES = {
     "109-110": ("EZXTUD-7UA4", (34, 208, 1046, 830)),  # perros en el césped
+    # miniatura de 1215×2160: el cuadro del pavo hasta justo encima del título del Short (pierde ~55 px del mantel)
+    "117-118": ("5My41Lf87Yk", (118, 58, 1097, 767)),
 }
 
 
@@ -63,6 +68,52 @@ def lee_esto():
     print("105-106", im.size)
 
 
+def teclado():
+    """PNG transparente 1080×1920: números 1–9 en blanco con borde negro, como el Short, dentro de la zona segura
+    Marryto sale más abajo que el chico del Short: el teclado va ENCIMA de su cabeza (entre el título y su frente, que
+    llega como mucho a y 798), y él señala hacia arriba a los números."""
+    im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    f = ImageFont.truetype(str(FUE / "fredoka700.ttf"), 92)
+    cols, filas = [230, 540, 850], [495, 610, 725]
+    for i in range(9):
+        x, y = cols[i % 3], filas[i // 3]
+        d.text((x, y), str(i + 1), font=f, fill="white", anchor="mm", stroke_width=9, stroke_fill="black")
+    im.save(MAT / "dic-111-112-numeros.png")
+    print("111-112 números", im.getbbox())
+
+
+def aviones():
+    """Fotograma 1080×1920 de los aviones (113-114): fondo negro, las dos fotos a 834 px (x 48–882, zona segura)."""
+    import subprocess
+
+    import cv2
+    import numpy as np
+
+    tmp = MAT / "orig/dic-113-114-cuadro.png"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "5.5", "-i", str(PUB / "shorts/dic/ej113-114.mp4"),
+                    "-frames:v", "1", str(tmp)], check=True)
+    a = cv2.imread(str(tmp))
+    m = np.zeros(a.shape[:2], np.uint8)
+    for x0, y0, x1, y1 in [(0, 405, 100, 505), (640, 540, 975, 625), (635, 1128, 935, 1215)]:  # marca, Invierno, Verano
+        m[y0:y1, x0:x1] = 255
+    a = cv2.inpaint(a, m, 9, cv2.INPAINT_TELEA)
+    foto = Image.fromarray(cv2.cvtColor(a, cv2.COLOR_BGR2RGB))
+    arriba, abajo = foto.crop((0, 368, 1080, 1031)), foto.crop((0, 1033, 1080, 1551))
+    W, X, Y, HUECO = 834, 48, 370, 10
+    lienzo = Image.new("RGB", (1080, 1920), "black")
+    d = ImageDraw.Draw(lienzo)
+    f = ImageFont.truetype(str(FUE / "cocogoose.ttf"), 64)
+    y = Y
+    for parte, texto in [(arriba, "Invierno"), (abajo, "Verano")]:
+        p = parte.resize((W, round(parte.height * W / parte.width)), Image.LANCZOS)
+        lienzo.paste(p, (X, y))
+        d.text((X + W - 40, y + 40), texto, font=f, fill="white", anchor="ra", stroke_width=8, stroke_fill="black")
+        y += p.height + HUECO
+    lienzo.save(MAT / "dic-113-114-aviones.png")
+    print("113-114 aviones hasta y", y - HUECO)
+
+
 def propias():
     for par, nombre in {"119-120": "dic-119-120-tomates.png"}.items():
         im = Image.open(MAT / "orig" / nombre).convert("RGB")
@@ -73,4 +124,6 @@ def propias():
 if __name__ == "__main__":
     recortes()
     lee_esto()
+    teclado()
+    aviones()
     propias()
