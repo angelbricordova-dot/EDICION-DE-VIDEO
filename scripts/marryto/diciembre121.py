@@ -22,10 +22,10 @@ SHORT = {"c121": "ZBBv74itOUQ", "122-123": "OxePOZHzjPY", "124-125": "kBO0aFIzMP
 # - 121, 122-123, 126-127, 128-129: "Soba que soba" desde el 0,0 s (0,94–0,96) → la completa, hasta 8 s.
 # - 124-125: "Dame hombro" (Kevin Wai) desde el 10,09 s (0,92) → la completa, hasta 8 s.
 SOBA = ("marryto/audio/canciones/soba-que-soba.mp3", 0.0)
-KEVIN = ("marryto/audio/canciones/kevin-wai.mp3", 10.091)
+KEVIN = ("marryto/audio/md124-125-nivel.mp3", 0.0)  # kevin-wai.mp3 desde 10,091 s, nivelada a −11 LUFS (venía a −7,8)
 CANCION = {"c121": SOBA, "122-123": SOBA, "124-125": KEVIN, "126-127": SOBA, "128-129": SOBA}
 DUR = {"c121": 8.0, "122-123": 8.0, "124-125": 8.0, "126-127": 8.0, "128-129": 8.0}
-DUR_CLAVE = {"d122": 7.45, "d124": 6.75, "d126": 7.55, "d128": 7.6}
+DUR_CLAVE = {"d122": 7.45, "d124": 6.75, "d126": 7.55, "d128": 7.2, "d129": 7.75}
 DIECINUEVE = "Cuántos 19 hay?"
 SIETE = "Cuántos 7 hay?"
 PERROS = "Yo veo 10 perros\nY tú?"
@@ -41,8 +41,8 @@ VIDEOS = {
     "d125": ("124-125", PERROS, (8.9, 16.9)),       # Inter: manos juntas, manos abiertas, 😮 (17,0 va a apagar)
     "d126": ("126-127", OJOS_UN, (1.4, 8.95)),      # Inter: toca la pantalla, ojos entornados, 😮, señala sonriendo
     "d127": ("126-127", OJOS_UN, (10.0, 18.0)),     # roja: barbilla, toca, ojos entornados, 😮, señala sonriendo
-    "d128": ("128-129", OJOS_AL, (1.0, 8.6)),       # roja: se acerca, toca, ojos entornados, 😮, señala sonriendo
-    "d129": ("128-129", OJOS_AL, (10.0, 18.0)),     # Inter: barbilla, toca, ojos entornados, 😮, sonrisa
+    "d128": ("128-129", OJOS_AL, (1.4, 8.6)),       # empieza ya ladeando la cabeza (antes, cara normal)  # roja: se acerca, toca, ojos entornados, 😮, señala sonriendo
+    "d129": ("128-129", OJOS_AL, (10.25, 18.0)),    # empieza con la mano ya en la barbilla  # Inter: barbilla, toca, ojos entornados, 😮, sonrisa
 }
 IMAGEN_CLAVE = {"d121": "dic-121.jpg", "d121b": "dic-121.jpg"}
 ANCHO = {"c121": 700, "122-123": 800, "124-125": 880, "126-127": 660, "128-129": 740}

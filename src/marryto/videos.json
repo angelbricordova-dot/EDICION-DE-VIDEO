@@ -14812,8 +14812,8 @@
   "velocidad": 1.0,
   "titulo": "Yo veo 10 perros\nY tú?",
   "sinTexto": false,
-  "audio": "marryto/audio/canciones/kevin-wai.mp3",
-  "audioDesde": 10.091,
+  "audio": "marryto/audio/md124-125-nivel.mp3",
+  "audioDesde": 0.0,
   "audioBucle": false,
   "coco": true,
   "caraX": 540,
@@ -14857,8 +14857,8 @@
   "velocidad": 1.0,
   "titulo": "Yo veo 10 perros\nY tú?",
   "sinTexto": false,
-  "audio": "marryto/audio/canciones/kevin-wai.mp3",
-  "audioDesde": 10.091,
+  "audio": "marryto/audio/md124-125-nivel.mp3",
+  "audioDesde": 0.0,
   "audioBucle": false,
   "coco": true,
   "caraX": 540,
@@ -14986,9 +14986,9 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 1.0,
+  "inicio": 1.4,
   "fin": 8.6,
-  "duracion": 7.6,
+  "duracion": 7.2,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces y cierra\nlos ojos al 80%",
   "sinTexto": false,
@@ -15014,9 +15014,9 @@
    60,
    60
   ],
-  "frenteY": 840,
+  "frenteY": 839,
   "ojosY": 945,
-  "ojosX": 571
+  "ojosX": 572
  },
  "d129": {
   "estilo": "superpuesto",
@@ -15031,9 +15031,9 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 10.0,
+  "inicio": 10.25,
   "fin": 18.0,
-  "duracion": 8.0,
+  "duracion": 7.75,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces y cierra\nlos ojos al 80%",
   "sinTexto": false,
@@ -15059,8 +15059,8 @@
    60,
    60
   ],
-  "frenteY": 835,
-  "ojosY": 951,
-  "ojosX": 559
+  "frenteY": 830,
+  "ojosY": 949,
+  "ojosX": 560
  }
 }
