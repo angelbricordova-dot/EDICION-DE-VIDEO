@@ -14536,9 +14536,9 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 3.6,
-  "fin": 10.4,
-  "duracion": 6.8,
+  "inicio": 3.3,
+  "fin": 9.95,
+  "duracion": 6.65,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces para\nencontrar el 4º objeto",
   "sinTexto": false,
@@ -14564,9 +14564,9 @@
    60,
    60
   ],
-  "frenteY": 801,
-  "ojosY": 925,
-  "ojosX": 524
+  "frenteY": 846,
+  "ojosY": 937,
+  "ojosX": 517
  },
  "d116": {
   "estilo": "superpuesto",

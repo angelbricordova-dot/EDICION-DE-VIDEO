@@ -34,7 +34,7 @@ CANCION = {"105-106": SOBA8, "117-118": SOBA8, "119-120": SOBA8, "107-108": CORA
            "113-114": ("marryto/audio/md113-114-nivel.mp3", 0.0)}
 DUR = {"105-106": 8.0, "117-118": 8.0, "119-120": 8.0, "107-108": 6.8, "115-116": 6.8, "109-110": 6.17,
        "111-112": 7.3, "113-114": 7.05}
-DUR_CLAVE = {"d112": 6.7, "d119": 7.65}
+DUR_CLAVE = {"d112": 6.7, "d119": 7.65, "d115": 6.65}
 DIF = "Encuentra las\n4 diferencias"
 OJOS = "Toca 2 veces y cierra\nlos ojos al 80%"
 OBJETO = "Toca 2 veces para\nencontrar el 4º objeto"
@@ -54,7 +54,7 @@ VIDEOS = {
     "d112": ("111-112", CODIGO, (10.35, 17.05)),  # 22-dic: empezaba antes de tiempo → desde que sube la mano  # roja: señala arriba, manos, se encoge
     "d113": ("113-114", HOMBRES, (1.65, 5.25)),  # 22-dic: acaba cuando la palma tapa la cámara (5,22)  # roja: señala arriba, chitón, saluda con la mano
     "d114": ("113-114", HOMBRES, (9.85, 13.45)),  # 22-dic: la palma tapa la cámara en 13,45  # Inter: señala arriba con las dos manos, chitón, mano abierta
-    "d115": ("115-116", OBJETO, (1.0, 10.4)),    # Inter: barbilla, señala la pantalla, 😮, saluda sonriendo
+    "d115": ("115-116", OBJETO, (3.3, 9.95)),    # 22-dic: en 10,1 va a apagar la cámara → acaba en 9,95  # Inter: barbilla, señala la pantalla, 😮, saluda sonriendo
     "d116": ("115-116", OBJETO, (11.6, 20.3)),   # roja: dedo en la sien, barbilla, señala, 😮, sonrisa
     "d117": ("117-118", GIRA, (1.6, 9.6)),       # roja: móvil a la cara y lo gira, 😮, se tapa la frente
     "d118": ("117-118", GIRA, (14.3, 22.3)),     # Inter: gira el móvil, ojos abiertos, sonrisa

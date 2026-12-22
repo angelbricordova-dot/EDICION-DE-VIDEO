@@ -706,7 +706,8 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   `scripts/marryto/diferencias_dic107.py` con 3 cambios (título "4"): 107 banco rojo, sin Nike, sin la estrella del Inter;
   108 toldo azul, sin la cruz del collar, flores amarillas. A|B lado a lado con marco azul, como el Short, sobre el color
   de su banda. Una imagen por video (`IMAGEN_CLAVE`), ancho 920.
-- 107 acaba en 18,0 s del bruto (en 18,1 relaja la cara).
+- 107 acaba en 18,0 s del bruto (en 18,1 relaja la cara). 115 (corrección de Alejandro): en 10,1 va a apagar la
+  cámara → 3,3–9,95 (6,65 s).
 - **115-116**: imagen entera que mandó Alejandro (`dic-115-116.jpg`, 1074×928), ancho 780, título debajo de la imagen
   (`SOLAPE_PAR` −30) para no tapar "gafas".
 - Versiones anteriores de 111–114, 119, 120 en `out/marryto/enviar/diciembre/versiones-anteriores/*-v21dic.mp4`.
