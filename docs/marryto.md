@@ -722,3 +722,9 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   (pedido el .rar a Alejandro).
 - Imágenes recortadas de la miniatura (`scripts/marryto/material_dic121.py`): dic-121, dic-122-123, dic-126-127,
   dic-128-129. 124-125: prompt de Gemini en `out/marryto/gemini/prompts-124-125.txt` (9 perros, título "10").
+- 22-dic (Alejandro mandó el .rar `21qoaksd` y la imagen de perros): Shorts en `shorts/dic/ej121.mp4`, `ej122-123` …
+  `ej128-129`. Canciones: "Soba que soba" desde el 0 en 121, 122-123, 126-127, 128-129; "Dame hombro" (Kevin Wai)
+  desde el 10,09 s en 124-125. Config `scripts/marryto/diciembre121.py` (d121, d121b extra Inter, d122…d129).
+  Duraciones: 8 s salvo 122 (7,45: empieza ya mirando arriba y acaba en la sonrisa), 124 (6,75), 126 (7,55), 128 (7,6).
+  124-125: imagen de Gemini de Alejandro con 9 perros (2 en la ventana, bichón, beagle en la cesta, yorkie en la silla,
+  salchicha bajo la mesa, pug en la caja, corgi junto a la nevera, golden en la alfombra), título "Yo veo 10 perros".
