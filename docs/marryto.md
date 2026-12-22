@@ -711,3 +711,14 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - **115-116**: imagen entera que mandó Alejandro (`dic-115-116.jpg`, 1074×928), ancho 780, título debajo de la imagen
   (`SOLAPE_PAR` −30) para no tapar "gafas".
 - Versiones anteriores de 111–114, 119, 120 en `out/marryto/enviar/diciembre/versiones-anteriores/*-v21dic.mp4`.
+
+## Diciembre 121–129 (22-dic)
+- Drive: carpetas "Video 120-121" (Short ZBBv74itOUQ "Cuántos 19 hay?", 2 tomas: roja 0–9,9 e Inter 10–21,8),
+  122-123 OxePOZHzjPY "Cuántos 7 hay?", 124-125 kBO0aFIzMPU "Yo veo 10 perros Y tu?" (Doc: "Haz una imagen nueva"),
+  126-127 q7dsuI3VkJs "Toca 2 veces y cierra los ojos un 80%" (calle desde arriba), 128-129 if317pXi_og "…al 80%"
+  (ojo de pez). Cada bruto trae 2 tomas (10 tomas para 9 números). Proxies: `vdc121.mp4` (sin enlazar a vd120/vd121
+  para no pisar el 120) y `vd122-123` … `vd128-129`.
+- Los brutos están en silencio (−50 LUFS): no hay instrucciones habladas y la canción hay que sacarla de los Shorts
+  (pedido el .rar a Alejandro).
+- Imágenes recortadas de la miniatura (`scripts/marryto/material_dic121.py`): dic-121, dic-122-123, dic-126-127,
+  dic-128-129. 124-125: prompt de Gemini en `out/marryto/gemini/prompts-124-125.txt` (9 perros, título "10").
