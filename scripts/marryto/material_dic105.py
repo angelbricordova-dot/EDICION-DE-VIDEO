@@ -84,7 +84,7 @@ def teclado():
 
 
 def aviones():
-    """Fotograma 1080×1920 de los aviones (113-114): fondo negro, las dos fotos a 834 px (x 48–882, zona segura)."""
+    """Fotograma 1080×1920 de los aviones (113-114): fondo negro y las dos fotos como en el Short."""
     import subprocess
 
     import cv2
@@ -99,23 +99,20 @@ def aviones():
         m[y0:y1, x0:x1] = 255
     a = cv2.inpaint(a, m, 9, cv2.INPAINT_TELEA)
     foto = Image.fromarray(cv2.cvtColor(a, cv2.COLOR_BGR2RGB))
-    arriba, abajo = foto.crop((0, 368, 1080, 1031)), foto.crop((0, 1033, 1080, 1551))
-    W, X, Y, HUECO = 834, 48, 370, 10
+    # 22-dic: Alejandro pidió las fotos encuadradas como en el Short (a todo el ancho, misma altura)
     lienzo = Image.new("RGB", (1080, 1920), "black")
+    lienzo.paste(foto.crop((0, 368, 1080, 1551)), (0, 368))
     d = ImageDraw.Draw(lienzo)
-    f = ImageFont.truetype(str(FUE / "cocogoose.ttf"), 64)
-    y = Y
-    for parte, texto in [(arriba, "Invierno"), (abajo, "Verano")]:
-        p = parte.resize((W, round(parte.height * W / parte.width)), Image.LANCZOS)
-        lienzo.paste(p, (X, y))
-        d.text((X + W - 40, y + 40), texto, font=f, fill="white", anchor="ra", stroke_width=8, stroke_fill="black")
-        y += p.height + HUECO
+    f = ImageFont.truetype(str(FUE / "cocogoose.ttf"), 70)
+    for (cx, cy), texto in [((808, 583), "Invierno"), ((790, 1171), "Verano")]:
+        d.text((cx, cy), texto, font=f, fill="white", anchor="mm", stroke_width=7, stroke_fill="black")
     lienzo.save(MAT / "dic-113-114-aviones.png")
-    print("113-114 aviones hasta y", y - HUECO)
+    y = 1551
+    print("113-114 aviones hasta y", y)
 
 
 def propias():
-    for par, nombre in {"119-120": "dic-119-120-tomates.png"}.items():
+    for par, nombre in {"119-120": "dic-119-120-fresas.png"}.items():
         im = Image.open(MAT / "orig" / nombre).convert("RGB")
         im.save(MAT / f"dic-{par}.jpg", quality=95)
         print(par, im.size)

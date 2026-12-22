@@ -693,3 +693,19 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   letreros rehechos en Cocogoose, a 834 px dentro de la zona segura). En estos 4 no hay banda (formato del Short).
 - 117-118: el título del Short tapa el borde de abajo del cuadro del pavo → recortado justo encima (se pierde un poco
   del mantel). 115-116: el título tapa los pies de la chica y la etiqueta "gafas" → pedida la imagen entera a Alejandro.
+
+### Correcciones 22-dic (105–120)
+- **111-112**: música que mandó Alejandro, "Dreamcore" (sped up) desde el 55,85 s (`md111-112-dreamcore.mp3`, −11 LUFS).
+  112 empezaba antes de tiempo → ahora empieza cuando ya sube la mano (10,35–17,05, 6,7 s; `DUR_CLAVE`).
+- **113-114**: el corte a los aviones cae cuando la palma tapa toda la cámara (113 en 5,25 s, 114 en 13,45 s del bruto),
+  como el Short. Aviones **a todo el ancho, en la misma posición que el Short** (y 368–1551), sin la marca de agua y con
+  "Invierno"/"Verano" donde estaban.
+- **119-120**: fresas en vez de tomates (`scripts/marryto/fresas_119.mjs`, 12 a la vista + 2 escondidas), título
+  "Cuántas fresas hay?". 119 acaba en 7,95 s (en 8,05 se acerca a la cámara) → 7,65 s.
+- **107-108**: imágenes de Gemini de Alejandro (`orig/dic-107-gemini.jpg`, `dic-108-gemini.jpg`); la B la hace
+  `scripts/marryto/diferencias_dic107.py` con 3 cambios (título "4"): 107 banco rojo, sin Nike, sin la estrella del Inter;
+  108 toldo azul, sin la cruz del collar, flores amarillas. A|B lado a lado con marco azul, como el Short, sobre el color
+  de su banda. Una imagen por video (`IMAGEN_CLAVE`), ancho 920.
+- **115-116**: imagen entera que mandó Alejandro (`dic-115-116.jpg`, 1074×928), ancho 780, título debajo de la imagen
+  (`SOLAPE_PAR` −30) para no tapar "gafas".
+- Versiones anteriores de 111–114, 119, 120 en `out/marryto/enviar/diciembre/versiones-anteriores/*-v21dic.mp4`.
