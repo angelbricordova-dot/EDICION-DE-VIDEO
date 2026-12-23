@@ -25,7 +25,7 @@ SOBA = ("marryto/audio/canciones/soba-que-soba.mp3", 0.0)
 KEVIN = ("marryto/audio/md124-125-nivel.mp3", 0.0)  # kevin-wai.mp3 desde 10,091 s, nivelada a −11 LUFS (venía a −7,8)
 CANCION = {"c121": SOBA, "122-123": SOBA, "124-125": KEVIN, "126-127": SOBA, "128-129": SOBA}
 DUR = {"c121": 8.0, "122-123": 8.0, "124-125": 8.0, "126-127": 8.0, "128-129": 8.0}
-DUR_CLAVE = {"d122": 7.45, "d124": 6.75, "d126": 7.55, "d128": 7.2, "d129": 7.75}
+DUR_CLAVE = {"d122": 6.3, "d124": 6.75, "d126": 7.55, "d128": 7.2, "d129": 7.75}
 DIECINUEVE = "Cuántos 19 hay?"
 SIETE = "Cuántos 7 hay?"
 PERROS = "Yo veo 10 perros\nY tú?"
@@ -35,7 +35,7 @@ OJOS_AL = "Toca 2 veces y cierra\nlos ojos al 80%"
 VIDEOS = {
     "d121": ("c121", DIECINUEVE, (1.4, 9.4)),       # roja: dedo en la sien, cuenta con las manos, manos a la cabeza, 😮
     "d121b": ("c121", DIECINUEVE, (13.4, 21.4)),    # Inter (extra): manos a la cara, cuenta, 😮, sonrisa grande
-    "d122": ("122-123", SIETE, (0.25, 7.7)),        # Inter: mira arriba, cuenta con los dedos, 😮, sonrisa
+    "d122": ("122-123", SIETE, (1.0, 7.3)),        # 23-dic: sin el arranque ni cuando la para        # Inter: mira arriba, cuenta con los dedos, 😮, sonrisa
     "d123": ("122-123", SIETE, (11.1, 19.1)),       # roja: dedos en la sien, cuenta, manos abiertas, 😮 (19,25 va a apagar)
     "d124": ("124-125", PERROS, (0.5, 7.25)),       # roja: mano en la barbilla, manos abiertas, señala (7,5 cara normal)
     "d125": ("124-125", PERROS, (8.9, 16.9)),       # Inter: manos juntas, manos abiertas, 😮 (17,0 va a apagar)
@@ -50,7 +50,7 @@ ARRIBA = 190
 SOLAPE = 20
 SOLAPE_PAR = {}
 TAM = 64
-BLANCO, NEGRO = "#fff", "#000"
+BLANCO, NEGRO = "#fff", "#262526"  # 23-dic (Fernando): negro → gris como antes
 PRIMERA = {"d121", "d122", "d124", "d126", "d128"}  # 1.ª toma de cada bruto → banda blanca
 
 

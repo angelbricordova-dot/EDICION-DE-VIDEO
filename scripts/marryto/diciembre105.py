@@ -34,10 +34,10 @@ CANCION = {"105-106": SOBA8, "117-118": SOBA8, "119-120": SOBA8, "107-108": CORA
            "113-114": ("marryto/audio/md113-114-nivel.mp3", 0.0)}
 DUR = {"105-106": 8.0, "117-118": 8.0, "119-120": 8.0, "107-108": 6.8, "115-116": 6.8, "109-110": 6.17,
        "111-112": 7.3, "113-114": 7.05}
-DUR_CLAVE = {"d112": 6.7, "d119": 7.65, "d115": 6.65}
+DUR_CLAVE = {"d112": 6.7, "d119": 6.9, "d115": 6.65}
 DIF = "Encuentra las\n4 diferencias"
 OJOS = "Toca 2 veces y cierra\nlos ojos al 80%"
-OBJETO = "Toca 2 veces para\nencontrar el 4º objeto"
+OBJETO = "Toca 2 veces para\nencontrar el 5º objeto"  # 23-dic (Fernando): "pon 5º objeto que hay 5"
 GIRA = "Toca 2 veces y\ngira el móvil 🔄"
 TOMATES = "Cuántas fresas hay?"  # 22-dic: antes tomates; Alejandro pidió fresas (fresas_119.mjs)
 CODIGO = "Ingrese el código\n2247"
@@ -48,8 +48,8 @@ VIDEOS = {
     "d106": ("105-106", "", (13.6, 21.6)),       # Inter: piensa, cuenta con los dedos, 😮, señala con las dos manos
     "d107": ("107-108", DIF, (9.2, 18.0)),       # 22-dic: en 18,1 relaja la cara → acaba en 18,0  # Inter (habla hasta 8,1): cuenta los dedos, 😮 con la mano abierta
     "d108": ("107-108", DIF, (29.4, 38.6)),      # roja (habla hasta 28,2): ✌️ pensando, 😮 con la mano abierta
-    "d109": ("109-110", OJOS, (1.6, 11.1)),      # Inter: entorna los ojos, 😮, señala sonriendo
-    "d110": ("109-110", OJOS, (12.4, 22.0)),  # roja: entorna los ojos, 😮, puños sonriendo
+    "d109": ("109-110", OJOS, (2.1, 8.27)),      # 23-dic (Fernando): que se vea el doble toque (mano en 2,7)      # Inter: entorna los ojos, 😮, señala sonriendo
+    "d110": ("109-110", OJOS, (12.6, 18.77)),    # 23-dic (Fernando): que se vea el doble toque (mano en 13,3)  # roja: entorna los ojos, 😮, puños sonriendo
     "d111": ("111-112", CODIGO, (1.1, 8.4)),     # Inter: señala arriba con las dos manos, manos, brazos, puños
     "d112": ("111-112", CODIGO, (10.35, 17.05)),  # 22-dic: empezaba antes de tiempo → desde que sube la mano  # roja: señala arriba, manos, se encoge
     "d113": ("113-114", HOMBRES, (1.65, 5.25)),  # 22-dic: acaba cuando la palma tapa la cámara (5,22)  # roja: señala arriba, chitón, saluda con la mano
@@ -58,7 +58,7 @@ VIDEOS = {
     "d116": ("115-116", OBJETO, (11.6, 20.3)),   # roja: dedo en la sien, barbilla, señala, 😮, sonrisa
     "d117": ("117-118", GIRA, (1.6, 9.6)),       # roja: móvil a la cara y lo gira, 😮, se tapa la frente
     "d118": ("117-118", GIRA, (14.3, 22.3)),     # Inter: gira el móvil, ojos abiertos, sonrisa
-    "d119": ("119-120", TOMATES, (0.3, 7.95)),   # 22-dic: en 8,05 va a acercarse a la cámara → acaba en 7,95  # Inter: barbilla, cuenta con los dedos, manos, sonrisa
+    "d119": ("119-120", TOMATES, (0.3, 7.2)),    # 23-dic: desde 7,4 se acerca a la cámara → acaba en 7,2  # Inter: barbilla, cuenta con los dedos, manos, sonrisa
     "d120": ("119-120", TOMATES, (10.5, 18.5)),  # roja: mano en la mejilla, ✌️, manos, 😮, sonrisa
 }
 # 113-114: su parte dura 3,6 s y acaba con la palma tapando la cámara, como el Short (allí la palma tapa en 3,5 s y
@@ -71,11 +71,16 @@ ARRIBA = 190
 SOLAPE = 20
 SOLAPE_PAR = {"115-116": -30}  # 22-dic: imagen entera; el título va debajo para no tapar la etiqueta "gafas"
 TAM = 64
-BLANCO, NEGRO = "#fff", "#000"
+# 23-dic (Fernando): "el fondo negro oscuro no, hazlo como antes que era más grisáceo" → #262526 (el gris de 24-49);
+# y si la imagen es blanca, la banda clara lleva un color pálido para que contraste (105 rosa, 115 amarillo)
+BLANCO, NEGRO = "#fff", "#262526"
+CLARO_CLAVE = {"d105": "#FFD9D6", "d115": "#FFF2B3"}
 
 
 def fondo(clave, par):
     """18-dic (Fernando): en cada par, el primer video con la banda de arriba BLANCA y el segundo NEGRA."""
+    if clave in CLARO_CLAVE:
+        return CLARO_CLAVE[clave]
     return BLANCO if clave[1:] == par.split("-")[0] else NEGRO
 
 

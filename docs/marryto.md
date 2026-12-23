@@ -729,3 +729,19 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   y 129 (7,75): 128-129 empezaban con la cara normal. 124-125 con `md124-125-nivel.mp3` (Kevin Wai venía a −7,8 LUFS).
   124-125: imagen de Gemini de Alejandro con 9 perros (2 en la ventana, bichón, beagle en la cesta, yorkie en la silla,
   salchicha bajo la mesa, pug en la caja, corgi junto a la nevera, golden en la alfombra), título "Yo veo 10 perros".
+
+### Correcciones 23-dic (Fernando + Alejandro)
+- **Regla nueva de fondos (Fernando):** la banda de arriba tiene que contrastar con la imagen. Si la imagen es blanca y
+  la banda iba blanca, se pone un color **pálido** (amarillo clarito o rosa-rojo clarito): 105 rosa #FFD9D6 (tarjeta
+  crema), 115 amarillo #FFF2B3. **La banda "negra" vuelve a ser gris #262526** ("el negro oscuro no, como antes, más
+  grisáceo"); aplicado a todos los de banda oscura desde 106 (`NEGRO` en diciembre105.py y diciembre121.py; dic-108.jpg
+  rehecho con borde gris).
+- 109-110: tenían que verse **los 2 toques** (antes empezaban a la mitad): 109 2,1–8,27 (mano en 2,7), 110 12,6–18,77
+  (mano en 13,3); la música del Short dura 6,17 s.
+- 111-112: números "como en el ejemplo, más separados y más abajo": rejilla 215/540/855 × 1170/1410/1650 sobre el torso
+  (Short 218/536/836 × 1076/1380/1690). La fila 7-8-9 queda bajo la zona segura, como en el Short.
+- 113-114: aviones más pequeños por la zona segura de YouTube: encuadre del Short escalado a 834 px en x 48–882,
+  y 379–1293.
+- 115-116: "encontrar el **5º** objeto" (hay 5 en la imagen; aquí no se aplica el "uno más").
+- 122 (Alejandro): sin el arranque ni el final cuando la para → 1,0–7,3 (6,3 s). 119: aún se veía acercarse → 0,3–7,2.
+- Versiones anteriores en `out/marryto/enviar/diciembre/versiones-anteriores/*-v22dic.mp4`.

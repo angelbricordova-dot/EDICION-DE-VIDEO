@@ -13929,7 +13929,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#fff",
+  "fondoArriba": "#FFD9D6",
   "imagen": "marryto/material/dic-105-106.jpg",
   "caja": [
    250,
@@ -13974,7 +13974,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-105-106.jpg",
   "caja": [
    250,
@@ -14004,8 +14004,8 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 4.93,
-  "fin": 11.1,
+  "inicio": 2.1,
+  "fin": 8.27,
   "duracion": 6.17,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces y cierra\nlos ojos al 80%",
@@ -14032,9 +14032,9 @@
    60,
    60
   ],
-  "frenteY": 846,
-  "ojosY": 946,
-  "ojosX": 503
+  "frenteY": 852,
+  "ojosY": 948,
+  "ojosX": 501
  },
  "d110": {
   "estilo": "superpuesto",
@@ -14049,8 +14049,8 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 15.83,
-  "fin": 22.0,
+  "inicio": 12.6,
+  "fin": 18.77,
   "duracion": 6.17,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces y cierra\nlos ojos al 80%",
@@ -14064,7 +14064,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-109-110.jpg",
   "caja": [
    90,
@@ -14077,9 +14077,9 @@
    60,
    60
   ],
-  "frenteY": 852,
-  "ojosY": 955,
-  "ojosX": 512
+  "frenteY": 856,
+  "ojosY": 957,
+  "ojosX": 525
  },
  "d111": {
   "estilo": "superpuesto",
@@ -14267,8 +14267,8 @@
   "desplazar": true,
   "separacion": 70,
   "inicio": 0.3,
-  "fin": 7.95,
-  "duracion": 7.65,
+  "fin": 7.2,
+  "duracion": 6.9,
   "velocidad": 1.0,
   "titulo": "Cuántas fresas hay?",
   "sinTexto": false,
@@ -14294,9 +14294,9 @@
    60,
    60
   ],
-  "frenteY": 865,
+  "frenteY": 864,
   "ojosY": 970,
-  "ojosX": 525
+  "ojosX": 521
  },
  "d120": {
   "estilo": "superpuesto",
@@ -14326,7 +14326,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-119-120.jpg",
   "caja": [
    130,
@@ -14416,7 +14416,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-117-118.jpg",
   "caja": [
    110,
@@ -14506,7 +14506,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-108.jpg",
   "caja": [
    80,
@@ -14540,7 +14540,7 @@
   "fin": 9.95,
   "duracion": 6.65,
   "velocidad": 1.0,
-  "titulo": "Toca 2 veces para\nencontrar el 4º objeto",
+  "titulo": "Toca 2 veces para\nencontrar el 5º objeto",
   "sinTexto": false,
   "audio": "marryto/audio/md107-108-nivel.mp3",
   "audioDesde": 0.0,
@@ -14551,7 +14551,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#fff",
+  "fondoArriba": "#FFF2B3",
   "imagen": "marryto/material/dic-115-116.jpg",
   "caja": [
    150,
@@ -14585,7 +14585,7 @@
   "fin": 20.3,
   "duracion": 6.8,
   "velocidad": 1.0,
-  "titulo": "Toca 2 veces para\nencontrar el 4º objeto",
+  "titulo": "Toca 2 veces para\nencontrar el 5º objeto",
   "sinTexto": false,
   "audio": "marryto/audio/md107-108-nivel.mp3",
   "audioDesde": 0.0,
@@ -14596,7 +14596,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-115-116.jpg",
   "caja": [
    150,
@@ -14686,7 +14686,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-121.jpg",
   "caja": [
    190,
@@ -14716,9 +14716,9 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 0.25,
-  "fin": 7.7,
-  "duracion": 7.45,
+  "inicio": 1.0,
+  "fin": 7.3,
+  "duracion": 6.3,
   "velocidad": 1.0,
   "titulo": "Cuántos 7 hay?",
   "sinTexto": false,
@@ -14744,7 +14744,7 @@
    60,
    60
   ],
-  "frenteY": 839,
+  "frenteY": 836,
   "ojosY": 931,
   "ojosX": 493
  },
@@ -14776,7 +14776,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-122-123.jpg",
   "caja": [
    140,
@@ -14866,7 +14866,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-124-125.jpg",
   "caja": [
    100,
@@ -14956,7 +14956,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-126-127.jpg",
   "caja": [
    210,
@@ -15046,7 +15046,7 @@
   "caraAncho": 300,
   "textoTam": 64,
   "zoomMax": 1,
-  "fondoArriba": "#000",
+  "fondoArriba": "#262526",
   "imagen": "marryto/material/dic-128-129.jpg",
   "caja": [
    170,

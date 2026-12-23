@@ -4,7 +4,7 @@ El título dice "Encuentra las 4 diferencias" → la imagen B lleva 3 cambios (e
 - 107: banco marrón → rojo; sin el logo de Nike; sin la estrella encima del escudo del Inter.
 - 108: toldo grande de arriba verde → azul; sin la cruz del collar; flores rosas de la maceta de la izquierda →
   amarillas.
-Como en el Short: A y B lado a lado con marco azul redondeado, sobre el color de la banda (107 blanco, 108 negro).
+Como en el Short: A y B lado a lado con marco azul redondeado, sobre el color de la banda (107 blanco, 108 gris #262526).
 
     python3 scripts/marryto/diferencias_dic107.py   (→ material/dic-107.jpg y dic-108.jpg)
 """
@@ -112,7 +112,7 @@ def lado_a_lado(a, b, fondo):
 
 
 def main():
-    for n, funcion, fondo in (("107", b_107, "white"), ("108", b_108, "black")):
+    for n, funcion, fondo in (("107", b_107, "white"), ("108", b_108, "#262526")):  # 23-dic: banda gris
         print(n)
         a = cv2.imread(str(MAT / "orig" / f"dic-{n}-gemini.jpg"))
         b = a.copy()

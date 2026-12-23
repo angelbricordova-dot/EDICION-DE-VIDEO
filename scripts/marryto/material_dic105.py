@@ -69,16 +69,17 @@ def lee_esto():
 
 
 def teclado():
-    """PNG transparente 1080×1920: números 1–9 en blanco con borde negro, como el Short, dentro de la zona segura
-    Marryto sale más abajo que el chico del Short: el teclado va ENCIMA de su cabeza (entre el título y su frente, que
-    llega como mucho a y 798), y él señala hacia arriba a los números."""
+    """PNG transparente 1080×1920: números 1–9 en blanco con borde negro, como el Short.
+    23-dic (Fernando): "como en el ejemplo, más separados los números y más abajo" → rejilla ancha como el Short
+    (columnas 215/540/855, en el Short 218/536/836) sobre el torso, por debajo de su barbilla (filas 1170/1410/1650;
+    en el Short 1076/1380/1690). Antes iban apretados encima de su cabeza (filas 495/610/725)."""
     im = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    f = ImageFont.truetype(str(FUE / "fredoka700.ttf"), 92)
-    cols, filas = [230, 540, 850], [495, 610, 725]
+    f = ImageFont.truetype(str(FUE / "fredoka700.ttf"), 104)
+    cols, filas = [215, 540, 855], [1170, 1410, 1650]
     for i in range(9):
         x, y = cols[i % 3], filas[i // 3]
-        d.text((x, y), str(i + 1), font=f, fill="white", anchor="mm", stroke_width=9, stroke_fill="black")
+        d.text((x, y), str(i + 1), font=f, fill="white", anchor="mm", stroke_width=7, stroke_fill="black")
     im.save(MAT / "dic-111-112-numeros.png")
     print("111-112 números", im.getbbox())
 
@@ -99,15 +100,23 @@ def aviones():
         m[y0:y1, x0:x1] = 255
     a = cv2.inpaint(a, m, 9, cv2.INPAINT_TELEA)
     foto = Image.fromarray(cv2.cvtColor(a, cv2.COLOR_BGR2RGB))
-    # 22-dic: Alejandro pidió las fotos encuadradas como en el Short (a todo el ancho, misma altura)
+    # 22-dic: Alejandro pidió las fotos encuadradas como en el Short (a todo el ancho, misma altura).
+    # 23-dic (Fernando): "un poco más pequeña, en YouTube se va a cortar por la zona segura" → el mismo encuadre del
+    # Short escalado a 834 px (x 48–882, el borde derecho seguro por debajo de y 778) y centrado en y 244–1428.
+    W, X = 834, 48
+    k = W / 1080
+    fotos = foto.crop((0, 368, 1080, 1551))
+    fotos = fotos.resize((W, round(fotos.height * k)), Image.LANCZOS)
+    Y = 244 + (1184 - fotos.height) // 2
     lienzo = Image.new("RGB", (1080, 1920), "black")
-    lienzo.paste(foto.crop((0, 368, 1080, 1551)), (0, 368))
+    lienzo.paste(fotos, (X, Y))
     d = ImageDraw.Draw(lienzo)
-    f = ImageFont.truetype(str(FUE / "cocogoose.ttf"), 70)
+    f = ImageFont.truetype(str(FUE / "cocogoose.ttf"), round(70 * k))
     for (cx, cy), texto in [((808, 583), "Invierno"), ((790, 1171), "Verano")]:
-        d.text((cx, cy), texto, font=f, fill="white", anchor="mm", stroke_width=7, stroke_fill="black")
+        d.text((X + cx * k, Y + (cy - 368) * k), texto, font=f, fill="white", anchor="mm", stroke_width=6,
+               stroke_fill="black")
     lienzo.save(MAT / "dic-113-114-aviones.png")
-    y = 1551
+    y = Y + fotos.height
     print("113-114 aviones hasta y", y)
 
 
