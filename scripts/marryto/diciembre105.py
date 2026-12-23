@@ -48,7 +48,7 @@ VIDEOS = {
     "d106": ("105-106", "", (13.6, 21.6)),       # Inter: piensa, cuenta con los dedos, 😮, señala con las dos manos
     "d107": ("107-108", DIF, (9.2, 18.0)),       # 22-dic: en 18,1 relaja la cara → acaba en 18,0  # Inter (habla hasta 8,1): cuenta los dedos, 😮 con la mano abierta
     "d108": ("107-108", DIF, (29.4, 38.6)),      # roja (habla hasta 28,2): ✌️ pensando, 😮 con la mano abierta
-    "d109": ("109-110", OJOS, (2.1, 8.27)),      # 23-dic (Fernando): que se vea el doble toque (mano en 2,7)      # Inter: entorna los ojos, 😮, señala sonriendo
+    "d109": ("109-110", OJOS, (2.65, 8.82)),     # 23-dic (Fernando): que se vea el doble toque; empieza al subir la mano (2,7)      # Inter: entorna los ojos, 😮, señala sonriendo
     "d110": ("109-110", OJOS, (12.6, 18.77)),    # 23-dic (Fernando): que se vea el doble toque (mano en 13,3)  # roja: entorna los ojos, 😮, puños sonriendo
     "d111": ("111-112", CODIGO, (1.1, 8.4)),     # Inter: señala arriba con las dos manos, manos, brazos, puños
     "d112": ("111-112", CODIGO, (10.35, 17.05)),  # 22-dic: empezaba antes de tiempo → desde que sube la mano  # roja: señala arriba, manos, se encoge

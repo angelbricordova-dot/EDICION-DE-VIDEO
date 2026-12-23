@@ -736,7 +736,7 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   crema), 115 amarillo #FFF2B3. **La banda "negra" vuelve a ser gris #262526** ("el negro oscuro no, como antes, más
   grisáceo"); aplicado a todos los de banda oscura desde 106 (`NEGRO` en diciembre105.py y diciembre121.py; dic-108.jpg
   rehecho con borde gris).
-- 109-110: tenían que verse **los 2 toques** (antes empezaban a la mitad): 109 2,1–8,27 (mano en 2,7), 110 12,6–18,77
+- 109-110: tenían que verse **los 2 toques** (antes empezaban a la mitad): 109 2,65–8,82 (mano en 2,7), 110 12,6–18,77
   (mano en 13,3); la música del Short dura 6,17 s.
 - 111-112: números "como en el ejemplo, más separados y más abajo": rejilla 215/540/855 × 1170/1410/1650 sobre el torso
   (Short 218/536/836 × 1076/1380/1690). La fila 7-8-9 queda bajo la zona segura, como en el Short.

@@ -14004,8 +14004,8 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 2.1,
-  "fin": 8.27,
+  "inicio": 2.65,
+  "fin": 8.82,
   "duracion": 6.17,
   "velocidad": 1.0,
   "titulo": "Toca 2 veces y cierra\nlos ojos al 80%",
@@ -14032,8 +14032,8 @@
    60,
    60
   ],
-  "frenteY": 852,
-  "ojosY": 948,
+  "frenteY": 850,
+  "ojosY": 947,
   "ojosX": 501
  },
  "d110": {
