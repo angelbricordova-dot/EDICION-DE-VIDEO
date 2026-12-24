@@ -744,4 +744,5 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   y 379–1293.
 - 115-116: "encontrar el **5º** objeto" (hay 5 en la imagen; aquí no se aplica el "uno más").
 - 122 (Alejandro): sin el arranque ni el final cuando la para → 1,0–7,3 (6,3 s). 119: aún se veía acercarse → 0,3–7,2.
+- 24-dic: 129 se veía ir a apagar la cámara (se inclina desde 17,3) → 10,25–17,25 (7,0 s).
 - Versiones anteriores en `out/marryto/enviar/diciembre/versiones-anteriores/*-v22dic.mp4`.
