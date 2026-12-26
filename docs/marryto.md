@@ -746,3 +746,17 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - 122 (Alejandro): sin el arranque ni el final cuando la para → 1,0–7,3 (6,3 s). 119: aún se veía acercarse → 0,3–7,2.
 - 24-dic: 129 se veía ir a apagar la cámara (se inclina desde 17,3) → 10,25–17,25 (7,0 s).
 - Versiones anteriores en `out/marryto/enviar/diciembre/versiones-anteriores/*-v22dic.mp4`.
+
+## Enero 1–12 (26-dic) — reciclar brutos de diciembre, en ESPEJO
+- Audios de Fernando (25-dic): para grabar menos, en enero no manda brutos: **reutilizar las tomas de diciembre**,
+  **invertidas en espejo** (izquierda ↔ derecha) para que no salte el copyright, con **otro color de banda** que el que
+  tuvo (si fue negro → gris, azul pálido…) e **imagen nueva** (la del Short de la instrucción, rehecha). Cada video con
+  una **camiseta distinta a la del anterior** ("una amarilla, otra roja, otra morada… con todos los colores que haya").
+- Drive "01 ENERO" (`1w1wzf7F8ZfvBa9x_i66DL-97CWcF3Agg`): carpetas "Video 1"–"Video 12", solo un Doc con el enlace del
+  Short y la instrucción (rehacer la imagen; 6: que la moto ponga "Marryto"; 11: moto de otros colores; 12: más calidad).
+- Plan de tomas (tipo de reacción que encaja + color alterno), propuesto a Alejandro:
+  1 campana 4º objeto → d64 morada · 2 sorbete → d79 amarilla · 3 el más tonto → d81 negra · 4 claqueta → d63 granate ·
+  5 azul/manzana "dije Rosa" → d91 azul · 6 moto Marryto → d32 amarilla · 7 abuelos 4º objeto → d116 Inter blanca ·
+  8 patitos → d85 negra · 9 cuántos 19 → d121 roja · 10 cuántos 7 → d123 Inter · 11 moto pizza → d33 Milan · 12 80 % → d48 amarilla.
+- Prompts de Gemini en `out/marryto/gemini/enero/prompts-enero.txt` (1, 2, 3, 4, 6, 7, 8, 9, 10, 11); el 5 (texto) y el 12
+  (ilusión del campo de té, mejorar calidad) los hago yo. Falta el .rar con los 12 Shorts para la música.
