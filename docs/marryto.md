@@ -760,3 +760,11 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   8 patitos → d85 negra · 9 cuántos 19 → d121 roja · 10 cuántos 7 → d123 Inter · 11 moto pizza → d33 Milan · 12 80 % → d48 amarilla.
 - Prompts de Gemini en `out/marryto/gemini/enero/prompts-enero.txt` (1, 2, 3, 4, 6, 7, 8, 9, 10, 11); el 5 (texto) y el 12
   (ilusión del campo de té, mejorar calidad) los hago yo. Falta el .rar con los 12 Shorts para la música.
+- **Hecho 26-dic:** `scripts/marryto/enero.py` (claves e1–e12), `material_enero.py` (5 = cuadro de texto en HD con
+  Inter; 12 = campo de té con la mediana de 41 cuadros, ×2 y enfoque), `render_ene.sh` → `out/marryto/enviar/enero/N-enero.mp4`.
+  Proxies en espejo `proxies/ve<n>.mp4` (hflip de la toma; el bruto viene invertido por la cámara frontal, así que en
+  espejo las letras de las camisetas se leen al derecho). Imágenes Gemini de Alejandro en `material/ene-<n>.jpg`
+  (originales en `material/orig/ene-<n>-gemini.jpg`). 1, 4 y 7 a 780 px para que la columna de objetos quede en la zona
+  segura. Música: la del Short en 1, 3, 4, 5 (nivelada); Soba que soba en 8–10; 2 super-funk, 6 grandpas, 7 dreamcore,
+  11 Kevin Wai, 12 agua (los Shorts de 2, 6, 7, 11, 12 duran 3–4,9 s). 11 acaba en 19,6 (después gira la cabeza).
+  Bandas pálidas: 1 azul, 2 rosa, 3 amarilla, 4 menta, 5 lila, 6 melocotón, 7 rosa, 8 azul, 9 menta, 10 amarilla, 11 azul, 12 rosa.

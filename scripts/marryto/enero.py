@@ -19,13 +19,14 @@ P = RAIZ / "public/marryto"
 SHORT = {1: "-Wf3b2bmsIE", 2: "O21vyeyZkVU", 3: "dNXcsT2UCTk", 4: "r_gAG6jGViI", 5: "oN-Do9FwhGY", 6: "WRdIZGM9OSo",
          7: "_okMycWlv3k", 8: "4BFPSwG5MJQ", 9: "qy8eWECSYRw", 10: "EV_81WM-tYw", 11: "oCTxTTlbOAg", 12: "VPsY4HGSEaw"}
 # Música: la del Short cuando es música y da para ≥ 5,9 s (1, 3, 4, 5, nivelada a −11 LUFS); "Soba que soba" (8, 9, 10,
-# buscar_cancion.py 0,94); los Shorts de 2, 6, 7, 11 y 12 duran 3–4,9 s → canción completa de la biblioteca.
-CANCION = {1: ("marryto/audio/me1-nivel.mp3", 0.0), 2: ("marryto/audio/canciones/super-funk.mp3", 26.084),
+# buscar_cancion.py 0,94); 2 = super-funk desde 26,084 s, 6 = grandpas desde 16,859 s, 12 = agua desde 30,126 s, recortadas y
+# niveladas a −11 LUFS (me<n>-nivel.mp3); los Shorts de 2, 6, 7, 11 y 12 duran 3–4,9 s → canción completa de la biblioteca.
+CANCION = {1: ("marryto/audio/me1-nivel.mp3", 0.0), 2: ("marryto/audio/me2-nivel.mp3", 0.0),
            3: ("marryto/audio/me3-nivel.mp3", 0.0), 4: ("marryto/audio/me4-nivel.mp3", 0.0),
-           5: ("marryto/audio/me5-nivel.mp3", 0.0), 6: ("marryto/audio/canciones/grandpas-cell-phone.mp3", 16.859),
+           5: ("marryto/audio/me5-nivel.mp3", 0.0), 6: ("marryto/audio/me6-nivel.mp3", 0.0),
            7: ("marryto/audio/md111-112-dreamcore.mp3", 0.0), 8: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0),
            9: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 10: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0),
-           11: ("marryto/audio/md124-125-nivel.mp3", 0.0), 12: ("marryto/audio/canciones/agua-nivelada.mp3", 30.126)}
+           11: ("marryto/audio/md124-125-nivel.mp3", 0.0), 12: ("marryto/audio/me12-nivel.mp3", 0.0)}
 OBJ = "Toca 2 veces para\nencontrar el 4º objeto"
 PERSONAS = "Toca 2 veces si\nves 2 personas"
 # n: (toma de diciembre, camiseta, título, (desde, hasta) en el bruto, duración, banda)
@@ -40,7 +41,7 @@ VIDEOS = {
     8: ("d85", "negra", "Cuántos patitos hay?", (1.9, 8.63), 6.73, "#D6E9FF"),
     9: ("d121", "roja", "Cuántos 19 hay?", (1.4, 9.4), 8.0, "#D4F5E4"),
     10: ("d123", "Inter", "Cuántos 7 hay?", (11.1, 19.1), 8.0, "#FFF2B3"),
-    11: ("d33", "Milan", PERSONAS, (13.9, 21.9), 8.0, "#D6E9FF"),
+    11: ("d33", "Milan", PERSONAS, (13.5, 19.6), 6.1, "#D6E9FF"),  # desde 19,8 gira la cabeza
     12: ("d48", "amarilla", "Toca 2 veces y cierra\nlos ojos al 80%", (1.9, 9.9), 8.0, "#FFD9D6"),
 }
 ANCHO = {1: 780, 4: 780, 7: 780, 5: 900, 12: 860}  # 1, 4, 7: la columna de objetos a la derecha dentro de la zona segura (x ≤ 882 bajo y 778)
