@@ -1,0 +1,86 @@
+"""Marryto enero 1–12 (26-dic): brutos de diciembre reciclados EN ESPEJO (claves e1…e12 en videos.json).
+
+Pedido de Fernando (audios del 25-dic): no graba brutos nuevos; cada video de enero reutiliza una toma de diciembre
+invertida izquierda↔derecha (proxy `proxies/ve<n>.mp4` = hflip de la toma), con la imagen del Short de la instrucción
+rehecha (Gemini de Alejandro; 5 y 12 en material_enero.py), otra banda de color pálido que la que tuvo y camisetas
+alternas (nunca el mismo color dos seguidos). Shorts en `public/marryto/shorts/ene/ej<n>.mp4` (.rar de Alejandro).
+
+    python3 scripts/marryto/material_enero.py && python3 scripts/marryto/enero.py
+"""
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from diciembre19 import base  # noqa: E402
+
+RAIZ = Path(__file__).resolve().parents[2]
+P = RAIZ / "public/marryto"
+SHORT = {1: "-Wf3b2bmsIE", 2: "O21vyeyZkVU", 3: "dNXcsT2UCTk", 4: "r_gAG6jGViI", 5: "oN-Do9FwhGY", 6: "WRdIZGM9OSo",
+         7: "_okMycWlv3k", 8: "4BFPSwG5MJQ", 9: "qy8eWECSYRw", 10: "EV_81WM-tYw", 11: "oCTxTTlbOAg", 12: "VPsY4HGSEaw"}
+# Música: la del Short cuando es música y da para ≥ 5,9 s (1, 3, 4, 5, nivelada a −11 LUFS); "Soba que soba" (8, 9, 10,
+# buscar_cancion.py 0,94); los Shorts de 2, 6, 7, 11 y 12 duran 3–4,9 s → canción completa de la biblioteca.
+CANCION = {1: ("marryto/audio/me1-nivel.mp3", 0.0), 2: ("marryto/audio/canciones/super-funk.mp3", 26.084),
+           3: ("marryto/audio/me3-nivel.mp3", 0.0), 4: ("marryto/audio/me4-nivel.mp3", 0.0),
+           5: ("marryto/audio/me5-nivel.mp3", 0.0), 6: ("marryto/audio/canciones/grandpas-cell-phone.mp3", 16.859),
+           7: ("marryto/audio/md111-112-dreamcore.mp3", 0.0), 8: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0),
+           9: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 10: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0),
+           11: ("marryto/audio/md124-125-nivel.mp3", 0.0), 12: ("marryto/audio/canciones/agua-nivelada.mp3", 30.126)}
+OBJ = "Toca 2 veces para\nencontrar el 4º objeto"
+PERSONAS = "Toca 2 veces si\nves 2 personas"
+# n: (toma de diciembre, camiseta, título, (desde, hasta) en el bruto, duración, banda)
+VIDEOS = {
+    1: ("d64", "morada", OBJ, (13.6, 19.5), 5.9, "#D6E9FF"),
+    2: ("d79", "amarilla", OBJ, (1.8, 9.8), 8.0, "#FFD9D6"),
+    3: ("d81", "negra", "Toca 2 veces para\nadivinar la respuesta", (2.5, 8.75), 6.25, "#FFF2B3"),
+    4: ("d63", "granate", "Toca 2 veces y encuentra\nel 4º objetivo", (1.65, 7.6), 5.95, "#D4F5E4"),
+    5: ("d91", "azul", "Yo: dije Rosa🤨", (1.2, 7.5), 6.3, "#E6DEFF"),
+    6: ("d32", "amarilla", PERSONAS, (3.0, 11.0), 8.0, "#FFE3C2"),
+    7: ("d116", "Inter", "Toca 2 veces y\nencuentra el 4º objeto", (13.5, 20.3), 6.8, "#FFD9D6"),
+    8: ("d85", "negra", "Cuántos patitos hay?", (1.9, 8.63), 6.73, "#D6E9FF"),
+    9: ("d121", "roja", "Cuántos 19 hay?", (1.4, 9.4), 8.0, "#D4F5E4"),
+    10: ("d123", "Inter", "Cuántos 7 hay?", (11.1, 19.1), 8.0, "#FFF2B3"),
+    11: ("d33", "Milan", PERSONAS, (13.9, 21.9), 8.0, "#D6E9FF"),
+    12: ("d48", "amarilla", "Toca 2 veces y cierra\nlos ojos al 80%", (1.9, 9.9), 8.0, "#FFD9D6"),
+}
+ANCHO = {1: 780, 4: 780, 7: 780, 5: 900, 12: 860}  # 1, 4, 7: la columna de objetos a la derecha dentro de la zona segura (x ≤ 882 bajo y 778)
+ANCHO_DEF = 860
+ARRIBA, SOLAPE, TAM, SEP = 190, 20, 64, 70
+
+
+def aspecto(img):
+    from PIL import Image
+    im = Image.open(P / "material" / img)
+    return im.height / im.width
+
+
+def main():
+    ruta = RAIZ / "src/marryto/videos.json"
+    d = json.loads(ruta.read_text())
+    for n, (toma, camiseta, titulo, (desde, hasta), dur, banda) in VIDEOS.items():
+        clave = f"e{n}"
+        img = f"ene-{n}.jpg"
+        if not (P / f"proxies/v{clave}.mp4").exists() or not (P / "material" / img).exists():
+            print(clave, "falta el proxy en espejo o la imagen")
+            continue
+        hasta = round(desde + dur, 3)
+        SHORT_TMP = {"19": SHORT[n]}
+        import diciembre19
+        diciembre19.SHORT.update(SHORT_TMP)
+        v = base("19", desde, hasta, dur, CANCION[n], titulo)
+        asp = aspecto(img)
+        ancho = ANCHO.get(n, ANCHO_DEF)
+        alto = round(ancho * asp)
+        v.update({"espejo": True, "tomaDiciembre": toma, "camiseta": camiseta, "desplazar": True, "fondoArriba": banda,
+                  "separacion": SEP, "imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, ARRIBA, ancho],
+                  "imgAspecto": round(asp, 4), "textoY": ARRIBA + alto - SOLAPE, "textoTam": TAM, "textoMargen": [60, 60]})
+        previo = d.get(clave, {})
+        if previo.get("frenteY") and previo.get("inicio") == desde:
+            v.update({k: previo[k] for k in ("frenteY", "ojosY", "ojosX")})
+        d[clave] = v
+        print(clave, toma, camiseta, f"{desde}–{hasta} = {dur} s", "frente", v.get("frenteY"))
+    ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
+if __name__ == "__main__":
+    main()
