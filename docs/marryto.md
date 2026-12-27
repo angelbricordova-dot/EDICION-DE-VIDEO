@@ -768,3 +768,10 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   segura. Música: la del Short en 1, 3, 4, 5 (nivelada); Soba que soba en 8–10; 2 super-funk, 6 grandpas, 7 dreamcore,
   11 Kevin Wai, 12 agua (los Shorts de 2, 6, 7, 11, 12 duran 3–4,9 s). 11 acaba en 19,6 (después gira la cabeza).
   Bandas pálidas: 1 azul, 2 rosa, 3 amarilla, 4 menta, 5 lila, 6 melocotón, 7 rosa, 8 azul, 9 menta, 10 amarilla, 11 azul, 12 rosa.
+
+### Correcciones 27-dic (enero 1–12) — Fernando
+- ✅ 3, 5, 6, 8, 11, 12. **Regla nueva (audio):** las imágenes tienen que verse **de cerca y grandes**, como en los
+  ejemplos: pocos elementos, personajes grandes, objetos y letras grandes ("la gente no tiene un móvil tan grande; un
+  niño ni lo va a ver y se va del vídeo"). En "busca y encuentra" nada de escenas gigantes con todo diminuto.
+- 1, 2, 4, 7, 10: imagen muy lejana → nuevas en Gemini con plano cercano (`out/marryto/gemini/enero/prompts-enero-v2.txt`).
+- 9: objetos más grandes + título con "Yo veo X" (uno más de los que hay).
