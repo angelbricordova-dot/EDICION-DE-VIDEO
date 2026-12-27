@@ -15145,12 +15145,12 @@
   "fondoArriba": "#FFD9D6",
   "imagen": "marryto/material/ene-2.jpg",
   "caja": [
-   110,
+   70,
    190,
-   860
+   940
   ],
   "imgAspecto": 0.75,
-  "textoY": 815,
+  "textoY": 875,
   "textoMargen": [
    60,
    60
@@ -15385,12 +15385,12 @@
   "fondoArriba": "#FFD9D6",
   "imagen": "marryto/material/ene-7.jpg",
   "caja": [
-   150,
+   90,
    190,
-   780
+   900
   ],
   "imgAspecto": 0.75,
-  "textoY": 755,
+  "textoY": 845,
   "textoMargen": [
    60,
    60
@@ -15464,7 +15464,7 @@
   "fin": 9.4,
   "duracion": 8.0,
   "velocidad": 1.0,
-  "titulo": "Cuántos 19 hay?",
+  "titulo": "Cuántos 19 hay?\nYo veo 15",
   "sinTexto": false,
   "audio": "marryto/audio/canciones/soba-que-soba.mp3",
   "audioDesde": 0.0,
@@ -15481,12 +15481,12 @@
   "fondoArriba": "#D4F5E4",
   "imagen": "marryto/material/ene-9.jpg",
   "caja": [
-   110,
+   70,
    190,
-   860
+   940
   ],
   "imgAspecto": 0.75,
-  "textoY": 815,
+  "textoY": 875,
   "textoMargen": [
    60,
    60
