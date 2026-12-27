@@ -45,9 +45,10 @@ VIDEOS = {
     12: ("d48", "amarilla", "Toca 2 veces y cierra\nlos ojos al 80%", (1.9, 9.9), 8.0, "#FFD9D6"),
 }
 # 27-dic (Fernando): imágenes de cerca y más grandes → 2, 9 a 940 y 7 a 900 (su columna acaba en x 882)
-ANCHO = {1: 780, 4: 780, 7: 900, 5: 900, 12: 860, 2: 940, 9: 940}  # 1, 4, 7: la columna de objetos a la derecha dentro de la zona segura (x ≤ 882 bajo y 778)
+ANCHO = {1: 820, 4: 820, 7: 900, 5: 900, 12: 860, 2: 940, 9: 940}  # 1, 4, 7: la columna de objetos a la derecha dentro de la zona segura (x ≤ 882 bajo y 778)
 ANCHO_DEF = 860
 ARRIBA, SOLAPE, TAM, SEP = 190, 20, 64, 70
+SOLAPE_N = {1: -10, 4: -10}  # 27-dic: la última etiqueta de la columna llega abajo del todo → el título no la pisa
 
 
 def aspecto(img):
@@ -75,7 +76,7 @@ def main():
         alto = round(ancho * asp)
         v.update({"espejo": True, "tomaDiciembre": toma, "camiseta": camiseta, "desplazar": True, "fondoArriba": banda,
                   "separacion": SEP, "imagen": f"marryto/material/{img}", "caja": [(1080 - ancho) // 2, ARRIBA, ancho],
-                  "imgAspecto": round(asp, 4), "textoY": ARRIBA + alto - SOLAPE, "textoTam": TAM, "textoMargen": [60, 60]})
+                  "imgAspecto": round(asp, 4), "textoY": ARRIBA + alto - SOLAPE_N.get(n, SOLAPE), "textoTam": TAM, "textoMargen": [60, 60]})
         previo = d.get(clave, {})
         if previo.get("frenteY") and previo.get("inicio") == desde:
             v.update({k: previo[k] for k in ("frenteY", "ojosY", "ojosX")})

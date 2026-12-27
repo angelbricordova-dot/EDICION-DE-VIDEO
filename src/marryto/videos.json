@@ -15097,12 +15097,12 @@
   "fondoArriba": "#D6E9FF",
   "imagen": "marryto/material/ene-1.jpg",
   "caja": [
-   150,
+   130,
    190,
-   780
+   820
   ],
   "imgAspecto": 0.75,
-  "textoY": 755,
+  "textoY": 815,
   "textoMargen": [
    60,
    60
@@ -15241,12 +15241,12 @@
   "fondoArriba": "#D4F5E4",
   "imagen": "marryto/material/ene-4.jpg",
   "caja": [
-   150,
+   130,
    190,
-   780
+   820
   ],
   "imgAspecto": 0.75,
-  "textoY": 755,
+  "textoY": 815,
   "textoMargen": [
    60,
    60
