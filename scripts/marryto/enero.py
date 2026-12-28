@@ -40,7 +40,7 @@ VIDEOS = {
     7: ("d116", "Inter", "Toca 2 veces y\nencuentra el 4º objeto", (13.5, 20.3), 6.8, "#FFD9D6"),
     8: ("d85", "negra", "Cuántos patitos hay?", (1.9, 8.63), 6.73, "#D6E9FF"),
     9: ("d121", "roja", "Cuántos 19 hay?\nYo veo 15", (1.4, 9.4), 8.0, "#D4F5E4"),  # 27-dic: hay 14 → "Yo veo 15"
-    10: ("d123", "Inter", "Cuántos 7 hay?", (11.1, 19.1), 8.0, "#FFF2B3"),
+    10: ("d123", "Inter", "Cuántos 7 hay?\nYo veo 17", (11.1, 19.1), 8.0, "#FFF2B3"),  # 28-dic: hay 16 (cartel 9, marcador, bandera, camiseta, 2 en su bufanda, bufanda de la valla, balón)
     11: ("d33", "Milan", PERSONAS, (13.5, 19.6), 6.1, "#D6E9FF"),  # desde 19,8 gira la cabeza
     12: ("d48", "amarilla", "Toca 2 veces y cierra\nlos ojos al 80%", (1.9, 9.9), 8.0, "#FFD9D6"),
 }

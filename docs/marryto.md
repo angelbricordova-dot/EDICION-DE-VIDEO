@@ -774,6 +774,7 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   ejemplos: pocos elementos, personajes grandes, objetos y letras grandes ("la gente no tiene un móvil tan grande; un
   niño ni lo va a ver y se va del vídeo"). En "busca y encuentra" nada de escenas gigantes con todo diminuto.
 - 1, 2, 4, 7, 10: imagen muy lejana → nuevas en Gemini con plano cercano (`out/marryto/gemini/enero/prompts-enero-v2.txt`).
+- 10 (28-dic, Alejandro): también "Yo veo X" → hay 16 sietes → "Cuántos 7 hay?\nYo veo 17". **Regla: todos los "Cuántos X hay?" llevan "Yo veo N+1".**
 - 9: objetos más grandes + título con "Yo veo X" (uno más de los que hay): imagen nueva con 14 → "Cuántos 19 hay?\nYo veo 15".
 - 27-dic: llegaron las nuevas de 2, 7, 9, 10 (rar "asodio"); 1 y 4 llegaron cortadas y Alejandro las reenvió sueltas: a 820 px, título 10 px más abajo para no pisar la última etiqueta.
   Más grandes en el video: 2 y 9 a 940 px, 7 a 900 (su columna acaba en x 882), 10 a 860 (el balón dentro de la zona segura).
