@@ -778,3 +778,11 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
 - 9: objetos más grandes + título con "Yo veo X" (uno más de los que hay): imagen nueva con 14 → "Cuántos 19 hay?\nYo veo 15".
 - 27-dic: llegaron las nuevas de 2, 7, 9, 10 (rar "asodio"); 1 y 4 llegaron cortadas y Alejandro las reenvió sueltas: a 820 px, título 10 px más abajo para no pisar la última etiqueta.
   Más grandes en el video: 2 y 9 a 940 px, 7 a 900 (su columna acaba en x 882), 10 a 860 (el balón dentro de la zona segura).
+
+### Correcciones 28-dic (enero 2, 4, 7 y 10)
+- **Regla "Toca 2 veces y encuentra el 4º objeto": UNO de los objetos de la lista NO puede estar en la escena** (ese es el
+  truco) y los objetos no pueden estar todos juntos. Las imágenes de Gemini traían los 4 → editadas con
+  `scripts/marryto/quitar_objeto_enero.py`: 2 sin huevo, 7 sin pastilla, 4 sin cámara y con los auriculares movidos de
+  la pared al respaldo morado de la silla (antes globo, cámara, auriculares y claqueta estaban en el mismo rincón).
+  En los prompts futuros pedirlo explícito: "dibuja solo 3 de los 4 objetos, repartidos y camuflados".
+- 10: no le llegó → reenviado (ya tenía "Yo veo 17").
