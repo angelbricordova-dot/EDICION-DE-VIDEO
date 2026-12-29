@@ -802,4 +802,11 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
     de vd30 en espejo
 - Prompts en `out/marryto/gemini/enero/prompts-enero-13-16.txt`. El 14 se pide sin manzana; las 4 diferencias del 16
   las hago yo.
-- Falta: los 4 Shorts (para el audio) y las 4 imágenes de Gemini.
+- Hecho 29-dic (rar "caos" con las 4 imágenes):
+  - 13 "Cuántos 7 hay?\nYo veo 14": hay 13 (cartel 9, camiseta, cuadro, bolsa, caja).
+  - 15 "Cuántos 10 hay?\nYo veo 13": hay 12 (cartel 9, tienda, bolsa, trofeo).
+  - 14: imagen sin manzana; a 820 px y título 10 px más abajo.
+  - 16: `diferencias_ene16.py` con 3 cambios (sin póster, sin la estrella del escudo, sin el anillo). Va recortado
+    para que él salga más grande y a lo ancho de la zona segura (986).
+  - Bordes revisados.
+  - **Música provisional** hasta que lleguen los Shorts: 13 y 15 soba, 14 dreamcore, 16 Kevin Wai.

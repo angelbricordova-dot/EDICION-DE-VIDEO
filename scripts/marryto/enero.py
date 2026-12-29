@@ -17,7 +17,8 @@ from diciembre19 import base  # noqa: E402
 RAIZ = Path(__file__).resolve().parents[2]
 P = RAIZ / "public/marryto"
 SHORT = {1: "-Wf3b2bmsIE", 2: "O21vyeyZkVU", 3: "dNXcsT2UCTk", 4: "r_gAG6jGViI", 5: "oN-Do9FwhGY", 6: "WRdIZGM9OSo",
-         7: "_okMycWlv3k", 8: "4BFPSwG5MJQ", 9: "qy8eWECSYRw", 10: "EV_81WM-tYw", 11: "oCTxTTlbOAg", 12: "VPsY4HGSEaw"}
+         7: "_okMycWlv3k", 8: "4BFPSwG5MJQ", 9: "qy8eWECSYRw", 10: "EV_81WM-tYw", 11: "oCTxTTlbOAg", 12: "VPsY4HGSEaw",
+         13: "wC-dlurv50c", 14: "C3OXYrQvu0I", 15: "Z-Uvin2BXrE", 16: "K9NHeis4W6c"}
 # Música: la del Short cuando es música y da para ≥ 5,9 s (1, 3, 4, 5, nivelada a −11 LUFS); "Soba que soba" (8, 9, 10,
 # buscar_cancion.py 0,94); 2 = super-funk desde 26,084 s, 6 = grandpas desde 16,859 s, 12 = agua desde 30,126 s, recortadas y
 # niveladas a −11 LUFS (me<n>-nivel.mp3); los Shorts de 2, 6, 7, 11 y 12 duran 3–4,9 s → canción completa de la biblioteca.
@@ -26,7 +27,10 @@ CANCION = {1: ("marryto/audio/me1-nivel.mp3", 0.0), 2: ("marryto/audio/me2-nivel
            5: ("marryto/audio/me5-nivel.mp3", 0.0), 6: ("marryto/audio/me6-nivel.mp3", 0.0),
            7: ("marryto/audio/md111-112-dreamcore.mp3", 0.0), 8: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0),
            9: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 10: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0),
-           11: ("marryto/audio/md124-125-nivel.mp3", 0.0), 12: ("marryto/audio/me12-nivel.mp3", 0.0)}
+           11: ("marryto/audio/md124-125-nivel.mp3", 0.0), 12: ("marryto/audio/me12-nivel.mp3", 0.0),
+           # 13–16 (29-dic): PROVISIONAL hasta tener los Shorts (Alejandro los baja)
+           13: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 14: ("marryto/audio/md111-112-dreamcore.mp3", 0.0),
+           15: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 16: ("marryto/audio/md124-125-nivel.mp3", 0.0)}
 OBJ = "Toca 2 veces para\nencontrar el 4º objeto"
 PERSONAS = "Toca 2 veces si\nves 2 personas"
 # n: (toma de diciembre, camiseta, título, (desde, hasta) en el bruto, duración, banda)
@@ -43,12 +47,17 @@ VIDEOS = {
     10: ("d123", "Inter", "Cuántos 7 hay?\nYo veo 17", (11.1, 19.1), 8.0, "#FFF2B3"),  # 28-dic: hay 16 (cartel 9, marcador, bandera, camiseta, 2 en su bufanda, bufanda de la valla, balón)
     11: ("d33", "Milan", PERSONAS, (13.5, 19.6), 6.1, "#D6E9FF"),  # desde 19,8 gira la cabeza
     12: ("d48", "amarilla", "Toca 2 veces y cierra\nlos ojos al 80%", (1.9, 9.9), 8.0, "#FFD9D6"),
+    # 13–16 (29-dic): tomas no usadas en enero, camisetas alternas (12 amarilla → azul, roja, Inter, Milan)
+    13: ("d86", "azul", "Cuántos 7 hay?\nYo veo 14", (12.6, 19.33), 6.73, "#E6DEFF"),  # hay 13: cartel 9, camiseta, cuadro, bolsa, caja
+    14: ("d80", "roja", "Toca 2 veces y encuentra\nel 4º objeto", (12.69, 20.69), 8.0, "#D6E9FF"),  # sin manzana en la imagen
+    15: ("d119", "Inter", "Cuántos 10 hay?\nYo veo 13", (0.3, 7.2), 6.9, "#FFF2B3"),  # hay 12: cartel 9, tienda, bolsa, trofeo
+    16: ("d30", "Milan", "Encuentra las\n4 diferencias", (15.0, 23.0), 8.0, "#FFE3C2"),  # imagen: diferencias_ene16.py (3 cambios)
 }
 # 27-dic (Fernando): imágenes de cerca y más grandes → 2, 9 a 940 y 7 a 900 (su columna acaba en x 882)
-ANCHO = {1: 820, 4: 820, 7: 900, 5: 900, 12: 860, 2: 940, 9: 940}  # 1, 4, 7: la columna de objetos a la derecha dentro de la zona segura (x ≤ 882 bajo y 778)
+ANCHO = {1: 820, 4: 820, 7: 900, 5: 900, 12: 860, 2: 940, 9: 940, 13: 940, 14: 820, 15: 940, 16: 986}  # 1, 4, 7: la columna de objetos a la derecha dentro de la zona segura (x ≤ 882 bajo y 778)
 ANCHO_DEF = 860
 ARRIBA, SOLAPE, TAM, SEP = 190, 20, 64, 70
-SOLAPE_N = {1: -10, 4: -10}  # 27-dic: la última etiqueta de la columna llega abajo del todo → el título no la pisa
+SOLAPE_N = {1: -10, 4: -10, 14: -10}  # 27-dic: la última etiqueta de la columna llega abajo del todo → el título no la pisa
 
 
 def aspecto(img):
