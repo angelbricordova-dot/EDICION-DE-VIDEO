@@ -786,3 +786,20 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   la pared al respaldo morado de la silla (antes globo, cámara, auriculares y claqueta estaban en el mismo rincón).
   En los prompts futuros pedirlo explícito: "dibuja solo 3 de los 4 objetos, repartidos y camuflados".
 - 10: no le llegó → reenviado (ya tenía "Yo veo 17").
+
+### Enero 13–16 (29-dic) — plan
+- Fernando aprobó 2, 4, 7 y 10. Nuevos en el Drive: Video 13–16 (Docs con el enlace).
+  - 13 wC-dlurv50c "Cuántos 7 hay?"
+  - 14 C3OXYrQvu0I "Toca 2 veces y encuentra el 4 objeto" (pizza, taza, vela, manzana)
+  - 15 Z-Uvin2BXrE "Cuántos 10 hay?"
+  - 16 K9NHeis4W6c "Encuentra las 4 diferencias": él solo, selfie en el espejo con un gesto parecido y con la
+    camiseta que lleva en la toma.
+- Regla: tomas **no usadas en enero**, en espejo, y camisetas alternas.
+  - 13: d86, azul adidas
+  - 14: d80, roja Man Utd
+  - 15: d119, chaqueta blanca y azul
+  - 16: d30, Milan rojinegra; referencia `out/marryto/gemini/enero/referencia-16-marryto-milan.jpg`, del segundo 19.0
+    de vd30 en espejo
+- Prompts en `out/marryto/gemini/enero/prompts-enero-13-16.txt`. El 14 se pide sin manzana; las 4 diferencias del 16
+  las hago yo.
+- Falta: los 4 Shorts (para el audio) y las 4 imágenes de Gemini.
