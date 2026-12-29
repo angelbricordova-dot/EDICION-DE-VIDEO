@@ -809,4 +809,8 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
   - 16: `diferencias_ene16.py` con 3 cambios (sin póster, sin la estrella del escudo, sin el anillo). Va recortado
     para que él salga más grande y a lo ancho de la zona segura (986).
   - Bordes revisados.
-  - **Música provisional** hasta que lleguen los Shorts: 13 y 15 soba, 14 dreamcore, 16 Kevin Wai.
+  - Música con los Shorts (rar "akd", 30-dic; en `shorts/ene/ej13..16.mp4`):
+    - 13 y 15: "Soba que soba" desde 0 (buscar_cancion 0,95), la que ya tenían.
+    - 14: el Short dura 3,8 s y su música no está en la biblioteca, así que dreamcore.
+    - 16: su propia canción ("entiende, entiende…", 5,2 s, `me16-nivel.mp3` a −11,4) → el video pasa a 5,2 s
+      (17.0–22.2 de la toma).

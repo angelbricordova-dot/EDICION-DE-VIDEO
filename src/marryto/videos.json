@@ -15796,13 +15796,13 @@
   "bajar": 0,
   "desplazar": true,
   "separacion": 70,
-  "inicio": 15.0,
-  "fin": 23.0,
-  "duracion": 8.0,
+  "inicio": 17.0,
+  "fin": 22.2,
+  "duracion": 5.2,
   "velocidad": 1.0,
   "titulo": "Encuentra las\n4 diferencias",
   "sinTexto": false,
-  "audio": "marryto/audio/md124-125-nivel.mp3",
+  "audio": "marryto/audio/me16-nivel.mp3",
   "audioDesde": 0.0,
   "audioBucle": false,
   "coco": true,
@@ -15827,8 +15827,8 @@
    60,
    60
   ],
-  "frenteY": 816,
-  "ojosY": 924,
-  "ojosX": 598
+  "frenteY": 842,
+  "ojosY": 953,
+  "ojosX": 613
  }
 }

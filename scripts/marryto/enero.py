@@ -28,9 +28,11 @@ CANCION = {1: ("marryto/audio/me1-nivel.mp3", 0.0), 2: ("marryto/audio/me2-nivel
            7: ("marryto/audio/md111-112-dreamcore.mp3", 0.0), 8: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0),
            9: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 10: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0),
            11: ("marryto/audio/md124-125-nivel.mp3", 0.0), 12: ("marryto/audio/me12-nivel.mp3", 0.0),
-           # 13–16 (29-dic): PROVISIONAL hasta tener los Shorts (Alejandro los baja)
+           # 13–16 (30-dic, con los Shorts): 13 y 15 = "Soba que soba" desde 0 (buscar_cancion 0,95); 16 = su propia
+           # canción (5,2 s, nivelada a −11,4 → el video dura 5,2); 14: el Short dura 3,8 s y su música no está en la
+           # biblioteca → dreamcore (como el 7, también "4º objeto")
            13: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 14: ("marryto/audio/md111-112-dreamcore.mp3", 0.0),
-           15: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 16: ("marryto/audio/md124-125-nivel.mp3", 0.0)}
+           15: ("marryto/audio/canciones/soba-que-soba.mp3", 0.0), 16: ("marryto/audio/me16-nivel.mp3", 0.0)}
 OBJ = "Toca 2 veces para\nencontrar el 4º objeto"
 PERSONAS = "Toca 2 veces si\nves 2 personas"
 # n: (toma de diciembre, camiseta, título, (desde, hasta) en el bruto, duración, banda)
@@ -51,7 +53,7 @@ VIDEOS = {
     13: ("d86", "azul", "Cuántos 7 hay?\nYo veo 14", (12.6, 19.33), 6.73, "#E6DEFF"),  # hay 13: cartel 9, camiseta, cuadro, bolsa, caja
     14: ("d80", "roja", "Toca 2 veces y encuentra\nel 4º objeto", (12.69, 20.69), 8.0, "#D6E9FF"),  # sin manzana en la imagen
     15: ("d119", "Inter", "Cuántos 10 hay?\nYo veo 13", (0.3, 7.2), 6.9, "#FFF2B3"),  # hay 12: cartel 9, tienda, bolsa, trofeo
-    16: ("d30", "Milan", "Encuentra las\n4 diferencias", (15.0, 23.0), 8.0, "#FFE3C2"),  # imagen: diferencias_ene16.py (3 cambios)
+    16: ("d30", "Milan", "Encuentra las\n4 diferencias", (17.0, 22.2), 5.2, "#FFE3C2"),  # imagen: diferencias_ene16.py (3 cambios)
 }
 # 27-dic (Fernando): imágenes de cerca y más grandes → 2, 9 a 940 y 7 a 900 (su columna acaba en x 882)
 ANCHO = {1: 820, 4: 820, 7: 900, 5: 900, 12: 860, 2: 940, 9: 940, 13: 940, 14: 820, 15: 940, 16: 986}  # 1, 4, 7: la columna de objetos a la derecha dentro de la zona segura (x ≤ 882 bajo y 778)
