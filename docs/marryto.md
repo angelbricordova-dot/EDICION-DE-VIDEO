@@ -814,3 +814,10 @@ Revisar CADA video contra esta lista, uno por uno; si falla un punto, no se entr
     - 14: el Short dura 3,8 s y su música no está en la biblioteca, así que dreamcore.
     - 16: su propia canción ("entiende, entiende…", 5,2 s, `me16-nivel.mp3` a −11,4) → el video pasa a 5,2 s
       (17.0–22.2 de la toma).
+
+### Enero 16 ilustrado (30-dic)
+- Pidió que la imagen fuera más ilustrada y colorida, como la del Short. Nuevo prompt en
+  `out/marryto/gemini/enero/prompt-16-ilustrado.txt`; la v1 fotorrealista quedó en `orig/ene-16-gemini-v1-foto.jpg`.
+- `diferencias_ene16.py` rehecho con 3 cambios: funda verde → rosa, sin la estrella del escudo, anillo plateado →
+  dorado.
+- Marco como el Short: azul claro redondeado con estrellitas blancas y cada imagen con borde azul oscuro.
